@@ -5,6 +5,10 @@
 #include <string.h>
 
 #include "canvas_art.h"
+#ifdef CANVAS_HAS_ATTRACT_VIDEO
+#include "attract_video.h"
+#endif
+#include "credits.h"
 #include "display.h"
 #include "font.h"
 #include "title.h"
@@ -15,21 +19,27 @@
 #define TITLE_BG_DATA 0x8000u
 #define TITLE_UI_PALETTE 6u
 #define TITLE_LINE_PALETTE 7u
+#define TITLE_START_PALETTE TITLE_LINE_PALETTE
 #define TITLE_FONT_FIRST TITLE_LAYOUT_TILES
 #define TITLE_COVER_TILES ART_THUMBNAIL_TILE_COUNT
 #define TITLE_COVER_BYTES (TITLE_COVER_TILES * DISPLAY_TILE_BYTES)
 #define TITLE_COVER_FIRST (TITLE_FONT_FIRST + UI_TILE_COUNT)
 #define TITLE_LABEL_FIRST (TITLE_COVER_FIRST + 2u * TITLE_COVER_TILES)
-#define TITLE_PICTURE_ROW 11u
-#define TITLE_LABEL_ROW 17u
+#define TITLE_PICTURE_ROW 7u
+#define TITLE_LABEL_ROW 12u
+#define TITLE_DIVIDER_ROW 13u
+#define TITLE_MENU_ROW 14u
+#define TITLE_MENU_WITHOUT_COVERS_ROW 10u
+#define TITLE_BLINK_FRAMES 5u
+#define TITLE_BLINKS 3u
 #define COVER_PALETTES 3u
 #define COVER_LABEL_BYTES (DISPLAY_COLUMNS * DISPLAY_TILE_BYTES)
 
-enum {
-    TITLE_DROP,
-    TITLE_MAIN,
-    TITLE_OPTIONS
-};
+#ifdef CANVAS_CREDIT_COUNT
+#define TITLE_OPTION_COUNT 3u
+#else
+#define TITLE_OPTION_COUNT 2u
+#endif
 
 typedef struct {
     palette_color_t colors[ART_PALETTE_COUNT * 4u];
@@ -42,17 +52,37 @@ uint8_t title_selection;
 uint8_t title_cover_offset;
 uint8_t title_cover_count;
 
+#ifdef CANVAS_HAS_ATTRACT_VIDEO
+/* A 4/4 bar at 120 BPM is two seconds. One LCD frame is 70,224 dots. */
+#define ATTRACT_BARS(bars) ((uint16_t)(((bars) * 2UL * 4194304UL + 35112UL) / 70224UL))
+
+uint8_t title_attract_clip;
+uint8_t title_attract_release;
+static uint16_t attract_phase_start;
+static uint8_t attract_next_clip;
+
+static uint16_t title_clock(void) {
+    uint16_t frame;
+    CRITICAL { frame = sys_time; }
+    return frame;
+}
+#endif
+
 static const uint16_t *title_bar_lengths;
 static uint8_t title_length_count;
 static uint8_t intro_phase;
 static uint8_t intro_ticks;
+static uint8_t start_pulse_frames;
 static CanvasIndex cover_canvases[CANVAS_SUBJECT_COUNT + 1u];
 static uint8_t cover_subjects[CANVAS_SUBJECT_COUNT + 1u];
 static uint8_t cover_attributes[2][TITLE_COVER_TILES];
 
 static const palette_color_t title_palettes[] = {
     RGB(1, 1, 1), RGB(30, 30, 31), RGB(13, 29, 31), RGB(18, 19, 22),
-    RGB(1, 1, 1), RGB(30, 30, 31), RGB(18, 19, 22), RGB(5, 6, 9)
+    RGB(1, 1, 1), RGB(30, 30, 31), RGB(13, 29, 31), RGB(5, 6, 9)
+};
+static const palette_color_t title_start_dim[] = {
+    RGB(1, 1, 1), RGB(1, 1, 1), RGB(1, 1, 1), RGB(1, 1, 1)
 };
 static const palette_color_t title_blue[] = {
     RGB(0, 9, 28), RGB(30, 30, 31), RGB(13, 29, 31), RGB(18, 19, 22)
@@ -334,13 +364,18 @@ static void present_main_title(void) {
     uint8_t *tiles = display_upload_buffer();
     uint8_t *attributes = tiles + DISPLAY_MAP_BYTES;
     const uint8_t *menu = title_selection ? title_layout_options : title_layout_start;
+    const uint8_t menu_row = title_cover_count ? TITLE_MENU_ROW : TITLE_MENU_WITHOUT_COVERS_ROW;
 
     compose_title_logo(tiles, attributes);
-    for (uint8_t row = 0; row < TITLE_LAYOUT_MENU_ROWS; ++row) {
-        const uint16_t target = (TITLE_LAYOUT_LOGO_ROWS + row) * DISPLAY_MAP_STRIDE;
+    for (uint8_t row = 0u; row < TITLE_LAYOUT_SUBTITLE_ROWS; ++row) {
+        memcpy(tiles + (TITLE_LAYOUT_LOGO_ROWS + row) * DISPLAY_MAP_STRIDE,
+               title_layout_subtitle + row * DISPLAY_COLUMNS, DISPLAY_COLUMNS);
+    }
+    for (uint8_t row = 0u; row < TITLE_LAYOUT_CHOICE_ROWS; ++row) {
+        const uint16_t target = (menu_row + row) * DISPLAY_MAP_STRIDE;
         const uint16_t source = row * DISPLAY_COLUMNS;
         memcpy(tiles + target, menu + source, DISPLAY_COLUMNS);
-        memcpy(attributes + target, title_layout_menu_palettes + source, DISPLAY_COLUMNS);
+        if (row < 2u) memset(attributes + target, TITLE_START_PALETTE, DISPLAY_COLUMNS);
     }
     if (title_cover_count) {
         compose_cover(tiles, attributes, 0, title_cover_count == 1u ? 7u : 4u);
@@ -348,8 +383,16 @@ static void present_main_title(void) {
         for (uint8_t column = 0; column < DISPLAY_COLUMNS; ++column) {
             tiles[TITLE_LABEL_ROW * DISPLAY_MAP_STRIDE + column] = TITLE_LABEL_FIRST + column;
         }
+        memcpy(tiles + TITLE_DIVIDER_ROW * DISPLAY_MAP_STRIDE, title_layout_divider, DISPLAY_COLUMNS);
     }
     present_title_map(tiles, attributes);
+}
+
+static void show_start_pulse(void) {
+    const uint8_t bright = (start_pulse_frames / TITLE_BLINK_FRAMES) & 1u;
+    const palette_color_t *colors = bright ? title_palettes + 4u : title_start_dim;
+    display_wait_vblank();
+    set_bkg_palette(TITLE_START_PALETTE, 1u, colors);
 }
 
 static void option_text(uint8_t *tiles, uint8_t x, uint8_t row, const char *text) {
@@ -376,9 +419,12 @@ static void show_options(uint8_t music, uint8_t length_index) {
     option_text(tiles, 6u, 6u, "OPTIONS");
     option_text(tiles, 1u, 8u, "MUSIC");
     option_text(tiles, 1u, 10u, "SLIDESHOW BARS");
-    option_text(tiles, 1u, 13u, "A OR < >: CHANGE");
+    option_text(tiles, 1u, 13u, title_selection == 2u ? "A: OPEN" : "A OR < >: CHANGE");
     option_text(tiles, 1u, 16u, "B: BACK");
-    option_text(tiles, 0u, title_selection == 0u ? 8u : 10u, ">");
+    option_text(tiles, 0u, 8u + title_selection * 2u, ">");
+#ifdef CANVAS_CREDIT_COUNT
+    option_text(tiles, 1u, 12u, "CREDITS");
+#endif
     option_text(tiles, DISPLAY_COLUMNS - (uint8_t)strlen(switch_text) - 1u, 8u, switch_text);
     uitoa(title_bar_lengths[length_index], bars, 10);
     option_text(tiles, DISPLAY_COLUMNS - (uint8_t)strlen(bars) - 1u, 10u, bars);
@@ -391,7 +437,63 @@ static void reveal_title(void) {
     move_bkg(0, 0);
     present_main_title();
     title_screen = TITLE_MAIN;
+#ifdef CANVAS_HAS_ATTRACT_VIDEO
+    attract_phase_start = title_clock();
+#endif
 }
+
+#ifdef CANVAS_HAS_ATTRACT_VIDEO
+static void prepare_after_video(void) {
+    attract_video_close();
+    title_leave();
+    LCDC_REG |= LCDCF_BG8000 | LCDCF_WIN9C00;
+    LCDC_REG &= (uint8_t)~LCDCF_BG9C00;
+    SHOW_BKG;
+    move_bkg(0, 0);
+    display_wait_vblank();
+    set_bkg_palette(TITLE_UI_PALETTE, 2u, title_palettes);
+}
+
+static void dismiss_attract(uint8_t buttons) {
+    title_attract_release = buttons != 0u;
+    title_selection = 0u;
+    if (title_screen != TITLE_ATTRACT_SCORES) prepare_after_video();
+    else title_leave();
+    upload_title_tiles(0u, title_layout_tile_data, sizeof(title_layout_tile_data));
+    upload_title_tiles(TITLE_FONT_FIRST, ui_tiles, sizeof(ui_tiles));
+    prepare_covers();
+    reveal_title();
+    display_wait_vblank();
+    HIDE_WIN;
+    attract_phase_start = title_clock();
+}
+
+static void update_attract(uint8_t buttons) {
+    if (buttons) {
+        dismiss_attract(buttons);
+    } else if (title_screen == TITLE_ATTRACT_VIDEO) {
+        if (attract_video_step()) {
+            title_screen = TITLE_ATTRACT_HOLD;
+            attract_phase_start = title_clock();
+        }
+    } else if (title_screen == TITLE_ATTRACT_HOLD) {
+        if ((uint16_t)(title_clock() - attract_phase_start) >= ATTRACT_BARS(4u)) {
+            prepare_after_video();
+            credits_open_scores(TITLE_FONT_FIRST, ui_tiles, CURRENT_BANK, ATTRACT_BARS(8u));
+            title_screen = TITLE_ATTRACT_SCORES;
+            attract_phase_start = title_clock();
+        }
+    } else {
+        const uint16_t elapsed = title_clock() - attract_phase_start;
+        const uint16_t duration = ATTRACT_BARS(8u);
+        if (elapsed >= duration) {
+            dismiss_attract(0u);
+        } else {
+            credits_scroll_scores(elapsed);
+        }
+    }
+}
+#endif
 
 void title_open(const uint16_t *bar_lengths, uint8_t length_count) BANKED {
     title_bar_lengths = bar_lengths;
@@ -402,6 +504,10 @@ void title_open(const uint16_t *bar_lengths, uint8_t length_count) BANKED {
     title_cover_count = 0;
     intro_phase = 0;
     intro_ticks = drop_hold[0];
+    start_pulse_frames = 0u;
+#ifdef CANVAS_HAS_ATTRACT_VIDEO
+    title_attract_release = 0u;
+#endif
     HIDE_WIN;
     HIDE_SPRITES;
     LCDC_REG |= LCDCF_BG8000 | LCDCF_WIN9C00;
@@ -420,9 +526,42 @@ void title_open(const uint16_t *bar_lengths, uint8_t length_count) BANKED {
 #endif
 }
 
-uint8_t title_update(uint8_t pressed, uint8_t repeated,
+uint8_t title_update(uint8_t buttons, uint8_t pressed, uint8_t repeated,
                      uint8_t *music_enabled, uint8_t *length_index) BANKED {
     const uint8_t events = pressed | repeated;
+
+    if (start_pulse_frames) {
+        if (!--start_pulse_frames) return 1u;
+        if (start_pulse_frames % TITLE_BLINK_FRAMES == 0u) show_start_pulse();
+        return 0u;
+    }
+
+#ifdef CANVAS_HAS_ATTRACT_VIDEO
+    if (title_screen >= TITLE_ATTRACT_VIDEO) {
+        update_attract(buttons);
+        return 0u;
+    }
+    if (title_attract_release) {
+        title_attract_release = buttons != 0u;
+        attract_phase_start = title_clock();
+        return 0u;
+    }
+    if (title_screen == TITLE_MAIN) {
+        const uint16_t now = title_clock();
+        if (buttons) attract_phase_start = now;
+        else if ((uint16_t)(now - attract_phase_start) >= ATTRACT_BARS(16u)) {
+            title_attract_clip = attract_next_clip;
+            if (attract_video_open(title_attract_clip, ui_tiles, CURRENT_BANK)) {
+                if (++attract_next_clip == CANVAS_ATTRACT_CLIP_COUNT) attract_next_clip = 0u;
+                title_screen = TITLE_ATTRACT_VIDEO;
+                return 0u;
+            }
+            attract_phase_start = now;
+        }
+    }
+#else
+    (void)buttons;
+#endif
 
     if (title_screen == TITLE_DROP) {
         if (pressed & (J_START | J_A)) {
@@ -441,7 +580,11 @@ uint8_t title_update(uint8_t pressed, uint8_t repeated,
         }
     } else if (title_screen == TITLE_MAIN) {
         if (pressed & (J_A | J_START)) {
-            if (title_selection == 0) return 1u;
+            if (!title_selection) {
+                start_pulse_frames = 2u * TITLE_BLINKS * TITLE_BLINK_FRAMES;
+                show_start_pulse();
+                return 0u;
+            }
             title_selection = 0;
             show_options(*music_enabled, *length_index);
             title_screen = TITLE_OPTIONS;
@@ -454,13 +597,32 @@ uint8_t title_update(uint8_t pressed, uint8_t repeated,
             prepare_covers();
             present_main_title();
         }
-    } else if (pressed & J_B) {
+    }
+#ifdef CANVAS_CREDIT_COUNT
+    else if (title_screen == TITLE_CREDITS) {
+        if (credits_update(pressed, repeated)) {
+            show_options(*music_enabled, *length_index);
+            title_screen = TITLE_OPTIONS;
+        }
+    }
+#endif
+    else if (pressed & J_B) {
         title_selection = 1u;
         reveal_title();
     } else if (events & (J_UP | J_DOWN)) {
-        title_selection ^= 1u;
+        title_selection = (title_selection + ((events & J_UP) ? TITLE_OPTION_COUNT - 1u : 1u))
+                          % TITLE_OPTION_COUNT;
         show_options(*music_enabled, *length_index);
     } else if (events & (J_LEFT | J_RIGHT | J_A)) {
+#ifdef CANVAS_CREDIT_COUNT
+        if (title_selection == 2u) {
+            if (pressed & J_A) {
+                credits_open(TITLE_FONT_FIRST, TITLE_UI_PALETTE);
+                title_screen = TITLE_CREDITS;
+            }
+            return 0u;
+        }
+#endif
         if (title_selection == 0) {
             *music_enabled ^= 1u;
         } else {

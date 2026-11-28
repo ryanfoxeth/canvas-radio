@@ -36,6 +36,7 @@
 #define WINDOW_STEPS 7
 #define DIRECTION_REPEAT_DELAY 18u
 #define DIRECTION_REPEAT_PERIOD 5u
+#define RETURN_TITLE_CHORD (J_START | J_SELECT)
 #ifdef CANVAS_HAS_GALLERY_TITLE
 #define TITLE_FIRST_ROW 1u
 #else
@@ -225,6 +226,7 @@ static void prepare_gallery_map(uint8_t mode) {
 }
 
 static void init_gallery_frame(void) {
+    frame_mode = UINT8_MAX;
     LCDC_REG |= LCDCF_WIN9C00;
     LCDC_REG &= (uint8_t)~(LCDCF_BG9C00 | LCDCF_BG8000);
     VBK_REG = VBK_ATTRIBUTES;
@@ -332,6 +334,7 @@ static uint8_t browser_subject_index(uint8_t subject) {
 }
 
 static void init_browser_subjects(void) {
+    memset(browser_subject_counts, 0, sizeof(browser_subject_counts));
     for (uint8_t i = 0; i < BROWSER_SUBJECT_COUNT; ++i) {
         browser_subject_ids[i] = CANVAS_SUBJECT_UNKNOWN;
 #if CANVAS_SUBJECT_COUNT > 0u
@@ -488,6 +491,7 @@ static void draw_info_page(uint8_t page) {
 static void start_gallery(void) {
     title_leave();
     init_gallery_frame();
+    info_restore_type();
     init_browser_subjects();
     music_set_enabled(music_enabled);
     play_canvas_music(0u);
@@ -496,9 +500,55 @@ static void start_gallery(void) {
     display_wait_vblank();
     HIDE_WIN;
     move_win(window_x[0], 0u);
-    SHOW_SPRITES;
-    draw_info_page(INFO_ART);
+    if (gallery_mode != GALLERY_FULL) {
+        SHOW_SPRITES;
+        draw_info_page(INFO_ART);
+    }
     title_active = 0u;
+}
+
+static void return_to_title(void) {
+    music_stop();
+    music_queue_pause(0u);
+    slideshow_active = 0u;
+    queued_canvas = CANVAS_COUNT;
+
+    if (detail_active || rendered_mode == GALLERY_FULL) detail_close();
+    detail_active = 0u;
+    rendered_mode = GALLERY_HIDDEN;
+    overlay = OVERLAY_NONE;
+    info_active = 0u;
+    info_page = INFO_ART;
+    window_step = 0u;
+    cover_gallery = 0u;
+    jump_target = CANVAS_COUNT;
+    filter_pending = 0u;
+    start_playlist_on_close = 0u;
+    gallery_index = 0u;
+    gallery_subject = CANVAS_SUBJECT_UNKNOWN;
+    gallery_scope_count = CANVAS_COUNT;
+
+    display_wait_vblank();
+    HIDE_SPRITES;
+    title_leave();
+
+    /* Clear the old background behind the curtain, including the rows
+     * exposed by the title drop. Keep the LCD running throughout. */
+    const uint16_t map_bytes = DISPLAY_MAP_STRIDE * DISPLAY_MAP_STRIDE;
+    uint8_t *const blank = display_upload_buffer();
+    memset(blank, 0, map_bytes);
+    display_wait_vblank();
+    VBK_REG = VBK_TILES;
+    display_copy_vram(blank, 0x9800u, map_bytes);
+    display_copy_vram(blank, 0x8000u, DISPLAY_TILE_BYTES);
+    memset(blank, UI_ATTRIBUTES, map_bytes);
+    display_wait_vblank();
+    VBK_REG = VBK_ATTRIBUTES;
+    display_copy_vram(blank, 0x9800u, map_bytes);
+    VBK_REG = VBK_TILES;
+
+    title_open(playlist_lengths, PLAYLIST_LENGTH_COUNT);
+    title_active = 1u;
 }
 
 static void toggle_tune(void) {
@@ -864,6 +914,7 @@ static uint8_t repeat_directions(uint8_t buttons, uint8_t pressed) {
 
 void main(void) {
     uint8_t last_buttons = 0;
+    uint8_t title_chord_held = 0u;
 
     cpu_fast();
     DISPLAY_OFF;
@@ -884,10 +935,25 @@ void main(void) {
         buttons = joypad();
         pressed = buttons & ~last_buttons;
         last_buttons = buttons;
+        if (!title_chord_held && (buttons & RETURN_TITLE_CHORD) == RETURN_TITLE_CHORD
+#ifdef CANVAS_HAS_ATTRACT_VIDEO
+            && (!title_active || (title_screen < TITLE_ATTRACT_VIDEO && !title_attract_release))
+#endif
+        ) {
+            title_chord_held = 1u;
+            return_to_title();
+            continue;
+        }
+        if (title_chord_held) {
+            /* Keep the title animation running while consuming the entire
+             * chord, even if the two buttons are released separately. */
+            title_chord_held = (buttons & RETURN_TITLE_CHORD) != 0u;
+            buttons = pressed = 0u;
+        }
         repeated = repeat_directions(buttons, pressed);
 
         if (title_active) {
-            if (title_update(pressed, repeated, &music_enabled, &playlist_length)) start_gallery();
+            if (title_update(buttons, pressed, repeated, &music_enabled, &playlist_length)) start_gallery();
             continue;
         }
         if (detail_active) {

@@ -8,29 +8,34 @@ COLLECTION_DIR ?= $(DEFAULT_COLLECTION)
 EDITION ?= games-and-sci-fi
 EDITION_SOURCES = collections/$(EDITION)/canvas_sources.json
 EDITION_BUILD = build/collections/$(EDITION)
+CREDITS_SNAPSHOT ?= $(wildcard collections/$(EDITION)/credits_sources.json)
+ATTRACT_SNAPSHOT ?=
 MANIFEST = $(COLLECTION_DIR)/assets/manifest.json
 DEFAULT_MANIFEST = $(DEFAULT_COLLECTION)/assets/manifest.json
 ROM = $(COLLECTION_DIR)/CanvasRadio.gbc
-ENGINE = $(filter-out src/canvas_art_%.c src/canvas_catalog.c src/canvas_catalog_page_%.c,$(wildcard src/*.c)) $(wildcard src/*.h)
-GENERATED = $(wildcard $(COLLECTION_DIR)/src/canvas_art_*.c $(COLLECTION_DIR)/src/canvas_catalog*.c $(COLLECTION_DIR)/src/canvas_detail_*.c $(COLLECTION_DIR)/src/canvas_catalog.inc)
+ENGINE = $(filter-out src/canvas_art_%.c src/canvas_catalog.c src/canvas_catalog_page_%.c src/canvas_credits_%.c src/canvas_attract_%.c,$(wildcard src/*.c)) $(wildcard src/*.h)
+GENERATED = $(wildcard $(COLLECTION_DIR)/src/canvas_art_*.c $(COLLECTION_DIR)/src/canvas_catalog*.c $(COLLECTION_DIR)/src/canvas_detail_*.c $(COLLECTION_DIR)/src/canvas_credits_*.c $(COLLECTION_DIR)/src/canvas_attract_*.c $(COLLECTION_DIR)/src/canvas_catalog.inc)
 CAPTURE_FLAGS = $(if $(filter $(DEFAULT_COLLECTION),$(COLLECTION_DIR)),--first-100)
 
 .PHONY: all art capture edition fetch-edition
 all: $(ROM)
 
-$(DEFAULT_MANIFEST): tools/import_canvases.py assets/canvas_sources.json $(wildcard assets/similar_sources.json assets/basepaint/*.png)
+$(DEFAULT_MANIFEST): tools/import_canvases.py tools/palette_seams.py assets/canvas_sources.json $(wildcard assets/similar_sources.json assets/basepaint/*.png)
 	GBDK_HOME="$(GBDK_HOME)" "$(PYTHON)" tools/import_canvases.py --gallery-title --output-root "$(DEFAULT_COLLECTION)"
 	touch "$@"
 
 art: $(DEFAULT_MANIFEST)
 
 fetch-edition:
-	"$(PYTHON)" tools/fetch_collection_images.py "$(EDITION_SOURCES)"
+	"$(PYTHON)" tools/fetch_collection_images.py "$(EDITION_SOURCES)" \
+		$(if $(ATTRACT_SNAPSHOT),--attract-snapshot "$(ATTRACT_SNAPSHOT)")
 
 edition:
 	GBDK_HOME="$(GBDK_HOME)" "$(PYTHON)" tools/import_canvases.py \
 		--source-manifest "$(EDITION_SOURCES)" --overview-filter adaptive --detail \
 		--full-height-fit --fit-choices assets/fit_choices.json --gallery-title \
+		$(if $(CREDITS_SNAPSHOT),--credits-snapshot "$(CREDITS_SNAPSHOT)") \
+		$(if $(ATTRACT_SNAPSHOT),--attract-snapshot "$(ATTRACT_SNAPSHOT)") \
 		--artwork-overrides assets/artwork_overrides.json --output-root "$(EDITION_BUILD)"
 	$(MAKE) COLLECTION_DIR="$(EDITION_BUILD)"
 

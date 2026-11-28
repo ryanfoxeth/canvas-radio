@@ -1,5 +1,30 @@
 {
   "by_day": {
+    "508": {
+      "palette_seam_weight": 1.5
+    },
+    "675": {
+      "palette_seam_weight": 1.5
+    },
+    "680": {
+      "palette_seam_weight": 1.5
+    },
+    "744": {
+      "palette_seam_weight": 2
+    },
+    "793": {
+      "palette_seam_weight": 1.5
+    },
+    "887": {
+      "palette_seam_weight": 1.5
+    },
+    "1027": {
+      "palette_seam_weight": 2.5
+    },
+    "1031": {
+      "palette_seam_weight": 2.5,
+      "palette_seam_color_weight": 6
+    },
     "1089": {
       "overview_filter": "area-stroke"
     },

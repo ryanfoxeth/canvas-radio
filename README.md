@@ -4,31 +4,36 @@ An offline pixel-art gallery and generative chiptune player for Game Boy Color a
 
 ## Downloads
 
-The eight-cartridge archive covers BasePaint Days 1–1206. Download the [complete archive ZIP](https://github.com/ryanfoxeth/canvas-radio/releases/download/v0.2.0/CanvasRadio-Archive-Days-1-1206.zip) or pick an edition below. Use the [canvas day index](https://github.com/ryanfoxeth/canvas-radio/releases/download/v0.2.0/Canvas-Day-Index.csv) to find the cartridge for a specific canvas. [Release notes and checksums](https://github.com/ryanfoxeth/canvas-radio/releases/tag/v0.2.0)
+The eight-cartridge archive covers BasePaint Days 1–1206. Download the [complete archive ZIP](https://github.com/ryanfoxeth/canvas-radio/releases/download/v0.3.0/CanvasRadio-Archive-Days-1-1206.zip) or pick an edition below. Use the [canvas day index](https://github.com/ryanfoxeth/canvas-radio/releases/download/v0.3.0/Canvas-Day-Index.csv) to find the cartridge for a specific canvas. [Release notes and checksums](https://github.com/ryanfoxeth/canvas-radio/releases/tag/v0.3.0)
 
 | Cart | Edition | Canvases | Download |
 | ---: | --- | ---: | --- |
-| 01 | [Games & Sci-Fi](collections/games-and-sci-fi) | 157 | [ROM](https://github.com/ryanfoxeth/canvas-radio/releases/download/v0.2.0/CanvasRadio-01-Games-and-Sci-Fi.gbc) |
-| 02 | [Art & Masterpieces](collections/art-and-masterpieces) | 127 | [ROM](https://github.com/ryanfoxeth/canvas-radio/releases/download/v0.2.0/CanvasRadio-02-Art-and-Masterpieces.gbc) |
-| 03 | [Life & Travel](collections/life-and-travel) | 157 | [ROM](https://github.com/ryanfoxeth/canvas-radio/releases/download/v0.2.0/CanvasRadio-03-Life-and-Travel.gbc) |
-| 04 | [Animals & Myth](collections/animals-and-myth) | 160 | [ROM](https://github.com/ryanfoxeth/canvas-radio/releases/download/v0.2.0/CanvasRadio-04-Animals-and-Myth.gbc) |
-| 05 | [Nature & Food](collections/nature-and-food) | 141 | [ROM](https://github.com/ryanfoxeth/canvas-radio/releases/download/v0.2.0/CanvasRadio-05-Nature-and-Food.gbc) |
-| 06 | [Retro & Spooky](collections/retro-and-spooky) | 145 | [ROM](https://github.com/ryanfoxeth/canvas-radio/releases/download/v0.2.0/CanvasRadio-06-Retro-and-Spooky.gbc) |
-| 07 | [Internet & Pop Culture](collections/internet-and-pop-culture) | 180 | [ROM](https://github.com/ryanfoxeth/canvas-radio/releases/download/v0.2.0/CanvasRadio-07-Internet-and-Pop-Culture.gbc) |
-| 08 | [History & Crypto](collections/history-and-crypto) | 139 | [ROM](https://github.com/ryanfoxeth/canvas-radio/releases/download/v0.2.0/CanvasRadio-08-History-and-Crypto.gbc) |
+| 01 | [Games & Sci-Fi](collections/games-and-sci-fi) | 157 | [ROM](https://github.com/ryanfoxeth/canvas-radio/releases/download/v0.3.0/CanvasRadio-01-Games-and-Sci-Fi.gbc) |
+| 02 | [Art & Masterpieces](collections/art-and-masterpieces) | 127 | [ROM](https://github.com/ryanfoxeth/canvas-radio/releases/download/v0.3.0/CanvasRadio-02-Art-and-Masterpieces.gbc) |
+| 03 | [Life & Travel](collections/life-and-travel) | 157 | [ROM](https://github.com/ryanfoxeth/canvas-radio/releases/download/v0.3.0/CanvasRadio-03-Life-and-Travel.gbc) |
+| 04 | [Animals & Myth](collections/animals-and-myth) | 160 | [ROM](https://github.com/ryanfoxeth/canvas-radio/releases/download/v0.3.0/CanvasRadio-04-Animals-and-Myth.gbc) |
+| 05 | [Nature & Food](collections/nature-and-food) | 141 | [ROM](https://github.com/ryanfoxeth/canvas-radio/releases/download/v0.3.0/CanvasRadio-05-Nature-and-Food.gbc) |
+| 06 | [Retro & Spooky](collections/retro-and-spooky) | 145 | [ROM](https://github.com/ryanfoxeth/canvas-radio/releases/download/v0.3.0/CanvasRadio-06-Retro-and-Spooky.gbc) |
+| 07 | [Internet & Pop Culture](collections/internet-and-pop-culture) | 180 | [ROM](https://github.com/ryanfoxeth/canvas-radio/releases/download/v0.3.0/CanvasRadio-07-Internet-and-Pop-Culture.gbc) |
+| 08 | [History & Crypto](collections/history-and-crypto) | 139 | [ROM](https://github.com/ryanfoxeth/canvas-radio/releases/download/v0.3.0/CanvasRadio-08-History-and-Crypto.gbc) |
 
-Cart 01 matches the original Games & Sci-Fi release. Crypto Culture is the only subject split across two cartridges. Its canvases through Day 442 are on Cart 07, and those starting at Day 457 are on Cart 08.
+Crypto Culture is the only subject split across two cartridges. Its canvases through Day 442 are on Cart 07, and those starting at Day 457 are on Cart 08.
 
 Open the `.gbc` in a Game Boy Color emulator such as [SameBoy](https://sameboy.github.io/). For real hardware, use a Game Boy Color or Chromatic and a writable cartridge that supports a 4 MiB MBC5 ROM. Load the file with the tool for your cartridge. The original monochrome Game Boy cannot run this Color-only ROM. The download contains the converted artwork and runs offline.
 
+## Player’s manual
+
+[Read the illustrated manual](docs/manual/Canvas-Radio-Manual.pdf) or [open the editable HTML edition](docs/manual/index.html). It covers the controller, every menu and gallery view, all four playlist modes, credits, and the title replay loop.
+
 ## Controls
 
-The title screen previews the themes on the cartridge. Left and Right scroll the strip when more than two themes are available. **Start** opens Browse. **Options** sets music output and the initial slideshow length for the session.
+The title screen previews the cartridge themes above the menu. Left and Right scroll the strip when more than two themes are available. **Start** blinks three times before opening Browse. **Options** sets music output and the initial slideshow length for the session.
 
 | Control | Action |
 | --- | --- |
 | D-pad Left or Right | Browse the canvases in the active gallery selection, in day order. The gallery wraps around. |
 | Start | Open Gallery Browser. Choose Jump to Day, Browse by Subject, or All Canvases. |
+| Start + Select | Return to the title and stop the current playlist and music. The session remembers your settings. |
 | A | Open Playlist. Up and Down pick a mode, Left and Right set the bars per canvas, A starts playback, and B closes the menu. |
 | Up | Cycle Default → Title → Full Screen → Info → Default. Tap once per view. |
 | Select | Open Info from any gallery view. Left and Right switch cards. B or Select returns to the view you came from. |
@@ -41,6 +46,16 @@ Default places each 128×128 canvas five pixels from the left edge, with its Bas
 In Gallery Browser, **Browse by Subject** lists all 15 published BasePaint genres. Empty genres appear dimmed. Up and Down move through the list, and A applies a genre with canvases. Browse and all playlist modes then use that selection. **All Canvases** restores the whole cartridge. In **Jump to Day**, tap Left or Right to move one available canvas, or hold either direction to scroll faster. A jumps to the day shown in the center. Jump to Day searches the whole cartridge and clears the subject filter if the destination lies outside it. B returns to Gallery Browser from either picker, and Start closes the browser.
 
 Hold a direction to repeat it in a menu or to browse canvases. Detail opens at 1×. At 2×, every source pixel is drawn as a crisp 2×2 block. The D-pad pans whenever the picture is larger than the screen. On a 256×256 canvas, another press of Select shows the whole canvas in Fit. The music keeps playing while slideshow progression is paused.
+
+## Cartridge credits
+
+In builds with a verified contributor snapshot, choose **Options → Credits**. Up and Down scroll a row at a time, Left and Right jump ten places, A opens the selected credit, and B returns to the previous screen.
+
+The rankings sum BasePaint's recorded pixels placed per painting wallet across this cartridge's days. The list uses verified public profile names where available and unique abbreviated wallet labels elsewhere. Full wallet addresses and exact totals are recorded in the generated manifest. [BasePaint's contribution records](https://paragraph.com/%40basepainter/read-write-paint)
+
+## Title idle loop
+
+Every released edition waits on the title for 16 bars at 120 BPM in 4/4. It then plays a complete canvas animation in a framed replay view and holds the final frame for four bars. Over the next eight bars the leaderboard scrolls up from the bottom with the ten leading contributors, their available profile names, and their exact on-cartridge pixel totals. Any button during these scenes returns straight to the title. Successive clips cycle through the subjects on each cartridge. The title, replay, and leaderboard are silent.
 
 ## Playlists
 
@@ -66,19 +81,28 @@ The cartridge displays image measurements rounded to one decimal percentage poin
 
 ## Build a released edition
 
-Install [GBDK 4.5.0](https://github.com/gbdk-2020/gbdk-2020/releases/tag/4.5.0), Python 3.12 or later, GNU Make, and curl. Set `GBDK_HOME` to the extracted folder containing `bin/lcc` and `bin/gbcompress`, or put both on `PATH`.
+Install [GBDK 4.5.0](https://github.com/gbdk-2020/gbdk-2020/releases/tag/4.5.0), Python 3.12 or later, GNU Make, curl, and FFmpeg with ffprobe. Set `GBDK_HOME` to the extracted folder containing `bin/lcc` and `bin/gbcompress`, or put both on `PATH`.
 
 ```sh
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 export GBDK_HOME=/path/to/gbdk
-make fetch-edition PYTHON=.venv/bin/python
-make edition PYTHON=.venv/bin/python
+edition=games-and-sci-fi
+sources="collections/$edition/canvas_sources.json"
+replays="collections/$edition/attract_sources.json"
+credits="build/$edition-contributors.json"
+names="collections/$edition/credits_profiles.json"
+test -f "$names" || names=collections/credits_profiles.json
+mkdir -p build
+test -f "$credits" || cp "$names" "$credits"
+.venv/bin/python tools/fetch_contributors.py "$sources" --output "$credits" --without-profiles
+make fetch-edition EDITION="$edition" PYTHON=.venv/bin/python ATTRACT_SNAPSHOT="$replays"
+make edition EDITION="$edition" PYTHON=.venv/bin/python CREDITS_SNAPSHOT="$credits" ATTRACT_SNAPSHOT="$replays"
 ```
 
-These commands build Games & Sci-Fi by default. Pass `EDITION=<folder>` to both `make` commands to build another edition. Use its folder name from the Downloads table, such as `EDITION=life-and-travel`.
+Set `edition` to any folder from the Downloads table. The fetch step retrieves the edition's original PNGs and replay clips from BasePaint and checks their pinned SHA-256 hashes. The credits fetcher verifies BasePaint's artist and placement totals for each day and keeps the pinned public names from the copied snapshot. Leave the output snapshot in place to resume an interrupted fetch.
 
-The fetch step downloads the edition's original PNGs from BasePaint and checks each against its pinned SHA-256. The build writes `build/collections/<edition>/CanvasRadio.gbc`. The accompanying `assets/manifest.json` records each included day, source link, artwork hash, recommendation list, and music profile.
+The build writes `build/collections/<edition>/CanvasRadio.gbc`. The accompanying local `assets/manifest.json` records the included days, artwork and replay hashes, recommendations, music profiles, and verified contributor records. For a basic gallery build, omit both snapshot arguments and the contributor fetch.
 
 For emulator checks, install `pyboy==2.7.0` into the same environment. The capture target checks the gallery, menus, zoom, and playlists, then records sample tunes from the emulated sound hardware.
 
@@ -112,7 +136,7 @@ To build this collection with adaptive overviews and Detail, pass `--overview-fi
 
 Add `--full-height-fit` for a centered 144×144 Fit view. The importer compares several ways to render each larger canvas. Pass `--fit-choices assets/fit_choices.json` to apply the collection's visual review choices. Add `--gallery-title` to generate compact 112×112 artwork for Title view. Collections without those assets use the 128×128 overview in that view.
 
-Pass `--artwork-overrides assets/artwork_overrides.json` to include the hand-tuned previews for Days 1089 and 1094. Day 1094 also gets a violet adjustment in all views. Source artwork and its music measurements are preserved.
+Pass `--artwork-overrides assets/artwork_overrides.json` to include per-canvas artwork adjustments. `palette_seam_weight` penalizes color jumps at 8×8 tile boundaries where the original colors are similar. Day 1031 also uses `palette_seam_color_weight` to coordinate individual color choices across those boundaries. The settings apply at each gallery size. Day 1094 gets a violet adjustment in all views. Source artwork and its music measurements are preserved.
 
 `--days` accepts explicit day numbers and inclusive ranges, such as `--days 5 16 40-60`. Combining `--days` and `--subjects` includes the canvases matching either selection. An expanded archive can supply its own `--source-manifest` and optional `--similar-snapshot`. The importer sorts by BasePaint day, builds the day lookup, and filters every recommendation against the assembled collection. Jump to Day accepts original day numbers up to 65535.
 

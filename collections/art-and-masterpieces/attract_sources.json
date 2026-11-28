@@ -1,0 +1,24 @@
+{
+  "clips": [
+    {
+      "day": 865,
+      "file": "art/865-animation.mp4",
+      "source_url": "https://basepaint.net/animations/0865.mp4",
+      "source_sha256": "78fc252eb8e559f6ca02518a5a15bb073a6ee8aad57d26d0ae36ff92f7bb5510",
+      "picture_side": 96,
+      "sample_fps": 6,
+      "colors": 16,
+      "stability": 0.003
+    },
+    {
+      "day": 1140,
+      "file": "art/1140-animation.mp4",
+      "source_url": "https://basepaint.net/animations/1140.mp4",
+      "source_sha256": "4759b23439bb3e2ea449da9cfd301c2c6a8a6f0b77baf17a66427b2aa8a2dc7c",
+      "picture_side": 96,
+      "sample_fps": 6,
+      "colors": 16,
+      "stability": 0.003
+    }
+  ]
+}

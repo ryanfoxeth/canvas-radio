@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Canvas Radio | Player’s Manual</title><link rel="stylesheet" href="manual.css"></head><body>
+<section class="page cover">
+<header class="section"><span class="kicker">Player’s manual</span><span class="kicker">Color archive · v0.3.0</span></header>
+<h1>Canvas<br>Radio</h1>
+<p class="subtitle">Pixel art on the air.</p>
+<div class="hero">
+<div class="frame"><img src="screens/gallery-full.png" alt="Canvas Radio gameplay showing a colorful BasePaint canvas." width="160" height="144"></div>
+<div class="hero-copy"><strong>1,206 canvases<br>8 cartridges</strong><span>Browse the archive, listen to the art, and watch how it was painted.</span></div></div>
+<div class="swatches" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+<nav class="contents" aria-label="Contents"><a href="#controls"><span>Get started</span><b>02</b></a><a href="#title"><span>Title and options</span><b>03</b></a><a href="#views"><span>Gallery views</span><b>04</b></a><a href="#info"><span>Canvas information</span><b>05</b></a><a href="#detail"><span>Detail and zoom</span><b>06</b></a><a href="#browser"><span>Gallery Browser</span><b>07</b></a><a href="#playlists"><span>Music and slideshows</span><b>08</b></a><a href="#credits"><span>Cartridge credits</span><b>09</b></a><a href="#replay"><span>The title idle loop</span><b>10</b></a><a href="#archive"><span>The eight editions</span><b>11</b></a></nav>
+<footer><span>FOR GAME BOY COLOR AND MODRETRO CHROMATIC</span><span class="folio">01</span></footer></section>
+<section id="controls" class="page">
+<header class="section"><span class="kicker">Canvas Radio</span><span class="kicker">Get started</span></header>
+<h2>Play the gallery</h2>
+<p class="lede">An offline pixel-art gallery and live chiptune player for Color hardware.</p><img class="controller" src="controller.svg" alt="D-pad at left, B and A at right, Select and Start below.">
+<table>
+<thead>
+<tr><th>Control</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td>D-pad</td><td>Move through menus. Hold a direction to repeat supported actions.</td></tr>
+<tr><td><kbd>A</kbd></td><td>Choose an item. In the gallery, open Playlist.</td></tr>
+<tr><td><kbd>B</kbd></td><td>Back out. In the gallery, stop an active slideshow and keep the current tune.</td></tr>
+<tr><td><kbd>START</kbd></td><td>Open or close Gallery Browser while browsing. Activate the selected title option.</td></tr>
+<tr><td><kbd>SELECT</kbd></td><td>Open Info or return to the preceding gallery view. In Detail, zoom out.</td></tr>
+<tr><td><kbd>START</kbd> + <kbd>SELECT</kbd></td><td>Return to the title together. Stops the tune and slideshow and clears the filter. Session options and picture view are retained.</td></tr></tbody></table>
+<div class="note mint">Open a <strong>.gbc</strong> in a Game Boy Color emulator, or load it onto a 4 MiB MBC5 cart for Game Boy Color or ModRetro Chromatic. Use Color hardware and compatible emulation.</div>
+<footer><span>PLAYER’S MANUAL · COLOR ARCHIVE</span><span class="folio">02</span></footer></section>
+<section id="title" class="page">
+<header class="section"><span class="kicker">Canvas Radio</span><span class="kicker">Title and options</span></header>
+<h2>Switch on</h2>
+<p class="lede">The white logo descends, then the theme covers and menu appear.</p>
+<div class="row ">
+<figure >
+<div class="frame"><img src="screens/title.png" width="160" height="144" alt="Title screen. Use Up or Down to choose Start or Options."></div><figcaption><b>Title screen</b>Use Up or Down to choose Start or Options.</figcaption></figure>
+<figure >
+<div class="frame"><img src="screens/options.png" width="160" height="144" alt="Options. MUSIC, SLIDESHOW BARS, and CREDITS."></div><figcaption><b>Options</b>MUSIC, SLIDESHOW BARS, and CREDITS.</figcaption></figure></div>
+<table>
+<thead>
+<tr><th>Menu item</th><th>Action</th></tr></thead>
+<tbody>
+<tr><td>Start</td><td>Press A or Start. The selection blinks three times, then the gallery opens. Tap A or Start during the opening drop to finish the intro.</td></tr>
+<tr><td>Theme covers</td><td>Use Left or Right on the title when the cartridge has more than two subjects.</td></tr>
+<tr><td>Music</td><td>On by default. Highlight MUSIC and press A or Left/Right to toggle sound. Slideshows still advance on musical time with sound off.</td></tr>
+<tr><td>Slideshow Bars</td><td>Use Left/Right or A to change the current bar setting. The seven settings run from 4 to 256 bars. A fresh boot starts at four.</td></tr>
+<tr><td>Credits</td><td>Highlight and press A to open the cartridge’s artist rankings. Press B to return from Options.</td></tr></tbody></table>
+<footer><span>PLAYER’S MANUAL · COLOR ARCHIVE</span><span class="folio">03</span></footer></section>
+<section id="views" class="page">
+<header class="section"><span class="kicker">Canvas Radio</span><span class="kicker">Gallery views</span></header>
+<h2>Frame the art</h2>
+<p class="lede">Use Left and Right to browse available canvases. Hold either direction to keep moving.</p>
+<div class="row three">
+<figure >
+<div class="frame"><img src="screens/gallery-default.png" width="160" height="144" alt="Default. 128 × 128 canvas, BasePaint day and original palette."></div><figcaption><b>Default</b>128 × 128 canvas, BasePaint day and palette.</figcaption></figure>
+<figure >
+<div class="frame"><img src="screens/gallery-title.png" width="160" height="144" alt="Title. The name appears above the 112 × 112 artwork. The day and palette stay visible."></div><figcaption><b>Title</b>The name appears above the 112 × 112 artwork. The day and palette stay visible.</figcaption></figure>
+<figure >
+<div class="frame"><img src="screens/gallery-full.png" width="160" height="144" alt="Full Screen. The full composition fits within the display."></div><figcaption><b>Full Screen</b>The full composition fits within the display.</figcaption></figure></div>
+<div class="diagram">
+<div class="node"><b>DEFAULT</b><small>Canvas, day & palette</small></div><span class="arrow" aria-hidden="true">→</span>
+<div class="node"><b>TITLE</b><small>Name above art</small></div><span class="arrow" aria-hidden="true">→</span>
+<div class="node"><b>FULL SCREEN</b><small>Art in Fit view</small></div><span class="arrow" aria-hidden="true">→</span>
+<div class="node"><b>INFO</b><small>Art, Tune & Why</small></div></div>
+<p>Tap <kbd>UP</kbd> to move through the four views. From Info, Up returns to Default. Press <kbd>SELECT</kbd> from any gallery view to open Info directly.</p>
+<div class="note mint">Left and Right browse the active selection in day order and wrap at either end. All three artwork views work with a slideshow.</div>
+<footer><span>PLAYER’S MANUAL · COLOR ARCHIVE</span><span class="folio">04</span></footer></section>
+<section id="info" class="page">
+<header class="section"><span class="kicker">Canvas Radio</span><span class="kicker">Canvas information</span></header>
+<h2>Read the canvas</h2>
+<p class="lede">Open Info with Select. Its three cards explain the picture and the sound.</p>
+<div class="row three">
+<figure >
+<div class="frame"><img src="screens/info-art.png" width="160" height="144" alt="ART. Paint date, artists, editions minted, and pixels placed."></div><figcaption><b>ART</b>Paint date, artists, editions minted, and pixels placed.</figcaption></figure>
+<figure >
+<div class="frame"><img src="screens/info-tune.png" width="160" height="144" alt="TUNE. Tempo, key and scale, groove, and voices."></div><figcaption><b>TUNE</b>Tempo, key and scale, groove, and voices.</figcaption></figure>
+<figure >
+<div class="frame"><img src="screens/info-why.png" width="160" height="144" alt="WHY. What the art changed in the tune."></div><figcaption><b>WHY</b>What the art changed in the tune.</figcaption></figure></div>
+<p style="margin-top:10px"><kbd>LEFT</kbd> goes back a card. <kbd>RIGHT</kbd> or <kbd>DOWN</kbd> advances. <kbd>B</kbd> or <kbd>SELECT</kbd> closes the cards and restores the gallery view.</p>
+<table>
+<thead>
+<tr><th>From the art</th><th>Into the music</th></tr></thead>
+<tbody>
+<tr><td>Edge detail</td><td>Neighboring color changes shape the tempo, rhythm, and layering.</td></tr>
+<tr><td>Brightness and chroma</td><td>Overall brightness and color intensity influence the scale and lead.</td></tr>
+<tr><td>Contrast and main hue</td><td>Brightness contrast colors the bass and drums. Main hue picks the root note.</td></tr>
+<tr><td>Placements, day, art hash</td><td>Busy canvases can add a layer. Day and art hash seed the motif and chords.</td></tr></tbody></table>
+<div class="note">Placements include overpainted pixels. A double dash marks a missing count. The generated motif repeats when revisiting a canvas. In custom builds, press A on TUNE when prompted to switch tracks.</div>
+<footer><span>PLAYER’S MANUAL · COLOR ARCHIVE</span><span class="folio">05</span></footer></section>
+<section id="detail" class="page">
+<header class="section"><span class="kicker">Canvas Radio</span><span class="kicker">Detail and zoom</span></header>
+<h2>Get closer</h2>
+<p class="lede">Press Down from any artwork view to open Detail. Detail starts at 1×.</p>
+<div class="row ">
+<figure >
+<div class="frame"><img src="screens/detail-native.png" width="160" height="144" alt="1× · Native size. Pan to inspect pixels outside the screen."></div><figcaption><b>1× · Native size</b>Pan to inspect pixels outside the screen.</figcaption></figure>
+<figure >
+<div class="frame"><img src="screens/detail-zoom.png" width="160" height="144" alt="2× · Magnified. Each original pixel becomes a crisp 2 × 2 block."></div><figcaption><b>2× · Magnified</b>Each original pixel becomes a crisp 2 × 2 block.</figcaption></figure></div>
+<div class="diagram">
+<div class="node"><b>FIT</b><small>See the whole canvas</small></div><span class="arrow" aria-hidden="true">→</span>
+<div class="node"><b>1×</b><small>View original pixels</small></div><span class="arrow" aria-hidden="true">→</span>
+<div class="node"><b>2×</b><small>Inspect fine details</small></div></div>
+<table>
+<thead>
+<tr><th>Control</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td><kbd>A</kbd></td><td>Zoom in one step.</td></tr>
+<tr><td><kbd>SELECT</kbd></td><td>Zoom out one step. Select from 1× reaches Fit when the artwork has a separate Fit level.</td></tr>
+<tr><td>D-pad</td><td>Pan whenever the image extends beyond the screen. Hold to move continuously.</td></tr>
+<tr><td><kbd>B</kbd></td><td>Return to the same canvas and gallery view.</td></tr></tbody></table>
+<div class="note">The tune continues in Detail while slideshow progression pauses.</div>
+<footer><span>PLAYER’S MANUAL · COLOR ARCHIVE</span><span class="folio">06</span></footer></section>
+<section id="browser" class="page">
+<header class="section"><span class="kicker">Canvas Radio</span><span class="kicker">Gallery Browser</span></header>
+<h2>Find a canvas</h2>
+<p class="lede">From an artwork view, press Start to open Gallery Browser. Use Up/Down and A.</p>
+<div class="row three">
+<figure >
+<div class="frame"><img src="screens/browser.png" width="160" height="144" alt="Gallery Browser. Choose a day, set a subject filter, or return to the whole cart."></div><figcaption><b>Gallery Browser</b>Choose a day, set a subject filter, or return to the whole cart.</figcaption></figure>
+<figure >
+<div class="frame"><img src="screens/subjects.png" width="160" height="144" alt="Browse by Subject. Dimmed genres are unavailable on this cartridge."></div><figcaption><b>Browse by Subject</b>Dimmed genres are unavailable on this cartridge.</figcaption></figure>
+<figure >
+<div class="frame"><img src="screens/day-picker.png" width="160" height="144" alt="Jump to Day. The center number is the day you’ll open."></div><figcaption><b>Jump to Day</b>The center number is the day you’ll open.</figcaption></figure></div>
+<table>
+<thead>
+<tr><th>Choice</th><th>How to use it</th></tr></thead>
+<tbody>
+<tr><td>Jump to Day</td><td>Tap Left/Right for one available day or hold to scan faster. The picker stops at the cart’s ends. A jumps to the center day.</td></tr>
+<tr><td>Browse by Subject</td><td>All 15 genres are listed. Scroll with the D-pad and apply with A. If the current canvas does not match, the first matching day opens.</td></tr>
+<tr><td>All Canvases</td><td>Remove the filter and browse every canvas on this edition.</td></tr>
+<tr><td>Back</td><td>B returns from a picker to Gallery Browser. B from the browser goes back to the artwork. Start closes the browser or either picker.</td></tr></tbody></table>
+<div class="note mint">Jump to Day searches the whole cartridge. A jump outside your current subject clears the filter. For a day on another cart, look it up in the archive’s day index.</div>
+<footer><span>PLAYER’S MANUAL · COLOR ARCHIVE</span><span class="folio">07</span></footer></section>
+<section id="playlists" class="page">
+<header class="section"><span class="kicker">Canvas Radio</span><span class="kicker">Music and slideshows</span></header>
+<h2>Play a set</h2>
+<p class="lede">From an artwork view, press A for Playlist. Choose a sequence and how long each canvas plays.</p>
+<div class="row wide-left">
+<figure >
+<div class="frame"><img src="screens/playlist.png" width="160" height="144" alt="Playlist. Up/Down chooses a mode. Left/Right changes the bar count."></div><figcaption><b>Playlist</b>Up/Down chooses a mode. Left/Right changes the bar count.</figcaption></figure>
+<div class="stack tight">
+<div class="card purple">
+<h3>Bars per canvas</h3>
+<p>4 · 8 · 16 · 32 · 64 · 128 · 256</p>
+<p><kbd>A</kbd> starts playback. <kbd>B</kbd> closes the menu or stops playback from the gallery.</p></div>
+<div class="card">
+<h3>Musical transitions</h3>
+<p>Every new canvas and tune starts on a downbeat. A slower tune keeps the art on screen longer for the same number of bars.</p></div></div></div>
+<table>
+<thead>
+<tr><th>Mode</th><th>Sequence</th></tr></thead>
+<tbody>
+<tr><td>Ordered</td><td>Follow the active selection in day order and wrap at the end.</td></tr>
+<tr><td>Shuffle</td><td>Play each canvas once per pass and avoid an immediate repeat between passes.</td></tr>
+<tr><td>Same Subject</td><td>Follow days with the current canvas’s subject. The menu counts other matching days. NO OTHER DAYS means playback is unavailable.</td></tr>
+<tr><td>Similar Canvases</td><td>Loop BasePaint Picks on this cart and inside the filter. A single pick plays and stays. NO INCLUDED DAYS prevents playback.</td></tr></tbody></table>
+<div class="note">Info, Detail, and menus pause the slides while music plays. A manual move or jump starts the new tune and refreshes the playlist.</div>
+<footer><span>PLAYER’S MANUAL · COLOR ARCHIVE</span><span class="folio">08</span></footer></section>
+<section id="credits" class="page">
+<header class="section"><span class="kicker">Canvas Radio</span><span class="kicker">Cartridge credits</span></header>
+<h2>Meet the artists</h2>
+<p class="lede">Go to title → Options → Credits. Rankings use the pixels placed on this cartridge’s canvases.</p>
+<div class="row ">
+<figure >
+<div class="frame"><img src="screens/credits.png" width="160" height="144" alt="BasePaint Credits. The count at the top is all contributing artists on this cartridge."></div><figcaption><b>BasePaint Credits</b>The count at the top is all contributing artists on this cartridge.</figcaption></figure>
+<figure >
+<div class="frame"><img src="screens/credit-detail.png" width="160" height="144" alt="BasePaint Artist. The entry lists rank, identity and exact pixels placed."></div><figcaption><b>BasePaint Artist</b>The entry lists rank, identity and exact pixels placed.</figcaption></figure></div>
+<table>
+<thead>
+<tr><th>Control</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td><kbd>UP</kbd> / <kbd>DOWN</kbd></td><td>Move one artist at a time. Hold to scroll.</td></tr>
+<tr><td><kbd>LEFT</kbd> / <kbd>RIGHT</kbd></td><td>Jump ten entries at a time.</td></tr>
+<tr><td><kbd>A</kbd></td><td>Open the selected artist entry.</td></tr>
+<tr><td><kbd>B</kbd></td><td>Return to the list, then Options. A also closes an artist entry.</td></tr></tbody></table>
+<div class="note mint">Where a verified public profile name is available, you’ll see it in the rankings. Other entries show an abbreviated painting wallet.</div>
+<footer><span>PLAYER’S MANUAL · COLOR ARCHIVE</span><span class="folio">09</span></footer></section>
+<section id="replay" class="page">
+<header class="section"><span class="kicker">Canvas Radio</span><span class="kicker">The title idle loop</span></header>
+<h2>Watch it paint</h2>
+<p class="lede">Leave the title untouched to see an original BasePaint replay and the cartridge’s Top 10.</p>
+<div class="row ">
+<figure >
+<div class="frame"><img src="screens/replay.png" width="160" height="144" alt="Canvas Replay. The header shows the title. The side shows the day and palette. The footer counts the contributors."></div><figcaption><b>Canvas Replay</b>The header shows the title. The side shows the day and palette. The footer counts the contributors.</figcaption></figure>
+<figure >
+<div class="frame"><img src="screens/top-ten.png" width="160" height="144" alt="BasePaint Top 10. Ranks, names and exact pixels placed scroll upward from the bottom."></div><figcaption><b>BasePaint Top 10</b>Ranks, names and exact pixels placed scroll upward from the bottom.</figcaption></figure></div>
+<div class="diagram">
+<div class="node"><b>TITLE</b><small>16 bars · 32 seconds</small></div><span class="arrow" aria-hidden="true">→</span>
+<div class="node"><b>REPLAY</b><small>Full animation</small></div><span class="arrow" aria-hidden="true">→</span>
+<div class="node"><b>HOLD</b><small>4 bars · 8 seconds</small></div><span class="arrow" aria-hidden="true">→</span>
+<div class="node"><b>TOP 10</b><small>8 bars · 16 seconds</small></div></div>
+<p>At the end of the Top 10, the title returns and the loop repeats with the next clip. Successive replays cycle through the subjects included on the cartridge.</p>
+<div class="note">Press any button during Replay or Top 10 to return to the title. The idle loop is silent. Its timing uses 120 BPM in 4/4. The leaderboard has a fixed exit prompt.</div>
+<footer><span>PLAYER’S MANUAL · COLOR ARCHIVE</span><span class="folio">10</span></footer></section>
+<section id="archive" class="page">
+<header class="section"><span class="kicker">Canvas Radio</span><span class="kicker">The eight editions</span></header>
+<h2>Pick your cart</h2>
+<p class="lede">The Color archive covers BasePaint Days 1–1206, beginning August 9, 2023.</p>
+<table>
+<thead>
+<tr><th>Cart</th><th>Edition</th><th>Canvases</th></tr></thead>
+<tbody>
+<tr><td>01</td><td>Games &amp; Sci-Fi</td><td>157</td></tr>
+<tr><td>02</td><td>Art &amp; Masterpieces</td><td>127</td></tr>
+<tr><td>03</td><td>Life &amp; Travel</td><td>157</td></tr>
+<tr><td>04</td><td>Animals &amp; Myth</td><td>160</td></tr>
+<tr><td>05</td><td>Nature &amp; Food</td><td>141</td></tr>
+<tr><td>06</td><td>Retro &amp; Spooky</td><td>145</td></tr>
+<tr><td>07</td><td>Internet &amp; Pop Culture</td><td>180</td></tr>
+<tr><td>08</td><td>History &amp; Crypto</td><td>139</td></tr></tbody></table>
+<div class="stack" style="margin-top:12px">
+<div class="card">
+<h3>Find a specific day</h3>
+<p>The day index lists the cartridge, title, date, and subject. Crypto Culture spans Carts 07 and 08. <a href="https://github.com/ryanfoxeth/canvas-radio/releases/tag/v0.3.0">ROMs and canvas day index</a></p></div>
+<div class="card purple">
+<h3>Artwork and credits</h3>
+<p>Canvas art and replays by BasePaint and the contributors of each day. The gameplay images in this manual come from Cart 01. <a href="https://basepaint.xyz/">Explore BasePaint</a></p></div></div>
+<footer><span>PLAYER’S MANUAL · COLOR ARCHIVE</span><span class="folio">11</span></footer></section>
+</body></html>

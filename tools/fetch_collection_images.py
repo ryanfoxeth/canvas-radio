@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fetch the exact artwork listed in a Canvas Radio collection manifest."""
+"""Fetch the exact artwork and optional replays for a Canvas Radio edition."""
 
 from argparse import ArgumentParser
 from concurrent.futures import ThreadPoolExecutor
@@ -25,21 +25,44 @@ def image_records(manifest):
         if not url.startswith("https://") or not re.fullmatch(r"[a-f0-9]{64}", digest):
             raise ValueError(f"Invalid download URL or SHA-256 for {local}")
         paths.add(target)
-        records.append((target, url, digest))
+        records.append((target, url, digest, 2 * 1024 * 1024))
     if not records:
         raise ValueError("The collection has no images")
     return records
 
 
-def fetch_image(record):
-    target, url, expected = record
+def replay_records(snapshot):
+    root = snapshot.resolve().parent
+    paths = set()
+    records = []
+    for clip in json.loads(snapshot.read_text(encoding="utf-8"))["clips"]:
+        local = Path(clip["file"])
+        target = (root / local).resolve()
+        day = clip["day"]
+        url = clip["source_url"]
+        digest = clip["source_sha256"]
+        if local.is_absolute() or root not in target.parents or target in paths or local.suffix != ".mp4":
+            raise ValueError(f"Invalid or repeated replay path: {local}")
+        if (type(day) is not int or not 1 <= day <= 65535
+                or url != f"https://basepaint.net/animations/{day:04d}.mp4"
+                or not re.fullmatch(r"[a-f0-9]{64}", digest)):
+            raise ValueError(f"Invalid BasePaint replay URL or SHA-256 for {local}")
+        paths.add(target)
+        records.append((target, url, digest, 16 * 1024 * 1024))
+    if not records:
+        raise ValueError("The replay snapshot has no clips")
+    return records
+
+
+def fetch_asset(record):
+    target, url, expected, size_limit = record
     if target.is_file() and sha256(target.read_bytes()).hexdigest() == expected:
         return False
 
     result = run([
         "curl", "--fail", "--silent", "--show-error", "--location", "--http1.1",
         "--proto", "=https", "--proto-redir", "=https", "--connect-timeout", "8",
-        "--max-time", "20", "--max-filesize", "2097152", "--retry", "2", url,
+        "--max-time", "20", "--max-filesize", str(size_limit), "--retry", "2", url,
     ], capture_output=True, check=False)
     if result.returncode:
         raise ValueError(result.stderr.decode(errors="replace").strip() or f"curl exited {result.returncode}")
@@ -61,7 +84,7 @@ def fetch_image(record):
 
 def checked_fetch(record):
     try:
-        return fetch_image(record), None
+        return fetch_asset(record), None
     except (OSError, ValueError) as error:
         return False, f"{record[0].name}: {error}"
 
@@ -69,9 +92,12 @@ def checked_fetch(record):
 def main():
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("manifest", type=Path, help="pinned source manifest listing HTTPS URLs and SHA-256 hashes")
+    parser.add_argument("--attract-snapshot", type=Path, help="also fetch the pinned BasePaint replay clips")
     args = parser.parse_args()
     try:
         records = image_records(args.manifest)
+        if args.attract_snapshot:
+            records.extend(replay_records(args.attract_snapshot))
     except (OSError, ValueError, AttributeError, KeyError, TypeError) as error:
         parser.error(str(error))
 
@@ -81,7 +107,7 @@ def main():
     if failures:
         parser.exit(1, "\n".join(failures) + "\n")
     downloaded = sum(fetched for fetched, _ in results)
-    print(f"Verified {len(records)} images ({downloaded} downloaded).")
+    print(f"Verified {len(records)} assets ({downloaded} downloaded).")
 
 
 if __name__ == "__main__":

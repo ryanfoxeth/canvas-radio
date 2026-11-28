@@ -10,9 +10,12 @@ Run with `uv run tools/import_canvases.py`. The source PNGs stay unchanged.
 
 from argparse import ArgumentParser
 from colorsys import rgb_to_hsv
+from collections import Counter
 from datetime import date, timedelta
+from functools import partial
 from hashlib import sha256
 from itertools import combinations
+from math import isfinite
 from pathlib import Path
 import json
 import os
@@ -24,6 +27,8 @@ import unicodedata
 
 import numpy as np
 from PIL import Image
+
+from palette_seams import optimize_tile_colors, stabilize_palette_indices
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -37,6 +42,7 @@ TILE_SIDE = 8
 PALETTE_COUNT = 7
 COLORS_PER_PALETTE = 4
 ART_COLOR_CANDIDATES = 32
+PALETTE_SEAM_TOLERANCE = 0.04
 SWATCH_LIMIT = 24
 FIRST_ART_BANK = 2  # Bank 0 contains fixed code; bank 1 contains the renderers.
 ART_PER_BANK = 3
@@ -49,6 +55,8 @@ FIT_SIDE = 144
 GALLERY_TITLE_SIDE = 112
 GALLERY_TITLE_CHUNK_TILES = (96, 32, 68)
 GALLERY_TITLE_ENTRY_BYTES = (1 + len(GALLERY_TITLE_CHUNK_TILES)) * 3
+CREDIT_PAGE_SIZE = 16
+CREDIT_NAME_LIMIT = 36
 DETAIL_ENTRY_BYTES = 1 + PALETTE_COUNT * COLORS_PER_PALETTE * 2 + DETAIL_MAX_BANDS * 5
 ART_ENTRY_BYTES = (
     PALETTE_COUNT * COLORS_PER_PALETTE * 2
@@ -224,13 +232,16 @@ def render_tiles(tiles, side):
     return Image.fromarray(np.round(reconstructed * (255 / 31)).astype(np.uint8))
 
 
-def tile_art(source):
-    return encode_tiles(source.resize((ART_SIDE, ART_SIDE), Image.Resampling.NEAREST))
+def tile_art(source, encode):
+    return encode(source.resize((ART_SIDE, ART_SIDE), Image.Resampling.NEAREST))
 
 
-def encode_tiles(image):
+def encode_tiles(image, *, seam_weight=0, seam_color_weight=0):
     side = image.width
     colors, indexed = np.unique(np.asarray(image).reshape(-1, 3), axis=0, return_inverse=True)
+    if seam_weight or seam_color_weight:
+        source_lab = oklab(colors / 255)
+        source_tiles = split_tiles(source_lab[indexed].reshape(side, side, 3))
     if len(colors) > ART_COLOR_CANDIDATES:
         image = image.quantize(
             colors=ART_COLOR_CANDIDATES,
@@ -248,7 +259,21 @@ def encode_tiles(image):
     errors = ((original_lab[:, None, :] - gbc_lab[None, :, :]) ** 2).sum(axis=2)
     palettes, attributes = pick_palettes(tile_histograms, errors)
     nearest = errors[:, palettes].argmin(axis=2).T
-    local_indices = nearest[attributes[:, None, None], tiles]
+    if seam_weight:
+        mapped_colors = np.take_along_axis(palettes, nearest, axis=1)
+        nearest_colors = np.moveaxis(mapped_colors[:, tiles], 0, 1)
+        error_by_tile = tile_histograms @ errors[:, palettes].min(axis=2)
+        attributes = stabilize_palette_indices(source_tiles, gbc_lab, nearest_colors, error_by_tile,
+                                               attributes, weight=seam_weight,
+                                               source_tolerance=PALETTE_SEAM_TOLERANCE)
+    if seam_color_weight:
+        source_error = ((source_tiles[..., None, :] - gbc_lab) ** 2).sum(axis=-1)
+        attributes, local_indices = optimize_tile_colors(
+            source_tiles, gbc_lab, source_error, palettes, attributes,
+            weight=seam_color_weight, source_tolerance=PALETTE_SEAM_TOLERANCE,
+        )
+    else:
+        local_indices = nearest[attributes[:, None, None], tiles]
 
     gbc_palettes = pack_rgb555(color_components[palettes.ravel()])
     rendered = color_components[palettes[attributes[:, None, None], local_indices]]
@@ -296,7 +321,7 @@ def stroke_medoid(colors, lab, weights):
     return Image.fromarray(overview)
 
 
-def joint_stroke_tiles(source, target, weights, native_colors):
+def joint_stroke_tiles(source, target, weights, native_colors, *, seam_weight=0, seam_color_weight=0):
     if len(native_colors) > ART_COLOR_CANDIDATES:
         quantized = source.quantize(colors=ART_COLOR_CANDIDATES, dither=Image.Dither.NONE).convert("RGB")
         native_colors = np.unique(rgb555(np.asarray(quantized).reshape(-1, 3)), axis=0)
@@ -323,19 +348,36 @@ def joint_stroke_tiles(source, target, weights, native_colors):
     ], axis=1)
     picked, attributes = pick_palette_indices(tile_errors)
     palettes = candidates[picked]
+    if seam_weight or seam_color_weight:
+        source_tiles = split_tiles(target)
+    if seam_weight:
+        local_indices = tiled[..., palettes].argmin(axis=-1)
+        nearest = palettes[np.arange(PALETTE_COUNT), local_indices]
+        nearest_colors = np.moveaxis(nearest, -1, 1).reshape(-1, PALETTE_COUNT, TILE_SIDE, TILE_SIDE)
+        attributes = stabilize_palette_indices(source_tiles, palette_lab, nearest_colors,
+                                               tile_errors[:, picked], attributes, weight=seam_weight,
+                                               source_tolerance=PALETTE_SEAM_TOLERANCE)
+    if seam_color_weight:
+        shape = (-1, TILE_SIDE, TILE_SIDE, len(native_colors))
+        attributes, indices = optimize_tile_colors(
+            source_tiles, palette_lab, tiled.reshape(shape), palettes, attributes,
+            weight=seam_color_weight, source_tolerance=PALETTE_SEAM_TOLERANCE,
+        )
+        indices = indices.reshape(-1, TILE_SIDE * TILE_SIDE)
+    else:
+        indices = np.take_along_axis(tiled, palettes[attributes, None, :], axis=2).argmin(axis=2)
     per_tile = palettes[attributes]
-    indices = np.take_along_axis(tiled, per_tile[:, None, :], axis=2).argmin(axis=2)
     colors = np.take_along_axis(per_tile, indices, axis=1)
     encoded = pack_rgb555(native_colors[palettes.ravel()])
     preview = render_tiles(native_colors[colors].reshape(-1, TILE_SIDE, TILE_SIDE, 3), ART_SIDE)
     return encoded, attributes, pack_tile_bits(indices.reshape(-1, TILE_SIDE, TILE_SIDE)), preview
 
 
-def adaptive_overview(source):
+def adaptive_overview(source, encode, seam_weight, seam_color_weight):
     # The original 144-pixel archive needs a mild resize. Keep its existing
     # pixel-art sampling, and reserve adaptive filtering for a true 2:1 shrink.
     if source.size != (ART_SIDE * 2, ART_SIDE * 2):
-        return tile_art(source), "nearest"
+        return tile_art(source, encode), "nearest"
     pixels = np.asarray(source)
     colors = two_pixel_cells(pixels)
     lab = oklab(colors / 255)
@@ -343,14 +385,15 @@ def adaptive_overview(source):
     weights = 1 + 2.3 * strokes
     native_colors = np.unique(rgb555(pixels.reshape(-1, 3)), axis=0)
     if len(native_colors) <= COLORS_PER_PALETTE:
-        return encode_tiles(stroke_medoid(colors, lab, weights)), "stroke-medoid"
+        return encode(stroke_medoid(colors, lab, weights)), "stroke-medoid"
 
-    area = encode_tiles(source.resize((ART_SIDE, ART_SIDE), Image.Resampling.BOX))
+    area = encode(source.resize((ART_SIDE, ART_SIDE), Image.Resampling.BOX))
     if not strokes.any():
         return area, "area"
     totals = weights.sum(axis=2)
     target = (lab * weights[..., None]).sum(axis=2) / totals[..., None]
-    joint = joint_stroke_tiles(source, target, totals, native_colors)
+    joint = joint_stroke_tiles(source, target, totals, native_colors,
+                               seam_weight=seam_weight, seam_color_weight=seam_color_weight)
 
     def error(preview):
         target_lab = oklab(rgb555(np.asarray(preview)) / 31)
@@ -367,19 +410,19 @@ def adaptive_overview(source):
     return area, "area"
 
 
-def build_overview(source, requested):
+def build_overview(source, requested, *, encode=encode_tiles, seam_weight=0, seam_color_weight=0):
     if requested == "adaptive":
-        return adaptive_overview(source)
+        return adaptive_overview(source, encode, seam_weight, seam_color_weight)
     if requested == "area-stroke" and source.size == (ART_SIDE * 2, ART_SIDE * 2):
         pixels = np.asarray(source)
         cells = two_pixel_cells(pixels)
         strokes = thin_strokes(pixels, cells, oklab(cells / 255))
         weights = 1 + 0.85 * strokes
         targets = (cells * weights[..., None]).sum(axis=2) / weights.sum(axis=2, keepdims=True)
-        return encode_tiles(Image.fromarray(np.rint(targets).astype(np.uint8))), "area-stroke"
+        return encode(Image.fromarray(np.rint(targets).astype(np.uint8))), "area-stroke"
     if requested in ("area", "area-stroke"):
-        return encode_tiles(source.resize((ART_SIDE, ART_SIDE), Image.Resampling.BOX)), "area"
-    return tile_art(source), "nearest"
+        return encode(source.resize((ART_SIDE, ART_SIDE), Image.Resampling.BOX)), "area"
+    return tile_art(source, encode), "nearest"
 
 
 def apply_display_palette(source, replacements):
@@ -394,7 +437,7 @@ def apply_display_palette(source, replacements):
     return Image.fromarray(remapped)
 
 
-def thumbnail_art(source, carried_palettes):
+def thumbnail_art(source, carried_palettes, *, seam_weight=0, seam_color_weight=0):
     thumbnail = source.resize((THUMBNAIL_SIDE, THUMBNAIL_SIDE), Image.Resampling.BOX)
     tiles = split_tiles(np.asarray(thumbnail))
     tile_lab = oklab(tiles / 255)
@@ -403,8 +446,23 @@ def thumbnail_art(source, carried_palettes):
     colors = np.stack([words & 31, (words >> 5) & 31, (words >> 10) & 31], axis=-1)
     palette_lab = oklab(colors / 31)
     errors = ((tile_lab[:, :, :, None, None] - palette_lab) ** 2).sum(axis=-1)
-    attributes = errors.min(axis=-1).sum(axis=(1, 2)).argmin(axis=1)
-    pixels = errors[np.arange(len(tiles)), :, :, attributes].argmin(axis=-1)
+    error_by_tile = errors.min(axis=-1).sum(axis=(1, 2))
+    attributes = error_by_tile.argmin(axis=1)
+    if seam_weight:
+        nearest = errors.argmin(axis=-1) + np.arange(PALETTE_COUNT) * COLORS_PER_PALETTE
+        nearest_colors = np.moveaxis(nearest, -1, 1)
+        attributes = stabilize_palette_indices(tile_lab, palette_lab.reshape(-1, 3), nearest_colors,
+                                               error_by_tile, attributes, weight=seam_weight,
+                                               source_tolerance=PALETTE_SEAM_TOLERANCE)
+    if seam_color_weight:
+        palette_indices = np.arange(len(carried_palettes)).reshape(words.shape)
+        shape = (-1, TILE_SIDE, TILE_SIDE, len(carried_palettes))
+        attributes, pixels = optimize_tile_colors(
+            tile_lab, palette_lab.reshape(-1, 3), errors.reshape(shape), palette_indices,
+            attributes, weight=seam_color_weight, source_tolerance=PALETTE_SEAM_TOLERANCE,
+        )
+    else:
+        pixels = errors[np.arange(len(tiles)), :, :, attributes].argmin(axis=-1)
 
     rendered = colors[attributes[:, None, None], pixels]
     return attributes | 0x08, pack_tile_bits(pixels), render_tiles(rendered, THUMBNAIL_SIDE)
@@ -462,11 +520,12 @@ def finish_import(generated, generated_src):
     for path in generated_src.glob("canvas_*.c"):
         is_generated_name = re.fullmatch(
             r"canvas_(?:art_\d+|catalog_page_\d+|detail_(?:bank_\d+|(?:fit_)?page_\d+|catalog"
-            r"|title_(?:bank_\d+|page_\d+|catalog)))\.c",
+            r"|title_(?:bank_\d+|page_\d+|catalog))|credits_(?:bank_\d+|catalog)|attract_(?:bank_\d+|catalog))\.c",
             path.name,
         )
         if path not in generated and is_generated_name:
-            if path.read_bytes().startswith(b"/* Generated by tools/import_canvases.py. */\n"):
+            generator = "import_attract" if path.name.startswith("canvas_attract_") else "import_canvases"
+            if path.read_bytes().startswith(f"/* Generated by tools/{generator}.py. */\n".encode("ascii")):
                 path.unlink()
 
 
@@ -603,16 +662,7 @@ def gallery_title_chunks(palettes, attributes, tiles, compressor):
     return chunks
 
 
-def generate_gallery_title(generated, generated_src, items, bank_usage, first_catalog_bank, page_count):
-    prefix = "canvas_detail_title"
-    header = "/* Generated by tools/import_canvases.py. */"
-    include = '#include "gallery_title.h"'
-    for offset in range(0, len(items), CATALOG_PAGE_SIZE):
-        page = items[offset:offset + CATALOG_PAGE_SIZE]
-        bank_usage[first_catalog_bank + offset // CATALOG_PAGE_SIZE] += len(page) * GALLERY_TITLE_ENTRY_BYTES
-
-    records = [(f"canvas_title_{day}_{index}", chunk)
-               for day, chunks in items for index, chunk in enumerate(chunks)]
+def pack_bank_records(records, bank_usage, overflow):
     banks = {}
     locations = {}
     last_bank = max(bank_usage)
@@ -624,12 +674,28 @@ def generate_gallery_title(generated, generated_src, items, bank_usage, first_ca
         else:
             last_bank += 1
             if last_bank > LAST_ROM_BANK:
-                raise ValueError(f"Gallery title art for {len(items)} canvases exceeds the 4 MiB ROM bank budget")
+                raise ValueError(overflow)
             bank = last_bank
             bank_usage[bank] = 0
         bank_usage[bank] += size
         banks.setdefault(bank, []).append((symbol, chunk))
         locations[symbol] = bank
+    return last_bank, banks, locations
+
+
+def generate_gallery_title(generated, generated_src, items, bank_usage, first_catalog_bank, page_count):
+    prefix = "canvas_detail_title"
+    header = "/* Generated by tools/import_canvases.py. */"
+    include = '#include "gallery_title.h"'
+    for offset in range(0, len(items), CATALOG_PAGE_SIZE):
+        page = items[offset:offset + CATALOG_PAGE_SIZE]
+        bank_usage[first_catalog_bank + offset // CATALOG_PAGE_SIZE] += len(page) * GALLERY_TITLE_ENTRY_BYTES
+
+    records = [(f"canvas_title_{day}_{index}", chunk)
+               for day, chunks in items for index, chunk in enumerate(chunks)]
+    last_bank, banks, locations = pack_bank_records(
+        records, bank_usage, f"Gallery title art for {len(items)} canvases exceeds the 4 MiB ROM bank budget"
+    )
 
     for bank, contents in banks.items():
         source = [header, f"#pragma bank {bank}", "#include <stdint.h>", ""]
@@ -658,6 +724,117 @@ def generate_gallery_title(generated, generated_src, items, bank_usage, first_ca
     directory.extend(("};", ""))
     generated[generated_src / f"{prefix}_catalog.c"] = "\n".join(directory)
     return last_bank
+
+
+def load_canvas_credits(path, entries):
+    snapshot = json.loads(path.read_text())
+    by_day = snapshot["by_day"]
+    profiles = snapshot.get("profiles", {})
+    if not isinstance(by_day, dict) or not isinstance(profiles, dict):
+        raise ValueError("expected by_day and profiles objects")
+
+    totals = Counter()
+    for entry in entries:
+        day = entry["day"]
+        contributors = by_day.get(str(day))
+        if not isinstance(contributors, dict) or not contributors:
+            raise ValueError(f"Day {day} has no verified contributor list")
+        for wallet, pixels in contributors.items():
+            if not re.fullmatch(r"0x[0-9a-f]{40}", wallet) or type(pixels) is not int or pixels <= 0:
+                raise ValueError(f"Day {day} has an invalid contributor record")
+        if entry.get("artists") is not None and len(contributors) != entry["artists"]:
+            raise ValueError(f"Day {day} contributor count differs from its canvas metadata")
+        if entry.get("placements") is not None and sum(contributors.values()) != entry["placements"]:
+            raise ValueError(f"Day {day} pixel total differs from its canvas metadata")
+        totals.update(contributors)
+
+    if len(totals) > 65535 or max(totals.values()) > 0xffffffff:
+        raise ValueError("contributor rank or pixel total exceeds the ROM record size")
+
+    names = {}
+    for wallet in totals:
+        raw_name = profiles.get(wallet)
+        if raw_name is None:
+            continue
+        if not isinstance(raw_name, str):
+            raise ValueError("expected public display names as strings")
+        name = unicodedata.normalize("NFKD", raw_name).encode("ascii", "ignore").decode("ascii").upper()
+        name = " ".join(re.sub(r"[^A-Z0-9 .@_'&+\-]", " ", name).split())
+        if re.search(r"[A-Z0-9]", name) and len(name) <= CREDIT_NAME_LIMIT:
+            names[wallet] = name
+    duplicates = Counter(names.values())
+    return [{"wallet": wallet, "pixels": pixels,
+             "display_name": names[wallet] if wallet in names and duplicates[names[wallet]] == 1 else None}
+            for wallet, pixels in sorted(totals.items(), key=lambda item: (-item[1], item[0]))], snapshot
+
+
+def generate_credits(generated, generated_src, credits, bank_usage, *, delta_counts=False):
+    header = "/* Generated by tools/import_canvases.py. */"
+    wallet_labels = set()
+    records = []
+    for offset in range(0, len(credits), CREDIT_PAGE_SIZE):
+        packed = bytearray()
+        previous = None
+        for credit in credits[offset:offset + CREDIT_PAGE_SIZE]:
+            name = credit["display_name"]
+            pixels = credit["pixels"]
+            if delta_counts and previous is not None:
+                difference = previous - pixels
+                while difference >= 128:
+                    packed.append(128 | (difference & 127))
+                    difference >>= 7
+                packed.append(difference)
+            else:
+                packed.extend(pixels.to_bytes(4, "little"))
+            previous = pixels
+            packed.append(len(name) if name else 0)
+            if name:
+                packed.extend(name.encode("ascii"))
+            else:
+                wallet = credit["wallet"]
+                label = bytes.fromhex(wallet[2:10] + wallet[-8:])
+                if label in wallet_labels:
+                    raise ValueError(f"Credits contain an ambiguous abbreviated wallet: {wallet}")
+                wallet_labels.add(label)
+                packed.extend(label)
+        records.append((f"canvas_credits_{offset // CREDIT_PAGE_SIZE}", packed))
+
+    last_bank, banks, locations = pack_bank_records(
+        records, bank_usage, f"Credits for {len(credits)} artists exceed the 4 MiB ROM bank budget"
+    )
+    for bank, contents in banks.items():
+        source = [header, f"#pragma bank {bank}", "#include <stdint.h>", ""]
+        for symbol, chunk in contents:
+            source.extend((f"const uint8_t {symbol}[] = " + c_array(chunk, indent=0, suffix=";"), ""))
+        generated[generated_src / f"canvas_credits_bank_{bank}.c"] = "\n".join(source)
+    generated[generated_src / "canvas_credits_catalog.c"] = "\n".join([
+        header,
+        '#include "credits.h"',
+        "",
+        *(f"extern const uint8_t {symbol}[];" for symbol, _ in records),
+        "",
+        "const CreditPage canvas_credit_pages[CREDIT_PAGE_COUNT] = {",
+        *(f"    {{ {symbol}, {locations[symbol]} }}," for symbol, _ in records),
+        "};",
+        "",
+    ])
+    return last_bank
+
+
+def validate_attract_selection(clips, entries):
+    if not 2 <= len(clips) <= 254:
+        raise ValueError("attract mode requires between 2 and 254 animations")
+    subjects = {entry['day']: entry.get('subject') for entry in entries}
+    days = [clip['day'] for clip in clips]
+    if len(set(days)) != len(days) or any(not subjects.get(day) for day in days):
+        raise ValueError("attract animations must use distinct canvases from this cartridge")
+    sequence = [subjects[day] for day in days]
+    cartridge_subjects = {subject for subject in subjects.values() if subject}
+    cycle = sequence[:len(cartridge_subjects)]
+    if set(cycle) != cartridge_subjects or sequence != cycle * (len(sequence) // len(cycle)):
+        raise ValueError("attract animations must cycle evenly through this cartridge's subjects")
+    for clip, subject in zip(clips, sequence):
+        clip['subject'] = subject
 
 
 def select_entries(entries, day_args, subject_args):
@@ -737,7 +914,9 @@ def load_artwork_overrides(path):
     for day, override in overrides.items():
         if not re.fullmatch(r"[1-9][0-9]{0,4}", day) or int(day) > 65535:
             raise ValueError(f"invalid BasePaint day {day!r}")
-        if not isinstance(override, dict) or set(override) - {"overview_filter", "palette_rgb555"}:
+        if not isinstance(override, dict) or set(override) - {
+            "overview_filter", "palette_rgb555", "palette_seam_weight", "palette_seam_color_weight"
+        }:
             raise ValueError(f"invalid artwork override fields for Day {day}")
         current = {}
         if "overview_filter" in override:
@@ -745,6 +924,12 @@ def load_artwork_overrides(path):
             if requested not in OVERVIEW_FILTERS:
                 raise ValueError(f"unknown artwork overview filter for Day {day}: {requested!r}")
             current["overview_filter"] = requested
+        for field in ("palette_seam_weight", "palette_seam_color_weight"):
+            if field in override:
+                weight = override[field]
+                if type(weight) not in (int, float) or weight < 0 or not isfinite(weight):
+                    raise ValueError(f"invalid {field} for Day {day}: {weight!r}")
+                current[field] = weight
         if "palette_rgb555" in override:
             palette = override["palette_rgb555"]
             if not isinstance(palette, dict):
@@ -805,6 +990,10 @@ def main():
     parser.add_argument("--fit-choices", type=Path, help="day-specific full-height Fit filter choices")
     parser.add_argument("--gallery-title", action="store_true",
                         help="encode complete 112×112 artwork for the Title gallery view")
+    parser.add_argument("--credits-snapshot", type=Path,
+                        help="include a verified BasePaint contributor list for the selected days")
+    parser.add_argument("--attract-snapshot", type=Path,
+                        help="include balanced pairs of original animations in the title idle loop")
     parser.add_argument("--alternate-music", action="store_true",
                         help="include private alternate scores from the local assignments and score header")
     args = parser.parse_args()
@@ -812,6 +1001,8 @@ def main():
         parser.error("--full-height-fit requires --detail")
     if args.fit_choices and not args.full_height_fit:
         parser.error("--fit-choices requires --full-height-fit")
+    if args.attract_snapshot and not args.credits_snapshot:
+        parser.error("--attract-snapshot requires --credits-snapshot for the Top 10")
 
     output_root = args.output_root.resolve()
     source_file = args.source_manifest.resolve()
@@ -821,14 +1012,19 @@ def main():
                       or similar_file != DEFAULT_SOURCE.with_name("similar_sources.json").resolve())
     if output_root in (ROOT, DEFAULT_OUTPUT.resolve()) and (
         custom_sources or args.days or args.subjects or args.detail or args.overview_filter != "nearest"
-        or args.artwork_overrides or args.alternate_music or (output_root == ROOT and args.gallery_title)
+        or args.artwork_overrides or args.alternate_music or args.credits_snapshot
+        or (output_root == ROOT and args.gallery_title)
     ):
         parser.error("a custom archive, subset, art mode, or alternate music requires a separate --output-root")
     generated_src = output_root / "src"
     generated_assets = output_root / "assets"
     artwork_file = args.artwork_overrides.resolve() if args.artwork_overrides else None
     fit_file = args.fit_choices.resolve() if args.fit_choices else None
-    if (generated_assets / "manifest.json").resolve() in (source_file, similar_file, artwork_file, fit_file):
+    credits_file = args.credits_snapshot.resolve() if args.credits_snapshot else None
+    attract_file = args.attract_snapshot.resolve() if args.attract_snapshot else None
+    if (generated_assets / "manifest.json").resolve() in (
+        source_file, similar_file, artwork_file, fit_file, credits_file, attract_file
+    ):
         parser.error("the generated manifest must differ from the input files")
     try:
         source_manifest = json.loads(source_file.read_text())
@@ -837,6 +1033,12 @@ def main():
         )
     except (OSError, ValueError, KeyError) as error:
         parser.error(str(error))
+    credits, credit_snapshot = [], {}
+    if credits_file:
+        try:
+            credits, credit_snapshot = load_canvas_credits(credits_file, entries)
+        except (OSError, TypeError, ValueError, KeyError) as error:
+            parser.error(f"invalid credits snapshot {credits_file}: {error}")
     days = [entry["day"] for entry in entries]
     art_bank_count = (len(days) + ART_PER_BANK - 1) // ART_PER_BANK
     page_count = (len(days) + CATALOG_PAGE_SIZE - 1) // CATALOG_PAGE_SIZE
@@ -929,11 +1131,17 @@ def main():
         profile = music_profile(day, stats, placements, checksum)
         override = artwork_overrides.get(day, {})
         replacements = override.get("palette_rgb555")
+        seam_weight = override.get("palette_seam_weight", 0)
+        seam_color_weight = override.get("palette_seam_color_weight", 0)
+        encode = partial(encode_tiles, seam_weight=seam_weight, seam_color_weight=seam_color_weight)
         display_source = apply_display_palette(source, replacements)
         (palettes, attributes, tiles, preview), chosen_filter = build_overview(
-            display_source, override.get("overview_filter", args.overview_filter)
+            display_source, override.get("overview_filter", args.overview_filter),
+            encode=encode, seam_weight=seam_weight, seam_color_weight=seam_color_weight,
         )
-        thumbnail_attributes, thumbnail_tiles, thumbnail_preview = thumbnail_art(display_source, palettes)
+        thumbnail_attributes, thumbnail_tiles, thumbnail_preview = thumbnail_art(
+            display_source, palettes, seam_weight=seam_weight, seam_color_weight=seam_color_weight,
+        )
         if args.preview_dir:
             preview.save(args.preview_dir / f"{day}.png")
             thumbnail_preview.save(args.preview_dir / f"{day}-thumbnail.png")
@@ -1046,7 +1254,7 @@ def main():
             imported_entry["artwork_override"] = override
         if args.gallery_title:
             title_image = display_source.resize((GALLERY_TITLE_SIDE, GALLERY_TITLE_SIDE), Image.Resampling.LANCZOS)
-            title_palettes, title_attrs, title_tiles, title_preview = encode_tiles(title_image)
+            title_palettes, title_attrs, title_tiles, title_preview = encode(title_image)
             chunks = gallery_title_chunks(title_palettes, title_attrs, title_tiles, title_compressor)
             title_items.append((day, chunks))
             imported_entry["gallery_title_dimensions"] = list(title_image.size)
@@ -1057,7 +1265,7 @@ def main():
             if args.preview_dir:
                 title_preview.save(args.preview_dir / f"{day}-gallery-title.png")
         if args.detail:
-            native_palettes, native_attrs, native_tiles, native_preview = encode_tiles(display_source)
+            native_palettes, native_attrs, native_tiles, native_preview = encode(display_source)
             tiles_per_side = source.width // TILE_SIDE
             detail_items.append((tiles_per_side, native_palettes,
                                  detail_bands(day, tiles_per_side, native_tiles, native_attrs)))
@@ -1070,7 +1278,7 @@ def main():
                     fit_filter = "native"
                 else:
                     (fit_palettes, fit_attrs, fit_tiles, fit_preview), fit_filter = choose_fit(
-                        display_source, encode_tiles, oklab, preferred=fit_choices.get(day)
+                        display_source, encode, oklab, preferred=fit_choices.get(day)
                     )
                     fit_tiles_per_side = FIT_SIDE // TILE_SIDE
                     fit_items.append((
@@ -1132,6 +1340,21 @@ def main():
                                                first_catalog_bank, page_count)
         except ValueError as error:
             parser.error(str(error))
+    attract_clips = []
+    if attract_file:
+        from import_attract import generate_attract
+
+        try:
+            last_bank, attract_clips = generate_attract(generated, generated_src, attract_file, bank_usage)
+            validate_attract_selection(attract_clips, entries)
+        except (OSError, ValueError, KeyError, TypeError) as error:
+            parser.error(f"invalid attract snapshot {attract_file}: {error}")
+    if credits:
+        try:
+            last_bank = generate_credits(generated, generated_src, credits, bank_usage,
+                                         delta_counts=bool(attract_clips))
+        except ValueError as error:
+            parser.error(str(error))
     generated[generated_src / "canvas_catalog.inc"] = "\n".join([
         "/* Generated by tools/import_canvases.py. */",
         f"#define CANVAS_COUNT {len(days)}u",
@@ -1143,6 +1366,10 @@ def main():
         *(["#define CANVAS_HAS_FIT 1"] if args.full_height_fit else []),
         *(["#define CANVAS_HAS_GALLERY_TITLE 1"] if args.gallery_title else []),
         *(["#define CANVAS_HAS_ALTERNATE_MUSIC 1"] if included_tracks else []),
+        *([f"#define CANVAS_CREDIT_COUNT {len(credits)}u"] if credits else []),
+        *(["#define CANVAS_HAS_ATTRACT_VIDEO 1", f"#define CANVAS_ATTRACT_CLIP_COUNT {len(attract_clips)}u"]
+          if attract_clips else []),
+        *(["#define CANVAS_HAS_CREDIT_DELTAS 1"] if attract_clips else []),
         "#define CANVAS_SUBJECT_NAMES { \\",
         *(f"    {json.dumps(subject)}, \\" for subject in subjects),
         '    "Unknown" \\',
@@ -1166,6 +1393,7 @@ def main():
                 "detail": args.detail,
                 **({"full_height_fit": True} if args.full_height_fit else {}),
                 **({"gallery_title": True} if args.gallery_title else {}),
+                **({"credited_artists": len(credits)} if credits else {}),
             },
             "archive_date_convention": {
                 "calendar": "Published archive date, or the day after the painting date when unavailable",
@@ -1184,6 +1412,11 @@ def main():
                 "rom_filter": "Preserve source rank, retain only days included in the ROM, and remove duplicates and the anchor day.",
             },
             "alternate_music": included_credits,
+            **({"attract_clips": attract_clips} if attract_clips else {}),
+            **({"artist_credits": {"source": credit_snapshot.get("source"),
+                                   "metric": credit_snapshot.get("metric"),
+                                   "verified_at": credit_snapshot.get("verified_at"),
+                                   "contributors": credits}} if credits else {}),
             "rom_subjects": subjects,
             "canvases": imported,
         },

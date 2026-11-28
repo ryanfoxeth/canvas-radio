@@ -1,0 +1,34 @@
+{
+  "clips": [
+    {
+      "day": 1,
+      "file": "art/1-animation.mp4",
+      "source_url": "https://basepaint.net/animations/0001.mp4",
+      "source_sha256": "ac55163f372893ea643514a6025865a1df56c2264d63d05afbf9c0fcee339805",
+      "picture_side": 96,
+      "sample_fps": 6,
+      "colors": 16,
+      "stability": 0.003
+    },
+    {
+      "day": 1127,
+      "file": "art/1127-animation.mp4",
+      "source_url": "https://basepaint.net/animations/1127.mp4",
+      "source_sha256": "1190a601e6b43718acb13f7d0e3057395ccbedc1ed3e4955af7fcfff1af46f1c",
+      "picture_side": 96,
+      "sample_fps": 6,
+      "colors": 16,
+      "stability": 0.003
+    },
+    {
+      "day": 1091,
+      "file": "art/1091-animation.mp4",
+      "source_url": "https://basepaint.net/animations/1091.mp4",
+      "source_sha256": "0017ce295b8a0ecdb785dd2855227b6330405c69c7c831393d5c3594b105f4ff",
+      "picture_side": 96,
+      "sample_fps": 6,
+      "colors": 16,
+      "stability": 0.003
+    }
+  ]
+}

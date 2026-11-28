@@ -70,6 +70,7 @@ TITLE_DROP, TITLE_MENU, TITLE_OPTIONS = range(3)
 TITLE_MAP = 0x9800
 TITLE_FONT_FIRST = 104
 TITLE_LABEL_FIRST = TITLE_FONT_FIRST + 51 + 50
+TITLE_COVER_ROWS_BY_LABEL = {12: 7, 17: 11}
 GALLERY_BROWSE_CHOICES = ("JUMP TO DAY", "BROWSE BY SUBJECT", "ALL CANVASES")
 ALL_SUBJECTS = 255
 BASEPAINT_GENRES = (
@@ -1810,11 +1811,18 @@ def title_text(emulator, row, *, left=0):
 def require_title_covers(emulator, symbols, catalog):
     subjects = {entry.get("rom_subject_id") for entry in catalog} - {None, ALL_SUBJECTS}
     cover_count = state_value(emulator, symbols, TITLE_COVER_COUNT_SYMBOL)
-    labels = title_row_tiles(emulator, 17)
     if cover_count != len(subjects):
         raise RuntimeError(f"Title cover count {cover_count} disagrees with the {len(subjects)} included subjects")
-    if cover_count and labels != list(range(TITLE_LABEL_FIRST, TITLE_LABEL_FIRST + 20)):
-        raise RuntimeError("Title menu accepted input before committing its cover labels")
+    if cover_count:
+        title_cover_row(emulator)
+
+
+def title_cover_row(emulator):
+    expected = list(range(TITLE_LABEL_FIRST, TITLE_LABEL_FIRST + 20))
+    for label_row, cover_row in TITLE_COVER_ROWS_BY_LABEL.items():
+        if title_row_tiles(emulator, label_row) == expected:
+            return cover_row
+    raise RuntimeError("Title menu accepted input before committing its cover labels")
 
 
 def require_title_art(emulator, symbols, title, intro):
@@ -1823,10 +1831,12 @@ def require_title_art(emulator, symbols, title, intro):
         raise RuntimeError("The blue title intro or white logo did not render")
     cover_count = state_value(emulator, symbols, TITLE_COVER_COUNT_SYMBOL)
     if cover_count:
-        extents = ((56, 88, 96, 128),) if cover_count == 1 else ((32, 88, 72, 128), (88, 88, 128, 128))
+        top = title_cover_row(emulator) * 8
+        left_edges = (56,) if cover_count == 1 else (32, 88)
+        extents = ((left, top, left + 40, top + 40) for left in left_edges)
         if any(title.crop(extent).getcolors(1) is not None for extent in extents):
             raise RuntimeError("Title cover artwork did not render in its thumbnail region")
-    elif title.crop((0, 88, 160, 144)).getcolors(1) != [(160 * 56, title.getpixel((0, 0)))]:
+    elif title.crop((0, 112, 160, 144)).getcolors(1) != [(160 * 32, title.getpixel((0, 0)))]:
         raise RuntimeError("A title with no subjects displayed stale covers or labels")
 
 
