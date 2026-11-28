@@ -695,7 +695,7 @@ def verify_audible_hold(emulator, symbols, index, limit, action):
     require_state(emulator, symbols, index, True, action)
 
 
-def verify_slideshow_pause(emulator, symbols, index, gallery_frame, limit, count):
+def verify_slideshow_pause(emulator, symbols, index, gallery_frame, limit, count, destination):
     choose_playlist(emulator, symbols, index, ORDERED)
     start_playlist(emulator, symbols, index, ORDERED)
     if count == 1:
@@ -726,6 +726,18 @@ def verify_slideshow_pause(emulator, symbols, index, gallery_frame, limit, count
 
     tap(emulator, "select", settle=CLOSE_SETTLE_FRAMES)
     actual = state_value(emulator, symbols, INDEX_SYMBOL)
+    if state_value(emulator, symbols, QUEUE_BARS_SYMBOL) == 0:
+        # The old index stays published while the queued slide fades and uploads.
+        if state_value(emulator, symbols, QUEUE_SYMBOL) != next_index:
+            raise RuntimeError("Info resumed into an unexpected queued canvas")
+        for _ in range(TAP_FRAMES):
+            emulator.tick(render=True, sound=False)
+            actual = state_value(emulator, symbols, INDEX_SYMBOL)
+            if actual == next_index and state_value(emulator, symbols, QUEUE_BARS_SYMBOL):
+                break
+        else:
+            raise RuntimeError("The downbeat transition did not settle after closing Info")
+        require_canvas_art(emulator.screen.image.convert("RGB"), destination)
     if actual == index:
         require_state(emulator, symbols, index, True, "Select returns from Data to the paused slide")
         require_artwork(emulator, gallery_frame, "Select returns from Data to the paused slide")
@@ -1931,6 +1943,12 @@ def boot_gallery(emulator, symbols, args, *, inspect_title=False):
     return frames
 
 
+def visible_tune_profile(entry):
+    profile = entry["music_profile"]
+    return (profile["tempo"], profile["tonic"], profile["mode"], profile["groove"],
+            min(profile["density"], 2), entry.get("alternate_track"))
+
+
 def capture_gallery(args):
     with args.rom.open("rb") as rom_file:
         rom_file.seek(0x143)
@@ -1987,7 +2005,8 @@ def capture_gallery(args):
                 if index in args.samples:
                     info_frames[index] = pages
             if index in args.anchors:
-                verify_slideshow_pause(emulator, symbols, index, frame, args.playlist_frame_limit, len(catalog))
+                verify_slideshow_pause(emulator, symbols, index, frame, args.playlist_frame_limit, len(catalog),
+                                       catalog[(index + 1) % len(catalog)])
                 tap(emulator, "left")
                 require_state(emulator, symbols, index, False, f"Browse returns to day {day}")
                 require_artwork(emulator, frame, f"Browse returns to day {day}")
@@ -2021,9 +2040,12 @@ def capture_gallery(args):
         if not all(entry.get("art_rgb555_sha256") for entry in catalog) and len(set(tested_hashes)) != len(catalog):
             raise RuntimeError("The gallery did not render distinct artwork for the unhashed catalog")
         pages = [[info_frames[index][page] for index in args.samples] for page in range(len(PAGE_NAMES))]
-        for name, page_frames in zip(PAGE_NAMES, pages):
-            if len({hashlib.sha256(frame.tobytes()).digest() for frame in page_frames}) != len(args.samples):
-                raise RuntimeError(f"The gallery did not render distinct {name} pages for the samples")
+        for page, page_frames in enumerate(pages):
+            expected = len(args.samples)
+            if page == TUNE_PAGE and all(catalog[index].get("music_profile") for index in args.samples):
+                expected = len({visible_tune_profile(catalog[index]) for index in args.samples})
+            if len({hashlib.sha256(frame.tobytes()).digest() for frame in page_frames}) < expected:
+                raise RuntimeError(f"The gallery did not render distinct {PAGE_NAMES[page]} pages for the samples")
         print(f"Verified Browse order, day labels and artwork for {len(catalog)} canvases.")
         print("Verified Info on days " + ", ".join(str(catalog[index]["day"]) for index in sorted(info_cases)) + ".")
         print("Verified precise day seeking, hold acceleration and endpoints, plus Ordered and Shuffle playback.")

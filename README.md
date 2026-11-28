@@ -4,9 +4,20 @@ An offline pixel-art gallery and generative chiptune player for Game Boy Color a
 
 ## Downloads
 
-| Edition | Canvases | Download |
-| --- | ---: | --- |
-| Games & Sci-Fi | 157 | [Game Boy Color ROM](https://github.com/ryanfoxeth/canvas-radio/releases/download/v0.1.0/CanvasRadio-Games-and-Sci-Fi-v0.1.0.gbc) · [Release notes and checksum](https://github.com/ryanfoxeth/canvas-radio/releases/tag/v0.1.0) |
+The eight-cartridge archive covers BasePaint Days 1–1206. Download the [complete archive ZIP](https://github.com/ryanfoxeth/canvas-radio/releases/download/v0.2.0/CanvasRadio-Archive-Days-1-1206.zip) or pick an edition below. Use the [canvas day index](https://github.com/ryanfoxeth/canvas-radio/releases/download/v0.2.0/Canvas-Day-Index.csv) to find the cartridge for a specific canvas. [Release notes and checksums](https://github.com/ryanfoxeth/canvas-radio/releases/tag/v0.2.0)
+
+| Cart | Edition | Canvases | Download |
+| ---: | --- | ---: | --- |
+| 01 | [Games & Sci-Fi](collections/games-and-sci-fi) | 157 | [ROM](https://github.com/ryanfoxeth/canvas-radio/releases/download/v0.2.0/CanvasRadio-01-Games-and-Sci-Fi.gbc) |
+| 02 | [Art & Masterpieces](collections/art-and-masterpieces) | 127 | [ROM](https://github.com/ryanfoxeth/canvas-radio/releases/download/v0.2.0/CanvasRadio-02-Art-and-Masterpieces.gbc) |
+| 03 | [Life & Travel](collections/life-and-travel) | 157 | [ROM](https://github.com/ryanfoxeth/canvas-radio/releases/download/v0.2.0/CanvasRadio-03-Life-and-Travel.gbc) |
+| 04 | [Animals & Myth](collections/animals-and-myth) | 160 | [ROM](https://github.com/ryanfoxeth/canvas-radio/releases/download/v0.2.0/CanvasRadio-04-Animals-and-Myth.gbc) |
+| 05 | [Nature & Food](collections/nature-and-food) | 141 | [ROM](https://github.com/ryanfoxeth/canvas-radio/releases/download/v0.2.0/CanvasRadio-05-Nature-and-Food.gbc) |
+| 06 | [Retro & Spooky](collections/retro-and-spooky) | 145 | [ROM](https://github.com/ryanfoxeth/canvas-radio/releases/download/v0.2.0/CanvasRadio-06-Retro-and-Spooky.gbc) |
+| 07 | [Internet & Pop Culture](collections/internet-and-pop-culture) | 180 | [ROM](https://github.com/ryanfoxeth/canvas-radio/releases/download/v0.2.0/CanvasRadio-07-Internet-and-Pop-Culture.gbc) |
+| 08 | [History & Crypto](collections/history-and-crypto) | 139 | [ROM](https://github.com/ryanfoxeth/canvas-radio/releases/download/v0.2.0/CanvasRadio-08-History-and-Crypto.gbc) |
+
+Cart 01 matches the original Games & Sci-Fi release. Crypto Culture is the only subject split across two cartridges. Its canvases through Day 442 are on Cart 07, and those starting at Day 457 are on Cart 08.
 
 Open the `.gbc` in a Game Boy Color emulator such as [SameBoy](https://sameboy.github.io/). For real hardware, use a Game Boy Color or Chromatic and a writable cartridge that supports a 4 MiB MBC5 ROM. Load the file with the tool for your cartridge. The original monochrome Game Boy cannot run this Color-only ROM. The download contains the converted artwork and runs offline.
 
@@ -53,7 +64,7 @@ The import script measures each source image and reduces the measurements and me
 
 The cartridge displays image measurements rounded to one decimal percentage point. The importer uses full precision to select the music.
 
-## Build the Games & Sci-Fi edition
+## Build a released edition
 
 Install [GBDK 4.5.0](https://github.com/gbdk-2020/gbdk-2020/releases/tag/4.5.0), Python 3.12 or later, GNU Make, and curl. Set `GBDK_HOME` to the extracted folder containing `bin/lcc` and `bin/gbcompress`, or put both on `PATH`.
 
@@ -65,7 +76,9 @@ make fetch-edition PYTHON=.venv/bin/python
 make edition PYTHON=.venv/bin/python
 ```
 
-The fetch step reads the [edition's source list](collections/games-and-sci-fi/canvas_sources.json), downloads the 157 original PNGs from BasePaint, and checks each against its pinned SHA-256. The build writes `build/collections/games-and-sci-fi/CanvasRadio.gbc`. Its local `assets/manifest.json` records each included day, source link, artwork hash, recommendation list, and music profile.
+These commands build Games & Sci-Fi by default. Pass `EDITION=<folder>` to both `make` commands to build another edition. Use its folder name from the Downloads table, such as `EDITION=life-and-travel`.
+
+The fetch step downloads the edition's original PNGs from BasePaint and checks each against its pinned SHA-256. The build writes `build/collections/<edition>/CanvasRadio.gbc`. The accompanying `assets/manifest.json` records each included day, source link, artwork hash, recommendation list, and music profile.
 
 For emulator checks, install `pyboy==2.7.0` into the same environment. The capture target checks the gallery, menus, zoom, and playlists, then records sample tunes from the emulated sound hardware.
 
@@ -103,7 +116,7 @@ Pass `--artwork-overrides assets/artwork_overrides.json` to include the hand-tun
 
 `--days` accepts explicit day numbers and inclusive ranges, such as `--days 5 16 40-60`. Combining `--days` and `--subjects` includes the canvases matching either selection. An expanded archive can supply its own `--source-manifest` and optional `--similar-snapshot`. The importer sorts by BasePaint day, builds the day lookup, and filters every recommendation against the assembled collection. Jump to Day accepts original day numbers up to 65535.
 
-For future releases, keep one source and recommendation snapshot per edition under `collections/<edition>/`. Build it with `make fetch-edition EDITION=<edition>` and `make edition EDITION=<edition>`. Attach each verified ROM to a [versioned release](https://github.com/ryanfoxeth/canvas-radio/releases) as `CanvasRadio-<Edition>-v<Version>.gbc` with a matching `.sha256` file, and add it to the Downloads table. A release can contain several editions.
+For future releases, keep one source and recommendation snapshot per edition under `collections/<edition>/`. Build it with `make fetch-edition EDITION=<edition>` and `make edition EDITION=<edition>`. Attach each verified ROM to a [versioned release](https://github.com/ryanfoxeth/canvas-radio/releases) with a checksum and add it to the Downloads table. A release can contain several individually downloadable editions.
 
 ## Artwork and credits
 

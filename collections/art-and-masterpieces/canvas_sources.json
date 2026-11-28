@@ -1,0 +1,3444 @@
+{
+  "art_credit": "BasePaint and the contributing artists of each canvas",
+  "art_license": "CC0-1.0",
+  "license_source": "https://basepaint.xyz/about",
+  "metadata_verified_at": "2026-11-27T22:21:28+00:00",
+  "canvases": [
+    {
+      "day": 12,
+      "title": "Banksy",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2023-08-21",
+      "artists": 492,
+      "placements": 75164,
+      "minted": 588,
+      "palette_hex": [
+        "#F5EBF1",
+        "#A7A2A8",
+        "#1A191C",
+        "#9C131B"
+      ],
+      "page": "https://basepaint.xyz/canvas/12",
+      "image_url": "https://basepaint.xyz/api/art/image?day=12&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "54ce6157ae6b8aa2d42ba2623ed25415d87498318cc286950dd7a126006b2335",
+      "local_image": "art/12.png"
+    },
+    {
+      "day": 15,
+      "title": "Trip",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2023-08-24",
+      "artists": 332,
+      "placements": 60927,
+      "minted": 1716,
+      "palette_hex": [
+        "#2E2482",
+        "#73F7B2",
+        "#EB4B95",
+        "#FFFDB8"
+      ],
+      "page": "https://basepaint.xyz/canvas/15",
+      "image_url": "https://basepaint.xyz/api/art/image?day=15&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "319b87b4a2d4d73ca4e7a761e8d4c3a4a7b28137e3e46524d34ab1e596a659b9",
+      "local_image": "art/15.png"
+    },
+    {
+      "day": 33,
+      "title": "Starry Night",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2023-09-11",
+      "artists": 684,
+      "placements": 96366,
+      "minted": 751,
+      "palette_hex": [
+        "#063056",
+        "#4a6a9d",
+        "#9fc5e8",
+        "#ffd966",
+        "#fff2cc"
+      ],
+      "page": "https://basepaint.xyz/canvas/33",
+      "image_url": "https://basepaint.xyz/api/art/image?day=33&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "b5bf55c5731ec7c74db9a12526a89b4e98f56a4791f1bce8cbcea9d7721b206a",
+      "local_image": "art/33.png"
+    },
+    {
+      "day": 36,
+      "title": "Warhol",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2023-09-14",
+      "artists": 539,
+      "placements": 89922,
+      "minted": 647,
+      "palette_hex": [
+        "#eb038a",
+        "#f1e903",
+        "#e1a0a1",
+        "#010101"
+      ],
+      "page": "https://basepaint.xyz/canvas/36",
+      "image_url": "https://basepaint.xyz/api/art/image?day=36&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "f53e28d7dba86a6bc7d831e0dd754d0e99f87a434eed96ef888921fd02aafc4c",
+      "local_image": "art/36.png"
+    },
+    {
+      "day": 41,
+      "title": "Moroccan Zellij",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2023-09-19",
+      "artists": 598,
+      "placements": 92247,
+      "minted": 714,
+      "palette_hex": [
+        "#0e0e0e",
+        "#4f34b7",
+        "#d33bab",
+        "#7df6e9",
+        "#f1fafa"
+      ],
+      "page": "https://basepaint.xyz/canvas/41",
+      "image_url": "https://basepaint.xyz/api/art/image?day=41&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "594f4bca622911907db10eebeb3a933255c708583f24ac38b5a1e1d30d0fb028",
+      "local_image": "art/41.png"
+    },
+    {
+      "day": 61,
+      "title": "beeple",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2023-10-09",
+      "artists": 679,
+      "placements": 112208,
+      "minted": 592,
+      "palette_hex": [
+        "#3a242c",
+        "#eff6d9"
+      ],
+      "page": "https://basepaint.xyz/canvas/61",
+      "image_url": "https://basepaint.xyz/api/art/image?day=61&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "313daae31f0ca58e4e48dfc702694336261eb35b52f32a67395e677567060684",
+      "local_image": "art/61.png"
+    },
+    {
+      "day": 96,
+      "title": "Leonardo da Vinci",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2023-11-13",
+      "artists": 585,
+      "placements": 93660,
+      "minted": 207,
+      "palette_hex": [
+        "#282d3c",
+        "#5b5d70",
+        "#74838c",
+        "#ffc4b8",
+        "#f69197"
+      ],
+      "page": "https://basepaint.xyz/canvas/96",
+      "image_url": "https://basepaint.xyz/api/art/image?day=96&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "c891f5f13d1f65ac3ef595385f7e29629b503ebc86eec1468f371acc529e72a5",
+      "local_image": "art/96.png"
+    },
+    {
+      "day": 124,
+      "title": "Museum of Illusion",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2023-12-11",
+      "artists": 538,
+      "placements": 86462,
+      "minted": 536,
+      "palette_hex": [
+        "#f2e7c9",
+        "#413c58",
+        "#a3c4bc",
+        "#bfd7b5",
+        "#e7efc5"
+      ],
+      "page": "https://basepaint.xyz/canvas/124",
+      "image_url": "https://basepaint.net/v3/0124.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "628faf02d207a7bc4806882a15b774fd7578e6584769c6637882c6544aaa96d6",
+      "local_image": "art/124.png"
+    },
+    {
+      "day": 142,
+      "title": "Glitch Art",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2023-12-29",
+      "artists": 530,
+      "placements": 98594,
+      "minted": 382,
+      "palette_hex": [
+        "#250340",
+        "#9538c2",
+        "#f09151",
+        "#fdf4bf"
+      ],
+      "page": "https://basepaint.xyz/canvas/142",
+      "image_url": "https://basepaint.net/v3/0142.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "3cbe6d7324d208159e3af5770a8098b5d6136e7cd40a06659abb5d5c0df42da2",
+      "local_image": "art/142.png"
+    },
+    {
+      "day": 152,
+      "title": "Sketchbook",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2024-01-08",
+      "artists": 414,
+      "placements": 106277,
+      "minted": 273,
+      "palette_hex": [
+        "#f1e5ce",
+        "#b5929a",
+        "#464452"
+      ],
+      "page": "https://basepaint.xyz/canvas/152",
+      "image_url": "https://basepaint.net/v3/0152.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "e702b39764d78354534d96f8864bb9d942158e6b0cd5a51ab78cd1d7dfde58b5",
+      "local_image": "art/152.png"
+    },
+    {
+      "day": 175,
+      "title": "Origami",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2024-01-31",
+      "artists": 450,
+      "placements": 97713,
+      "minted": 269,
+      "palette_hex": [
+        "#970d46",
+        "#957d6e",
+        "#bab770",
+        "#dec89b"
+      ],
+      "page": "https://basepaint.xyz/canvas/175",
+      "image_url": "https://basepaint.net/v3/0175.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "b6721058f7999bf9f885938a73a0c1764edea434676e6bfa24cffc8a71700713",
+      "local_image": "art/175.png"
+    },
+    {
+      "day": 201,
+      "title": "Stained Glass Window",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2024-02-26",
+      "artists": 545,
+      "placements": 110177,
+      "minted": 1826,
+      "palette_hex": [
+        "#252842",
+        "#d33e5b",
+        "#ec4227",
+        "#e8970d",
+        "#dcc02c"
+      ],
+      "page": "https://basepaint.xyz/canvas/201",
+      "image_url": "https://basepaint.net/v3/0201.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "1df45849a14ab79fc08b05694b23634cf651c27c5039d09d3c91681098419939",
+      "local_image": "art/201.png"
+    },
+    {
+      "day": 206,
+      "title": "Graffiti Wall",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2024-03-02",
+      "artists": 596,
+      "placements": 115356,
+      "minted": 886,
+      "palette_hex": [
+        "#1c5763",
+        "#f5716c",
+        "#fba966",
+        "#d1d073",
+        "#89c8b0"
+      ],
+      "page": "https://basepaint.xyz/canvas/206",
+      "image_url": "https://basepaint.net/v3/0206.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "6354d71edebdee7687fe46d4ddcfa5abc76b45f4b3d184c3a995ca6e26a010ff",
+      "local_image": "art/206.png"
+    },
+    {
+      "day": 241,
+      "title": "Persian carpets",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2024-04-06",
+      "artists": 496,
+      "placements": 102920,
+      "minted": 707,
+      "palette_hex": [
+        "#854f74",
+        "#dc5b95",
+        "#f381b4",
+        "#ecd5c1"
+      ],
+      "page": "https://basepaint.xyz/canvas/241",
+      "image_url": "https://basepaint.net/v3/0241.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "459393a8e58ec3e696ae19600fa80c244f49a4cff281d0db2d5d1e8f5b20faa6",
+      "local_image": "art/241.png"
+    },
+    {
+      "day": 249,
+      "title": "Self Portraits",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2024-04-14",
+      "artists": 481,
+      "placements": 111306,
+      "minted": 473,
+      "palette_hex": [
+        "#f8f4cf",
+        "#a0a194",
+        "#5a605f",
+        "#3a3337",
+        "#242636"
+      ],
+      "page": "https://basepaint.xyz/canvas/249",
+      "image_url": "https://basepaint.net/v3/0249.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "cb8e91bc5deea867d1ac732769e3587c5cae18569b1226631bb32d3d7d6ecc5e",
+      "local_image": "art/249.png"
+    },
+    {
+      "day": 251,
+      "title": "Abstract Art",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2024-04-16",
+      "artists": 482,
+      "placements": 112211,
+      "minted": 486,
+      "palette_hex": [
+        "#1cf386",
+        "#2cd6e0",
+        "#c067e3",
+        "#c83d7e",
+        "#9dfe5d"
+      ],
+      "page": "https://basepaint.xyz/canvas/251",
+      "image_url": "https://basepaint.net/v3/0251.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "30d2974e84c305f6c373c1bbd4cfd106cd5875be38f4d0de6fae4ab9501b419b",
+      "local_image": "art/251.png"
+    },
+    {
+      "day": 261,
+      "title": "Minimalism",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2024-04-26",
+      "artists": 531,
+      "placements": 121239,
+      "minted": 764,
+      "palette_hex": [
+        "#4b5c57",
+        "#ad9b7d",
+        "#fbf5ef",
+        "#bfb2ba"
+      ],
+      "page": "https://basepaint.xyz/canvas/261",
+      "image_url": "https://basepaint.net/v3/0261.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "ce3ba75bb2586d0cacf0ce87bd9db5af99fa15334b203735579352607acdc9ef",
+      "local_image": "art/261.png"
+    },
+    {
+      "day": 271,
+      "title": "Watercolor",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2024-05-06",
+      "artists": 450,
+      "placements": 103419,
+      "minted": 384,
+      "palette_hex": [
+        "#eaefed",
+        "#7dcbc1",
+        "#6596a3",
+        "#8e5b63",
+        "#7f3746"
+      ],
+      "page": "https://basepaint.xyz/canvas/271",
+      "image_url": "https://basepaint.net/v3/0271.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "841cb7c91818ff3f2b48ba4dfa61b9d663ad5b28083e904896e3b4f6e25c9ac6",
+      "local_image": "art/271.png"
+    },
+    {
+      "day": 288,
+      "title": "Sculpture",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2024-05-23",
+      "artists": 437,
+      "placements": 104167,
+      "minted": 323,
+      "palette_hex": [
+        "#1f1f29",
+        "#413a42",
+        "#596070",
+        "#96a2b3",
+        "#eaf0d8"
+      ],
+      "page": "https://basepaint.xyz/canvas/288",
+      "image_url": "https://basepaint.net/v3/0288.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "8954c5b8ad99839dc7b4335d7a340da6b72ebccb68da0982b9c54462ccb69a05",
+      "local_image": "art/288.png"
+    },
+    {
+      "day": 298,
+      "title": "Small Brush Showoff I",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2024-06-02",
+      "artists": 392,
+      "placements": 86499,
+      "minted": 323,
+      "palette_hex": [
+        "#242524",
+        "#545051",
+        "#68747d",
+        "#cadac2",
+        "#eceb9b",
+        "#ffffcd"
+      ],
+      "page": "https://basepaint.xyz/canvas/298",
+      "image_url": "https://basepaint.net/v3/0298.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "62e67ff469870b250ef92725919be8940ef541029bf66a093a2b5c8e4a42db2e",
+      "local_image": "art/298.png"
+    },
+    {
+      "day": 390,
+      "title": "Silk Screen",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2024-09-02",
+      "artists": 253,
+      "placements": 116209,
+      "minted": 237,
+      "palette_hex": [
+        "#fbd6ad",
+        "#f19386",
+        "#a54371",
+        "#4c388a"
+      ],
+      "page": "https://basepaint.xyz/canvas/390",
+      "image_url": "https://basepaint.net/v3/0390.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "ba34db7b1c00fef8a3f6d2f96597d0762f8d735e0bb8cf3d2a0d22f715617390",
+      "local_image": "art/390.png"
+    },
+    {
+      "day": 391,
+      "title": "Japanese Irezumi Tattoo",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2024-09-03",
+      "artists": 232,
+      "placements": 110018,
+      "minted": 234,
+      "palette_hex": [
+        "#7e415f",
+        "#af6e8c",
+        "#e29dbc",
+        "#dc5c45",
+        "#ff8d71",
+        "#ffbea0",
+        "#ae023c",
+        "#21c0a2",
+        "#008f73",
+        "#66f3d3"
+      ],
+      "page": "https://basepaint.xyz/canvas/391",
+      "image_url": "https://basepaint.net/v3/0391.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "11519aad689af5d70ef5d8e508de9844fdad817e1e0ebb9b55a6917ea684531b",
+      "local_image": "art/391.png"
+    },
+    {
+      "day": 396,
+      "title": "Dada Collage",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2024-09-08",
+      "artists": 209,
+      "placements": 123734,
+      "minted": 227,
+      "palette_hex": [
+        "#50443d",
+        "#7e8e9a",
+        "#a7bba4",
+        "#ceca99",
+        "#f0dcae"
+      ],
+      "page": "https://basepaint.xyz/canvas/396",
+      "image_url": "https://basepaint.net/v3/0396.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "380c13b42318fc36527edc1f616a7a9ad3f83719df5c8947eba4f68f8ed35e35",
+      "local_image": "art/396.png"
+    },
+    {
+      "day": 399,
+      "title": "Macaroni Art Masterpiece",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2024-09-11",
+      "artists": 228,
+      "placements": 114284,
+      "minted": 255,
+      "palette_hex": [
+        "#00303b",
+        "#4e494c",
+        "#d4984a",
+        "#ffffc7",
+        "#e3cb9c",
+        "#f6c75d"
+      ],
+      "page": "https://basepaint.xyz/canvas/399",
+      "image_url": "https://basepaint.net/v3/0399.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "b1b2024572666fac0ac7b99786faf8410159b868d0d621aa20c44691a09e67c0",
+      "local_image": "art/399.png"
+    },
+    {
+      "day": 409,
+      "title": "Pinkyblu",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2024-09-21",
+      "artists": 203,
+      "placements": 130243,
+      "minted": 237,
+      "palette_hex": [
+        "#2159ff",
+        "#ffb1bf"
+      ],
+      "page": "https://basepaint.xyz/canvas/409",
+      "image_url": "https://basepaint.net/v3/0409.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "25f539b6b5499e475ea75a581308ea14c2d0bef149f24107017a45f7098b1cb0",
+      "local_image": "art/409.png"
+    },
+    {
+      "day": 428,
+      "title": "The Snake",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2024-10-10",
+      "artists": 224,
+      "placements": 123952,
+      "minted": 277,
+      "palette_hex": [
+        "#ffffff",
+        "#f2cd9f",
+        "#ea986b",
+        "#e54444",
+        "#aa476c",
+        "#683b55",
+        "#101010"
+      ],
+      "page": "https://basepaint.xyz/canvas/428",
+      "image_url": "https://basepaint.net/v3/0428.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "bfd89a7579f912d0d965213e259fccc67230719a649acfdad690167216e22b84",
+      "local_image": "art/428.png"
+    },
+    {
+      "day": 440,
+      "title": "Oops! All Dithering",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2024-10-22",
+      "artists": 224,
+      "placements": 127945,
+      "minted": 217,
+      "palette_hex": [
+        "#27151d",
+        "#813f55",
+        "#a11919",
+        "#dd4922",
+        "#f7cd48",
+        "#ffff7a"
+      ],
+      "page": "https://basepaint.xyz/canvas/440",
+      "image_url": "https://basepaint.net/v3/0440.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "7397c215a06fb3fb4458d771307993da3d0176c8e820544a1d6162b423cde40a",
+      "local_image": "art/440.png"
+    },
+    {
+      "day": 443,
+      "title": "The Worst Canvas So Far",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2024-10-25",
+      "artists": 239,
+      "placements": 144797,
+      "minted": 209,
+      "palette_hex": [
+        "#363a58",
+        "#6d7b8a",
+        "#ddcec7",
+        "#d3d167",
+        "#ffff97"
+      ],
+      "page": "https://basepaint.xyz/canvas/443",
+      "image_url": "https://basepaint.net/v3/0443.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "adf677b15506daaa056e5620d2322d3b5cde3b44ae3b39c566bda0795bab6b1c",
+      "local_image": "art/443.png"
+    },
+    {
+      "day": 448,
+      "title": "Tibetan Sand Mandala",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2024-10-30",
+      "artists": 216,
+      "placements": 128375,
+      "minted": 264,
+      "palette_hex": [
+        "#1c2a40",
+        "#208980",
+        "#f6df9f",
+        "#cd5151",
+        "#6f2027"
+      ],
+      "page": "https://basepaint.xyz/canvas/448",
+      "image_url": "https://basepaint.net/v3/0448.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "101cc8294c02359d0686343c6e9a7d1e8126986c2596e8ddfcbe232a1324ce10",
+      "local_image": "art/448.png"
+    },
+    {
+      "day": 449,
+      "title": "#Inktober2024",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2024-10-31",
+      "artists": 207,
+      "placements": 135175,
+      "minted": 246,
+      "palette_hex": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "page": "https://basepaint.xyz/canvas/449",
+      "image_url": "https://basepaint.net/v3/0449.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "1820ad2e3169fd80f3f84d9c8efc11bab67855b6e29d78c921077de76668c711",
+      "local_image": "art/449.png"
+    },
+    {
+      "day": 470,
+      "title": "Primitivism",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2024-11-21",
+      "artists": 177,
+      "placements": 122007,
+      "minted": 214,
+      "palette_hex": [
+        "#000000",
+        "#1d2b53",
+        "#5f574f",
+        "#83769c",
+        "#29adff",
+        "#c2c3c7",
+        "#fff1e8"
+      ],
+      "page": "https://basepaint.xyz/canvas/470",
+      "image_url": "https://basepaint.net/v3/0470.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "cc392bc5137cc2ca84bd2a800745358467763ae8039861930853b0160b83c0d0",
+      "local_image": "art/470.png"
+    },
+    {
+      "day": 488,
+      "title": "Chinese Blue & White Porcelain",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2024-12-09",
+      "artists": 185,
+      "placements": 138661,
+      "minted": 191,
+      "palette_hex": [
+        "#964049",
+        "#641022",
+        "#da7e7b",
+        "#9ed5f3",
+        "#496aa8",
+        "#6b8ec3",
+        "#2f4d96",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/488",
+      "image_url": "https://basepaint.net/v3/0488.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "4192d697da0fc38ca2bad16a0e538b446bcf1b7847ee1ceaaa3931614563c922",
+      "local_image": "art/488.png"
+    },
+    {
+      "day": 509,
+      "title": "Chakras",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2024-12-30",
+      "artists": 168,
+      "placements": 139870,
+      "minted": 166,
+      "palette_hex": [
+        "#6f625a",
+        "#c0774f",
+        "#f6a67c",
+        "#f77166",
+        "#bf403b",
+        "#ffa294",
+        "#ecd26a",
+        "#b2dbb1",
+        "#82a981",
+        "#547a54",
+        "#e4ffe3"
+      ],
+      "page": "https://basepaint.xyz/canvas/509",
+      "image_url": "https://basepaint.net/v3/0509.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "09389238e17352b8555f0472f476a36c3956625f3cf6799f286282ad3b042b11",
+      "local_image": "art/509.png"
+    },
+    {
+      "day": 517,
+      "title": "Persian Miniature",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-01-07",
+      "artists": 152,
+      "placements": 128730,
+      "minted": 143,
+      "palette_hex": [
+        "#f9d28d",
+        "#d5a14a",
+        "#90915a",
+        "#635146",
+        "#283338"
+      ],
+      "page": "https://basepaint.xyz/canvas/517",
+      "image_url": "https://basepaint.net/v3/0517.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "d34a4ee3a6b73a5a786dd25ab7e2f25721c78413519f9a35aaa408baa1f1e87a",
+      "local_image": "art/517.png"
+    },
+    {
+      "day": 521,
+      "title": "Art Deco Poster",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-01-11",
+      "artists": 154,
+      "placements": 139706,
+      "minted": 165,
+      "palette_hex": [
+        "#323236",
+        "#b5695d",
+        "#bdceaa",
+        "#657580",
+        "#e8ce92"
+      ],
+      "page": "https://basepaint.xyz/canvas/521",
+      "image_url": "https://basepaint.net/v3/0521.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "e744b0da0b52700feed523da874057fc7b7dd92e1338c8b3a0d1c787c3e4c04b",
+      "local_image": "art/521.png"
+    },
+    {
+      "day": 522,
+      "title": "Cubism Orchids",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-01-12",
+      "artists": 163,
+      "placements": 131462,
+      "minted": 143,
+      "palette_hex": [
+        "#2e1b4c",
+        "#551a7c",
+        "#c357a5",
+        "#f888d7",
+        "#ffbaff",
+        "#ffedff",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/522",
+      "image_url": "https://basepaint.net/v3/0522.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "788f812532b21ebc933e98cab162f9561bb00d84bdffb061360cfb03ce2323fa",
+      "local_image": "art/522.png"
+    },
+    {
+      "day": 531,
+      "title": "A Single Cup of Water",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-01-21",
+      "artists": 158,
+      "placements": 136190,
+      "minted": 144,
+      "palette_hex": [
+        "#201c3b",
+        "#512c59",
+        "#7e5686",
+        "#ae83b6",
+        "#467c83",
+        "#44a8a2",
+        "#92e6d4",
+        "#c5ffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/531",
+      "image_url": "https://basepaint.net/v3/0531.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "b2b177f9444bc0b679128803b599d2f935d9a1940f5e410866675d861bf7c6f9",
+      "local_image": "art/531.png"
+    },
+    {
+      "day": 534,
+      "title": "Ikebana",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-01-24",
+      "artists": 126,
+      "placements": 118476,
+      "minted": 132,
+      "palette_hex": [
+        "#c7ddb7",
+        "#e9eac7",
+        "#cbc58a",
+        "#ce9768",
+        "#ad4d45"
+      ],
+      "page": "https://basepaint.xyz/canvas/534",
+      "image_url": "https://basepaint.net/v3/0534.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "6a79c72c5b6cab5af6e2b65175afb654fe7bda0509ee69f703bc25c5f7189e37",
+      "local_image": "art/534.png"
+    },
+    {
+      "day": 542,
+      "title": "Bas-Relief",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-02-01",
+      "artists": 150,
+      "placements": 123309,
+      "minted": 124,
+      "palette_hex": [
+        "#fef9f9",
+        "#e7dde3",
+        "#c0afba",
+        "#a292a0",
+        "#776277",
+        "#493a4b",
+        "#17101b"
+      ],
+      "page": "https://basepaint.xyz/canvas/542",
+      "image_url": "https://basepaint.net/v3/0542.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "6d1614c4a1fa54a41cfd983232582f437eca4ea8a6c4a5d8204bf36a88bda857",
+      "local_image": "art/542.png"
+    },
+    {
+      "day": 546,
+      "title": "The Last Supper with Kittens",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-02-05",
+      "artists": 138,
+      "placements": 144689,
+      "minted": 120,
+      "palette_hex": [
+        "#712a39",
+        "#420013",
+        "#a83640",
+        "#d5894f",
+        "#ffb97d",
+        "#d3d735",
+        "#daed9c",
+        "#ffffce"
+      ],
+      "page": "https://basepaint.xyz/canvas/546",
+      "image_url": "https://basepaint.net/v3/0546.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "be2a494a6ac7f362164a61253be613d051ecac858636d8152618e3ce671bb433",
+      "local_image": "art/546.png"
+    },
+    {
+      "day": 551,
+      "title": "Magic Window",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-02-10",
+      "artists": 137,
+      "placements": 115390,
+      "minted": 131,
+      "palette_hex": [
+        "#1c1626",
+        "#067368",
+        "#6dc49d",
+        "#9ff7ce",
+        "#f9f0b9",
+        "#ffffec"
+      ],
+      "page": "https://basepaint.xyz/canvas/551",
+      "image_url": "https://basepaint.net/v3/0551.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "e9a5f19cce26a28f292536ca04b8e97c5d73e92f79ec6611cd052bf36a3b9924",
+      "local_image": "art/551.png"
+    },
+    {
+      "day": 567,
+      "title": "The Birth of Venus",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-02-26",
+      "artists": 123,
+      "placements": 120298,
+      "minted": 112,
+      "palette_hex": [
+        "#a8c8a6",
+        "#6d8d8a",
+        "#655057",
+        "#cb8175",
+        "#e2a97e",
+        "#f0cf8e",
+        "#f6edcd"
+      ],
+      "page": "https://basepaint.xyz/canvas/567",
+      "image_url": "https://basepaint.net/v3/0567.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "4aee54d910e2d2a30b1e65891c4b2eb7d2076b5b5070ab01a0378daef369c16c",
+      "local_image": "art/567.png"
+    },
+    {
+      "day": 605,
+      "title": "Masks",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-04-05",
+      "artists": 102,
+      "placements": 149743,
+      "minted": 166,
+      "palette_hex": [
+        "#1fbf77",
+        "#9fbf8f",
+        "#dfc787",
+        "#ffffbf",
+        "#672707",
+        "#cf3707",
+        "#ff7717",
+        "#ffbf47",
+        "#676717",
+        "#578f27",
+        "#77cf57",
+        "#afff77",
+        "#af3757",
+        "#df578f",
+        "#ff8f8f",
+        "#ffcf9f"
+      ],
+      "page": "https://basepaint.xyz/canvas/605",
+      "image_url": "https://basepaint.net/v3/0605.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "1bcfd22d40a3cd0bfce1db0363ce3c2a504f132a0034e4063a581f7bb305b9d2",
+      "local_image": "art/605.png"
+    },
+    {
+      "day": 606,
+      "title": "Still Life Painting",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-04-06",
+      "artists": 108,
+      "placements": 129595,
+      "minted": 203,
+      "palette_hex": [
+        "#3c3669",
+        "#4d4585",
+        "#5e70a6",
+        "#769ab3",
+        "#88adbd",
+        "#9ec6c9",
+        "#b6dbda",
+        "#ed987c",
+        "#d17b73",
+        "#bf5f5f",
+        "#a84a5e",
+        "#8c3657",
+        "#69304c",
+        "#401e2f"
+      ],
+      "page": "https://basepaint.xyz/canvas/606",
+      "image_url": "https://basepaint.net/v3/0606.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "64cb39f3f1d626ae9faf823666607d5d21db41306ff230b8fa1d3c8bf3e78f58",
+      "local_image": "art/606.png"
+    },
+    {
+      "day": 608,
+      "title": "Door",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-04-08",
+      "artists": 97,
+      "placements": 143574,
+      "minted": 149,
+      "palette_hex": [
+        "#2d1c1b",
+        "#4f342b",
+        "#735044",
+        "#b76b53",
+        "#e48362",
+        "#ff9f72",
+        "#ffcb94",
+        "#ffffd5"
+      ],
+      "page": "https://basepaint.xyz/canvas/608",
+      "image_url": "https://basepaint.net/v3/0608.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "91f3761ef63a1cee9a9fc1595896363b69b4e99c7c3574067833a456d2a47de1",
+      "local_image": "art/608.png"
+    },
+    {
+      "day": 609,
+      "title": "Lincoln in BasePaintVision",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-04-09",
+      "artists": 107,
+      "placements": 119715,
+      "minted": 216,
+      "palette_hex": [
+        "#bae9cd",
+        "#7de4d2",
+        "#3fded7",
+        "#1fc1e0",
+        "#00a5e8",
+        "#007bf4",
+        "#0052ff",
+        "#1d36bc",
+        "#37247f",
+        "#1e1665",
+        "#000000"
+      ],
+      "page": "https://basepaint.xyz/canvas/609",
+      "image_url": "https://basepaint.net/v3/0609.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "c4b2f5496b685548c54caa71c68eb3da2d152ecd4f5f6e9cdcd3b12edef00637",
+      "local_image": "art/609.png"
+    },
+    {
+      "day": 612,
+      "title": "Totems",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-04-12",
+      "artists": 94,
+      "placements": 109484,
+      "minted": 160,
+      "palette_hex": [
+        "#3a0b33",
+        "#75285f",
+        "#b32e7c",
+        "#da3c69",
+        "#e86363",
+        "#f58a6e",
+        "#f6c78f",
+        "#e6e1ad",
+        "#adcb96",
+        "#4c7865",
+        "#164c56"
+      ],
+      "page": "https://basepaint.xyz/canvas/612",
+      "image_url": "https://basepaint.net/v3/0612.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "985d64a119a19e59b9b043a898f50d2a4f83780084930983cf33b06ca1d22efb",
+      "local_image": "art/612.png"
+    },
+    {
+      "day": 615,
+      "title": "Pop Art",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-04-15",
+      "artists": 105,
+      "placements": 135326,
+      "minted": 173,
+      "palette_hex": [
+        "#302387",
+        "#ff3796",
+        "#00faac",
+        "#fffdaf"
+      ],
+      "page": "https://basepaint.xyz/canvas/615",
+      "image_url": "https://basepaint.net/v3/0615.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "40b5ea84b2f2fe48f756dff953b77d7c27b928428f458899f2fbdae7d4794e3e",
+      "local_image": "art/615.png"
+    },
+    {
+      "day": 616,
+      "title": "Base Mosaic",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-04-16",
+      "artists": 95,
+      "placements": 122286,
+      "minted": 176,
+      "palette_hex": [
+        "#483659",
+        "#5a657c",
+        "#6c8b88",
+        "#9a5762",
+        "#b48a60",
+        "#bdb39f",
+        "#322437",
+        "#000000"
+      ],
+      "page": "https://basepaint.xyz/canvas/616",
+      "image_url": "https://basepaint.net/v3/0616.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "01c563abc82c290e34be4d49807f4db46f74bc7d6e2ecfc861bf182c375f6d9c",
+      "local_image": "art/616.png"
+    },
+    {
+      "day": 619,
+      "title": "Exquisite Corpse",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-04-19",
+      "artists": 108,
+      "placements": 143892,
+      "minted": 158,
+      "palette_hex": [
+        "#a38152",
+        "#d2c19c",
+        "#e8dbcb",
+        "#74a5bc",
+        "#5273a3",
+        "#354a8a",
+        "#232a73",
+        "#1c155f",
+        "#2a0033",
+        "#000000",
+        "#56320e",
+        "#8a4235"
+      ],
+      "page": "https://basepaint.xyz/canvas/619",
+      "image_url": "https://basepaint.net/v3/0619.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "0ad712d7a394939fa1b6fd5a964d7bb3443c547817640639300c70dca04f2ad7",
+      "local_image": "art/619.png"
+    },
+    {
+      "day": 623,
+      "title": "Low poly",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-04-23",
+      "artists": 112,
+      "placements": 139330,
+      "minted": 153,
+      "palette_hex": [
+        "#040026",
+        "#004bc0",
+        "#0097ec",
+        "#00f3fc",
+        "#ffbcff",
+        "#d569f6",
+        "#6c1fd3"
+      ],
+      "page": "https://basepaint.xyz/canvas/623",
+      "image_url": "https://basepaint.net/v3/0623.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "e2ec987984966c1ba1473849a5e067aae0b09967b4480ad5ef900467d27f1565",
+      "local_image": "art/623.png"
+    },
+    {
+      "day": 627,
+      "title": "Graph Paper",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-04-27",
+      "artists": 113,
+      "placements": 147216,
+      "minted": 142,
+      "palette_hex": [
+        "#f3eded",
+        "#b9eedc",
+        "#8e9191",
+        "#555568",
+        "#eeb9c7",
+        "#dda0af",
+        "#7c7e7e"
+      ],
+      "page": "https://basepaint.xyz/canvas/627",
+      "image_url": "https://basepaint.net/v3/0627.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "df4c7ed8172e5cd5b6aaaff50fae3ce4298864dfdec1a8a7f9f964c0bd59163d",
+      "local_image": "art/627.png"
+    },
+    {
+      "day": 630,
+      "title": "Cosmic Trip",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-04-30",
+      "artists": 93,
+      "placements": 135672,
+      "minted": 174,
+      "palette_hex": [
+        "#080821",
+        "#201247",
+        "#20235e",
+        "#503569",
+        "#425979",
+        "#51697d",
+        "#7f6b99",
+        "#6f8aab",
+        "#80a8a7",
+        "#d9b4c3"
+      ],
+      "page": "https://basepaint.xyz/canvas/630",
+      "image_url": "https://basepaint.net/v3/0630.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "abd06e7e30c5df11262842c5299b301b1f770292add4be890c225ec8fbd6ce81",
+      "local_image": "art/630.png"
+    },
+    {
+      "day": 633,
+      "title": "Homage to Picasso",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-05-03",
+      "artists": 79,
+      "placements": 108214,
+      "minted": 230,
+      "palette_hex": [
+        "#2e222f",
+        "#45293f",
+        "#7a3045",
+        "#993d41",
+        "#cd683d",
+        "#fbb954",
+        "#f2ec8b",
+        "#b0a987",
+        "#997f73",
+        "#665964",
+        "#443846",
+        "#576069",
+        "#788a87",
+        "#a9b2a2"
+      ],
+      "page": "https://basepaint.xyz/canvas/633",
+      "image_url": "https://basepaint.net/v3/0633.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "76930ce6ff7d568670cafc4fb8681427d40266b730900a3d5b4418e290ff8d62",
+      "local_image": "art/633.png"
+    },
+    {
+      "day": 643,
+      "title": "100 Faces",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-05-13",
+      "artists": 107,
+      "placements": 143441,
+      "minted": 140,
+      "palette_hex": [
+        "#280b0b",
+        "#6c2e53",
+        "#d17c7c",
+        "#f6c6a8"
+      ],
+      "page": "https://basepaint.xyz/canvas/643",
+      "image_url": "https://basepaint.net/v3/0643.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "412217fd401d02638476a2fd856c0f9acecf567bd5525e39fec8cf952f0aa870",
+      "local_image": "art/643.png"
+    },
+    {
+      "day": 644,
+      "title": "Cotton Candy Dream",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-05-14",
+      "artists": 102,
+      "placements": 145549,
+      "minted": 147,
+      "palette_hex": [
+        "#040026",
+        "#004bc0",
+        "#0097ec",
+        "#00f3fc",
+        "#ffbcff",
+        "#d569f6",
+        "#6c1fd3"
+      ],
+      "page": "https://basepaint.xyz/canvas/644",
+      "image_url": "https://basepaint.net/v3/0644.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "7a5e4ad0b860d5165a66c98169d10e6a299555c07c996b84a64599fea46189eb",
+      "local_image": "art/644.png"
+    },
+    {
+      "day": 647,
+      "title": "Prosopagnosia",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-05-17",
+      "artists": 96,
+      "placements": 140034,
+      "minted": 148,
+      "palette_hex": [
+        "#392c31",
+        "#4a3c4a",
+        "#5a555a",
+        "#62696a",
+        "#73817b",
+        "#83898b",
+        "#83918b",
+        "#a49da4",
+        "#c5b2bd",
+        "#d5becd",
+        "#ded6de",
+        "#e6eaee"
+      ],
+      "page": "https://basepaint.xyz/canvas/647",
+      "image_url": "https://basepaint.net/v3/0647.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "1397ca33923051f00c4be00404f06a4b057b355c6b6bca832800a4e7eea9beb9",
+      "local_image": "art/647.png"
+    },
+    {
+      "day": 651,
+      "title": "Las Meninas with Kittens",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-05-21",
+      "artists": 103,
+      "placements": 143571,
+      "minted": 143,
+      "palette_hex": [
+        "#08141e",
+        "#0f2a3f",
+        "#20394f",
+        "#f6d6bd",
+        "#c3a38a",
+        "#997577",
+        "#816271",
+        "#4e495f"
+      ],
+      "page": "https://basepaint.xyz/canvas/651",
+      "image_url": "https://basepaint.net/v3/0651.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "3c838de1a0f0ca3272e5e838d968a9d1c55aa0c54e2e62c83cf63ac5ec333c1d",
+      "local_image": "art/651.png"
+    },
+    {
+      "day": 664,
+      "title": "The King and The Queen",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-06-03",
+      "artists": 104,
+      "placements": 136716,
+      "minted": 321,
+      "palette_hex": [
+        "#1b0e39",
+        "#ce3e6b",
+        "#a84e6e",
+        "#ffca05",
+        "#185b07",
+        "#afb1b4"
+      ],
+      "page": "https://basepaint.xyz/canvas/664",
+      "image_url": "https://basepaint.net/v3/0664.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "c0ed5fd6bf904b7370cd2e28e056867891879f4fe78b45e0ed2dbd93d9bf60b2",
+      "local_image": "art/664.png"
+    },
+    {
+      "day": 686,
+      "title": "Cyanotype",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-06-25",
+      "artists": 84,
+      "placements": 118951,
+      "minted": 134,
+      "palette_hex": [
+        "#012469",
+        "#C8CBD2",
+        "#819bb8",
+        "#6899CA",
+        "#4773A6",
+        "#1D4F90",
+        "#001B48"
+      ],
+      "page": "https://basepaint.xyz/canvas/686",
+      "image_url": "https://basepaint.net/v3/0686.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "0da8f1a4421e722ccab78d7515106425cdc5ec04001ccf8c616a4d508df246b3",
+      "local_image": "art/686.png"
+    },
+    {
+      "day": 693,
+      "title": "American Traditional Tattoo",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-07-02",
+      "artists": 106,
+      "placements": 143624,
+      "minted": 160,
+      "palette_hex": [
+        "#eed5a5",
+        "#cab588",
+        "#cf854b",
+        "#a33f35",
+        "#362d23",
+        "#4b572f",
+        "#5c9288"
+      ],
+      "page": "https://basepaint.xyz/canvas/693",
+      "image_url": "https://basepaint.net/v3/0693.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "024128d8afc264bec7555777f600cd31cd3cadd990ef93ec7f69171608fe8382",
+      "local_image": "art/693.png"
+    },
+    {
+      "day": 709,
+      "title": "Bubbles",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-07-18",
+      "artists": 104,
+      "placements": 153007,
+      "minted": 120,
+      "palette_hex": [
+        "#492045",
+        "#6d5089",
+        "#7f95b1",
+        "#713547",
+        "#b14b54",
+        "#f08477",
+        "#f9a9ab",
+        "#f9ddab"
+      ],
+      "page": "https://basepaint.xyz/canvas/709",
+      "image_url": "https://basepaint.net/v3/0709.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "a9778b5666d8123f69ef38de46034ddc720da5eb560fdc43c58acbc5de0fc383",
+      "local_image": "art/709.png"
+    },
+    {
+      "day": 716,
+      "title": "PIXILRAMA",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-07-25",
+      "artists": 95,
+      "placements": 126074,
+      "minted": 123,
+      "palette_hex": [
+        "#000000",
+        "#1b4530",
+        "#5e3792",
+        "#734f2e",
+        "#9c2925",
+        "#48683a",
+        "#c65f4d",
+        "#3b8588",
+        "#87a8a2",
+        "#e791a4",
+        "#ebb789",
+        "#c7d7c3",
+        "#e9e9e9"
+      ],
+      "page": "https://basepaint.xyz/canvas/716",
+      "image_url": "https://basepaint.net/v3/0716.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "aad7aa3f872b1cea2b756f1529a6af33c025cc8cd3dca1f676b6e83466abda6b",
+      "local_image": "art/716.png"
+    },
+    {
+      "day": 724,
+      "title": "Kaleidoscope",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-08-02",
+      "artists": 102,
+      "placements": 144989,
+      "minted": 115,
+      "palette_hex": [
+        "#163323",
+        "#32573a",
+        "#516b88",
+        "#946d82",
+        "#5f82b0",
+        "#7094b0",
+        "#b496d4",
+        "#8fb6db",
+        "#b5c46d",
+        "#edcbaf",
+        "#cae3ff",
+        "#fff6e3"
+      ],
+      "page": "https://basepaint.xyz/canvas/724",
+      "image_url": "https://basepaint.net/v3/0724.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "e548fe8b1f5d13012006011df582affb14864697d75902798cd064a96fc80c84",
+      "local_image": "art/724.png"
+    },
+    {
+      "day": 734,
+      "title": "Extravagant Faces",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-08-12",
+      "artists": 107,
+      "placements": 165483,
+      "minted": 120,
+      "palette_hex": [
+        "#383131",
+        "#634157",
+        "#91837d",
+        "#c2b695",
+        "#dbd09a",
+        "#e6e1ca",
+        "#cc9c66",
+        "#b7577a",
+        "#8a5080",
+        "#c291a2",
+        "#d6b8a7",
+        "#b0c2b5",
+        "#969e61",
+        "#538778",
+        "#295868",
+        "#343e61"
+      ],
+      "page": "https://basepaint.xyz/canvas/734",
+      "image_url": "https://basepaint.net/v3/0734.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "878fb4de23e36cbc2c2c14f470fdda7a1a372de788bb49e16b9ee98f9bcbc4a9",
+      "local_image": "art/734.png"
+    },
+    {
+      "day": 741,
+      "title": "Surrealism",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-08-19",
+      "artists": 118,
+      "placements": 132529,
+      "minted": 121,
+      "palette_hex": [
+        "#0b0e15",
+        "#111e2f",
+        "#29192c",
+        "#461f35",
+        "#4d2b32",
+        "#7a4841",
+        "#ad7757",
+        "#c09473",
+        "#de9e41",
+        "#a06321",
+        "#884b2b",
+        "#602c2c",
+        "#752438",
+        "#b03131"
+      ],
+      "page": "https://basepaint.xyz/canvas/741",
+      "image_url": "https://basepaint.net/v3/0741.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "1085a6ed2ee5401ea77fbbf67be369e2d31257a8d25d1a78fca9e0e7522ace73",
+      "local_image": "art/741.png"
+    },
+    {
+      "day": 745,
+      "title": "Deconstruction",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-08-23",
+      "artists": 108,
+      "placements": 138442,
+      "minted": 105,
+      "palette_hex": [
+        "#890404",
+        "#201d1d",
+        "#2e2a2a",
+        "#443d3d",
+        "#524949",
+        "#6d5e5e",
+        "#847575",
+        "#968787",
+        "#b29d9d",
+        "#e8d4d4"
+      ],
+      "page": "https://basepaint.xyz/canvas/745",
+      "image_url": "https://basepaint.net/v3/0745.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "6ba37dde9ee74e539bc65e6ab81375e8ddb3595a74815ea31175bce3ba1e508c",
+      "local_image": "art/745.png"
+    },
+    {
+      "day": 770,
+      "title": "Psychedelic Kittens",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-09-17",
+      "artists": 120,
+      "placements": 167115,
+      "minted": 116,
+      "palette_hex": [
+        "#000000",
+        "#ce3ed0",
+        "#cd77ff",
+        "#ffacff",
+        "#8e3a13",
+        "#584fdb",
+        "#8dd9ff",
+        "#ffffff",
+        "#ffc659",
+        "#fb5255",
+        "#1d3876"
+      ],
+      "page": "https://basepaint.xyz/canvas/770",
+      "image_url": "https://basepaint.net/v3/0770.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "e6ed621d452618ef3a62c28a9d7482e8d5bf19fd04b3d1aeb7a888484ee60b50",
+      "local_image": "art/770.png"
+    },
+    {
+      "day": 783,
+      "title": "Photorealistic Portrait",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-09-30",
+      "artists": 116,
+      "placements": 163059,
+      "minted": 125,
+      "palette_hex": [
+        "#f6f2ea",
+        "#ead2ba",
+        "#eeae8d",
+        "#de8165",
+        "#b6444c",
+        "#811830",
+        "#4c041c",
+        "#140008",
+        "#280c38",
+        "#3c1871",
+        "#69448d",
+        "#a175b2",
+        "#91aaca",
+        "#4c79a5",
+        "#144469",
+        "#041455"
+      ],
+      "page": "https://basepaint.xyz/canvas/783",
+      "image_url": "https://basepaint.net/v3/0783.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "eded5b1bc3eb0616e15fec7ca4c11cff75f459129259b154491b640b5b080af6",
+      "local_image": "art/783.png"
+    },
+    {
+      "day": 789,
+      "title": "Tiny Art",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-10-06",
+      "artists": 118,
+      "placements": 147608,
+      "minted": 126,
+      "palette_hex": [
+        "#576069",
+        "#788a87",
+        "#a9b2a2",
+        "#f2ec8b",
+        "#fbb954",
+        "#cd683d",
+        "#993d41",
+        "#7a3045",
+        "#65305c",
+        "#452d41",
+        "#1f001f"
+      ],
+      "page": "https://basepaint.xyz/canvas/789",
+      "image_url": "https://basepaint.net/v3/0789.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "2fb2e926c848e5141cca590768a19f910c40d2d97e1be1f490736dac8a5b0c1e",
+      "local_image": "art/789.png"
+    },
+    {
+      "day": 791,
+      "title": "Aging",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-10-08",
+      "artists": 112,
+      "placements": 137449,
+      "minted": 108,
+      "palette_hex": [
+        "#260921",
+        "#3b2145",
+        "#2a3294",
+        "#634191",
+        "#98333f",
+        "#556b21",
+        "#576abe",
+        "#9355a2",
+        "#ba5d7b",
+        "#9082c8",
+        "#859f47",
+        "#be8bd2",
+        "#a1afea",
+        "#bad4e0"
+      ],
+      "page": "https://basepaint.xyz/canvas/791",
+      "image_url": "https://basepaint.net/v3/0791.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "bb86376d8af5ee0009f75434fc9a4ac43ad2e47aac6947d3632432ed649ba03c",
+      "local_image": "art/791.png"
+    },
+    {
+      "day": 797,
+      "title": "#Inktober2025",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-10-14",
+      "artists": 110,
+      "placements": 143442,
+      "minted": 115,
+      "palette_hex": [
+        "#ffffff",
+        "#000000"
+      ],
+      "page": "https://basepaint.xyz/canvas/797",
+      "image_url": "https://basepaint.net/v3/0797.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "786c507cfd48b151d08f476139d83216da5a960b4f2fee818147f66fb2efc118",
+      "local_image": "art/797.png"
+    },
+    {
+      "day": 810,
+      "title": "text",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-10-27",
+      "artists": 107,
+      "placements": 181417,
+      "minted": 99,
+      "palette_hex": [
+        "#17111a",
+        "#ffd383",
+        "#f59b5f",
+        "#994417",
+        "#efefef",
+        "#c1e100",
+        "#7dbf2b",
+        "#ffe50f",
+        "#ed5200",
+        "#4c129f",
+        "#589ec1",
+        "#104eb3",
+        "#ffbcc6",
+        "#5a425c"
+      ],
+      "page": "https://basepaint.xyz/canvas/810",
+      "image_url": "https://basepaint.net/v3/0810.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "65b45971c3062f9fd2811f7f56303b736d0e4b68c6828ca4f781a4941269235b",
+      "local_image": "art/810.png"
+    },
+    {
+      "day": 813,
+      "title": "Salon des Refusés",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-10-30",
+      "artists": 105,
+      "placements": 142474,
+      "minted": 101,
+      "palette_hex": [
+        "#8fcaff",
+        "#94c9c9",
+        "#9596d4",
+        "#427eb3",
+        "#13385a",
+        "#ffffff",
+        "#f0ddc0",
+        "#e99597",
+        "#8e535d"
+      ],
+      "page": "https://basepaint.xyz/canvas/813",
+      "image_url": "https://basepaint.net/v3/0813.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "edeee6c421cdf450502baa5452c99b29ad2799ee07fde2cfee13f4540edf1f76",
+      "local_image": "art/813.png"
+    },
+    {
+      "day": 818,
+      "title": "Хохлома",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-11-04",
+      "artists": 98,
+      "placements": 104874,
+      "minted": 97,
+      "palette_hex": [
+        "#2d0e03",
+        "#860210",
+        "#7f3a28",
+        "#a54e14",
+        "#4a3f0c",
+        "#6c5f17",
+        "#8a8e55",
+        "#8b805d",
+        "#bb9e7f",
+        "#ebeab2"
+      ],
+      "page": "https://basepaint.xyz/canvas/818",
+      "image_url": "https://basepaint.net/v3/0818.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "22e6b602e0464e51757f43f7455baec6a3e50a172f0a93fd093863b9eb3aefee",
+      "local_image": "art/818.png"
+    },
+    {
+      "day": 819,
+      "title": "Disordered Features",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-11-05",
+      "artists": 109,
+      "placements": 159374,
+      "minted": 102,
+      "palette_hex": [
+        "#000000",
+        "#241f59",
+        "#4a2460",
+        "#1b4460",
+        "#64336c",
+        "#5a4897",
+        "#6b5c34",
+        "#346d85",
+        "#7a679f",
+        "#9b557c",
+        "#a86c98",
+        "#828a78",
+        "#729ac6",
+        "#b0a17e",
+        "#f8ada8",
+        "#8acfa8"
+      ],
+      "page": "https://basepaint.xyz/canvas/819",
+      "image_url": "https://basepaint.net/v3/0819.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "bf15cea4d04269c31ee216ab769d6f32b6892c81d41591c199db99aa574410d0",
+      "local_image": "art/819.png"
+    },
+    {
+      "day": 821,
+      "title": "Infinite Pattern Texture",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-11-07",
+      "artists": 102,
+      "placements": 143502,
+      "minted": 102,
+      "palette_hex": [
+        "#b6b182",
+        "#34998c",
+        "#85855c",
+        "#3276b6",
+        "#846b39",
+        "#1f5e72",
+        "#6a422c",
+        "#423e72",
+        "#1e3424",
+        "#1d1c23"
+      ],
+      "page": "https://basepaint.xyz/canvas/821",
+      "image_url": "https://basepaint.net/v3/0821.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "70e43466d5194b966139b76164bf858fdd4c9723d441eec51a0659e4f3bd981c",
+      "local_image": "art/821.png"
+    },
+    {
+      "day": 865,
+      "title": "Cubist Self-Portraits",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-12-21",
+      "artists": 95,
+      "placements": 135385,
+      "minted": 98,
+      "palette_hex": [
+        "#f3deba",
+        "#e1674c",
+        "#cb2233",
+        "#941963",
+        "#420e53"
+      ],
+      "page": "https://basepaint.xyz/canvas/865",
+      "image_url": "https://basepaint.net/v3/0865.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "dc7752e8b677e13d6526016e74f9366e221dcea137a26ca50ed2fd56987e531a",
+      "local_image": "art/865.png"
+    },
+    {
+      "day": 871,
+      "title": "infinite gardening",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2025-12-27",
+      "artists": 88,
+      "placements": 155102,
+      "minted": 98,
+      "palette_hex": [
+        "#080808",
+        "#392323",
+        "#66261f",
+        "#464e4c",
+        "#8c3e34",
+        "#785f59",
+        "#a26721",
+        "#878787",
+        "#d57f72",
+        "#ba9898",
+        "#92b09a",
+        "#d2b43b",
+        "#b9d382",
+        "#f3cb95",
+        "#d1dee0",
+        "#fdfdfd"
+      ],
+      "page": "https://basepaint.xyz/canvas/871",
+      "image_url": "https://basepaint.net/v3/0871.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "a6d8d44726b7b7cd5409b092f5e184d6b85edfc45de941efd088bd1402752982",
+      "local_image": "art/871.png"
+    },
+    {
+      "day": 895,
+      "title": "The Potato-Eating Kittens",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-01-20",
+      "artists": 82,
+      "placements": 145634,
+      "minted": 97,
+      "palette_hex": [
+        "#100f13",
+        "#3a213a",
+        "#693540",
+        "#914e3c",
+        "#c7955c"
+      ],
+      "page": "https://basepaint.xyz/canvas/895",
+      "image_url": "https://basepaint.net/v3/0895.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "c17f26fc19583199396c79b3daf699ee6fb8bc6110ab227ada83fa34209cb93c",
+      "local_image": "art/895.png"
+    },
+    {
+      "day": 902,
+      "title": "Gold Masks",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-01-27",
+      "artists": 83,
+      "placements": 155019,
+      "minted": 86,
+      "palette_hex": [
+        "#2a0f00",
+        "#4a1c00",
+        "#7a2d00",
+        "#b84300",
+        "#f2600a",
+        "#ff9a3d",
+        "#ffe0c2"
+      ],
+      "page": "https://basepaint.xyz/canvas/902",
+      "image_url": "https://basepaint.net/v3/0902.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "dd10bba3d1c1a1914fe897cea35b41b1590cfebac09042dc4101af23e598f340",
+      "local_image": "art/902.png"
+    },
+    {
+      "day": 909,
+      "title": " Neo-Expressionist Mural",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-02-03",
+      "artists": 90,
+      "placements": 165213,
+      "minted": 94,
+      "palette_hex": [
+        "#cc9966",
+        "#8f5f30",
+        "#754402",
+        "#ba5d2f",
+        "#996666",
+        "#696969",
+        "#303030",
+        "#2a5b5b",
+        "#009999",
+        "#330033",
+        "#aa0000",
+        "#ffcc66"
+      ],
+      "page": "https://basepaint.xyz/canvas/909",
+      "image_url": "https://basepaint.net/v3/0909.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "9a9c458734b4f006c6001453a7d4618b8bcb416006e2a229be091e37d908c037",
+      "local_image": "art/909.png"
+    },
+    {
+      "day": 922,
+      "title": "Frozen In Time",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-02-16",
+      "artists": 92,
+      "placements": 138267,
+      "minted": 94,
+      "palette_hex": [
+        "#7ac5ff",
+        "#2196f3",
+        "#175f8f",
+        "#094069",
+        "#07283d",
+        "#05022e"
+      ],
+      "page": "https://basepaint.xyz/canvas/922",
+      "image_url": "https://basepaint.net/v3/0922.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "51f6f4573afcc360e22642d33cd67968105d993d36f6357c9c1ab174b771c6f1",
+      "local_image": "art/922.png"
+    },
+    {
+      "day": 937,
+      "title": "Kittens in Dante's 7th circle",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-03-03",
+      "artists": 68,
+      "placements": 125016,
+      "minted": 80,
+      "palette_hex": [
+        "#fff883",
+        "#f29b14",
+        "#d26e0a",
+        "#b64701",
+        "#8c3600",
+        "#632600"
+      ],
+      "page": "https://basepaint.xyz/canvas/937",
+      "image_url": "https://basepaint.net/v3/0937.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "be49f24359238958e97b670e6615c511d5a1b6a9015cfcc3d24802daadb4d05b",
+      "local_image": "art/937.png"
+    },
+    {
+      "day": 946,
+      "title": "Primitivist Self-Portraits",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-03-12",
+      "artists": 71,
+      "placements": 124693,
+      "minted": 84,
+      "palette_hex": [
+        "#f7e7c6",
+        "#e7bb88",
+        "#d68e49",
+        "#be6237",
+        "#a63725",
+        "#6c2a3b",
+        "#331e50",
+        "#20163c"
+      ],
+      "page": "https://basepaint.xyz/canvas/946",
+      "image_url": "https://basepaint.net/v3/0946.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "8245889210d7f5e749f3a2fd89549e46dfac6a314fc25f041bfb4c75392b7dbc",
+      "local_image": "art/946.png"
+    },
+    {
+      "day": 955,
+      "title": "Hand Shadows",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-03-21",
+      "artists": 60,
+      "placements": 118130,
+      "minted": 86,
+      "palette_hex": [
+        "#0b0c0d",
+        "#222426",
+        "#363940",
+        "#4c5359",
+        "#667480",
+        "#8598a6",
+        "#a3becc",
+        "#c3dce5"
+      ],
+      "page": "https://basepaint.xyz/canvas/955",
+      "image_url": "https://basepaint.net/v3/0955.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "dc1731ab2283e678885e8c367e83a870828f2682fab710317f2083c19a6266e7",
+      "local_image": "art/955.png"
+    },
+    {
+      "day": 960,
+      "title": "The Annunciation",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-03-26",
+      "artists": 64,
+      "placements": 128708,
+      "minted": 122,
+      "palette_hex": [
+        "#271854",
+        "#5e2052",
+        "#b13353",
+        "#db604c",
+        "#f6dbba",
+        "#74c99e",
+        "#317c87",
+        "#27695c",
+        "#1a1016"
+      ],
+      "page": "https://basepaint.xyz/canvas/960",
+      "image_url": "https://basepaint.net/v3/0960.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "a12b4efd09cf05e3e6621ba1cc3d43ff2f42f286471060a1d56935014a2f560c",
+      "local_image": "art/960.png"
+    },
+    {
+      "day": 962,
+      "title": "Jade Serpent",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-03-28",
+      "artists": 63,
+      "placements": 117353,
+      "minted": 87,
+      "palette_hex": [
+        "#1b1721",
+        "#13243d",
+        "#253140",
+        "#2e5342",
+        "#5b662c",
+        "#53708c",
+        "#4cbdd9",
+        "#91f2df"
+      ],
+      "page": "https://basepaint.xyz/canvas/962",
+      "image_url": "https://basepaint.net/v3/0962.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "ea43e7dcece775ff96614bc4926195a35077464335ad9f10b66b2f56d00eed09",
+      "local_image": "art/962.png"
+    },
+    {
+      "day": 966,
+      "title": "Hollow",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-04-01",
+      "artists": 74,
+      "placements": 133546,
+      "minted": 106,
+      "palette_hex": [
+        "#231c24",
+        "#332945",
+        "#5b3f69",
+        "#8f596c",
+        "#c2a47e",
+        "#cce3e3"
+      ],
+      "page": "https://basepaint.xyz/canvas/966",
+      "image_url": "https://basepaint.net/v3/0966.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "f39f341b970d961155c1d54d6c58bc1095fc3adb54122fe36c6af6f33b232a8d",
+      "local_image": "art/966.png"
+    },
+    {
+      "day": 969,
+      "title": "Structured Serenity",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-04-04",
+      "artists": 67,
+      "placements": 114786,
+      "minted": 88,
+      "palette_hex": [
+        "#9a6078",
+        "#7fb08a"
+      ],
+      "page": "https://basepaint.xyz/canvas/969",
+      "image_url": "https://basepaint.net/v3/0969.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "49ab89b6b0fe5f03c049a5ec2325bd2c6e0434b65b42c4a2227dad9bc2079764",
+      "local_image": "art/969.png"
+    },
+    {
+      "day": 993,
+      "title": "Long Live Dither",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-04-28",
+      "artists": 77,
+      "placements": 130024,
+      "minted": 94,
+      "palette_hex": [
+        "#64b0ff",
+        "#005000",
+        "#00a800",
+        "#80d010",
+        "#d82800",
+        "#000000",
+        "#0000a8",
+        "#2038ec",
+        "#3cbcfc",
+        "#008088",
+        "#00e8d8",
+        "#402c00",
+        "#c84c0c",
+        "#fc9838",
+        "#fcfcfc"
+      ],
+      "page": "https://basepaint.xyz/canvas/993",
+      "image_url": "https://basepaint.net/v3/0993.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "cdb2bf49e2830e388b45a696ba4a7fa12d3fa4b6ce8907559efe814e0ca73350",
+      "local_image": "art/993.png"
+    },
+    {
+      "day": 996,
+      "title": "Battle of Brushes",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-05-01",
+      "artists": 73,
+      "placements": 128475,
+      "minted": 85,
+      "palette_hex": [
+        "#000000",
+        "#001c2e",
+        "#03314f",
+        "#155f7f",
+        "#34996c",
+        "#6eaab4",
+        "#c0dede",
+        "#fefefe"
+      ],
+      "page": "https://basepaint.xyz/canvas/996",
+      "image_url": "https://basepaint.net/v3/0996.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "b7e65b56be1625177f73b6bb81b5803f32057c8b1b45278488d93e680cf93a8c",
+      "local_image": "art/996.png"
+    },
+    {
+      "day": 1012,
+      "title": "Folk Art Merry-Go-Round",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-05-17",
+      "artists": 77,
+      "placements": 130511,
+      "minted": 77,
+      "palette_hex": [
+        "#000000",
+        "#0000dc",
+        "#989cfc",
+        "#fcfcfc",
+        "#e01818",
+        "#fc8c0c",
+        "#fce018",
+        "#c0d074",
+        "#048400"
+      ],
+      "page": "https://basepaint.xyz/canvas/1012",
+      "image_url": "https://basepaint.net/v3/1012.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "93d74cc03b26de822e73b930795d02fbd06767329f105dc096bc903ee068628f",
+      "local_image": "art/1012.png"
+    },
+    {
+      "day": 1024,
+      "title": "ASCII ART",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-05-29",
+      "artists": 80,
+      "placements": 146252,
+      "minted": 75,
+      "palette_hex": [
+        "#483AAA",
+        "#867BDE"
+      ],
+      "page": "https://basepaint.xyz/canvas/1024",
+      "image_url": "https://basepaint.net/v3/1024.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "e537e39e24649b2e4fec89bc63ff46dea67ed83f8ebe57f8bf13dd45a8655818",
+      "local_image": "art/1024.png"
+    },
+    {
+      "day": 1025,
+      "title": "Pepe van Gogh",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-05-30",
+      "artists": 72,
+      "placements": 133604,
+      "minted": 92,
+      "palette_hex": [
+        "#140c1c",
+        "#442434",
+        "#30346d",
+        "#4e4a4e",
+        "#854c30",
+        "#346524",
+        "#d04648",
+        "#757161",
+        "#597dce",
+        "#d27d2c",
+        "#8595a1",
+        "#6daa2c",
+        "#d2aa99",
+        "#6dc2ca",
+        "#dad45e",
+        "#deeed6"
+      ],
+      "page": "https://basepaint.xyz/canvas/1025",
+      "image_url": "https://basepaint.net/v3/1025.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "d37b9cbe50c5cc4043bcd9ca8315fde5a0ce2b2487cfa96e1be35b464c4e0b16",
+      "local_image": "art/1025.png"
+    },
+    {
+      "day": 1029,
+      "title": "The Anatomy Lesson of Dr. Kitty",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-06-03",
+      "artists": 81,
+      "placements": 137316,
+      "minted": 78,
+      "palette_hex": [
+        "#211d38",
+        "#2e2a4f",
+        "#3b405e",
+        "#60556e",
+        "#9a6278",
+        "#c7786f",
+        "#cfa98a",
+        "#cdd4a5"
+      ],
+      "page": "https://basepaint.xyz/canvas/1029",
+      "image_url": "https://basepaint.net/v3/1029.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "6849c99895ee9d00ba4b4fcd4d63e1d4791e1240db2edc9bfcb0fb547442c8e5",
+      "local_image": "art/1029.png"
+    },
+    {
+      "day": 1036,
+      "title": "Japanese Masks",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-06-10",
+      "artists": 81,
+      "placements": 148441,
+      "minted": 78,
+      "palette_hex": [
+        "#24161b",
+        "#e9f4e9",
+        "#37365b",
+        "#53576f",
+        "#767380",
+        "#7e9eb7",
+        "#bdd8e9",
+        "#939a79",
+        "#46503e",
+        "#5d9341",
+        "#9bd188",
+        "#e6e697",
+        "#d1b87e",
+        "#cd8052",
+        "#a56153"
+      ],
+      "page": "https://basepaint.xyz/canvas/1036",
+      "image_url": "https://basepaint.net/v3/1036.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "b7aa4010012f56a2c5bb6c345a8f725239eef693c6cdd5e984e5fb2b63df35e3",
+      "local_image": "art/1036.png"
+    },
+    {
+      "day": 1049,
+      "title": "Classical Portrait",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-06-23",
+      "artists": 78,
+      "placements": 152684,
+      "minted": 82,
+      "palette_hex": [
+        "#000000",
+        "#28211f",
+        "#4a393d",
+        "#67584c",
+        "#b092a7",
+        "#f2d6e2",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/1049",
+      "image_url": "https://basepaint.net/v3/1049.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "7d474d02378544bd59557001b60af782951a2b83b23973c4459d74f62d0944d1",
+      "local_image": "art/1049.png"
+    },
+    {
+      "day": 1050,
+      "title": "A Crimson Rose",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-06-24",
+      "artists": 69,
+      "placements": 125279,
+      "minted": 94,
+      "palette_hex": [
+        "#0a202f",
+        "#302d6a",
+        "#871c3e",
+        "#d32836"
+      ],
+      "page": "https://basepaint.xyz/canvas/1050",
+      "image_url": "https://basepaint.net/v3/1050.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "7f4ff2089af01862bce212988deaf77b712d35f14ddfd4833e27ef488ab45f84",
+      "local_image": "art/1050.png"
+    },
+    {
+      "day": 1055,
+      "title": "doodle monster collage",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-06-29",
+      "artists": 77,
+      "placements": 137734,
+      "minted": 81,
+      "palette_hex": [
+        "#eefded",
+        "#61abba",
+        "#9a7bbc",
+        "#001b2e"
+      ],
+      "page": "https://basepaint.xyz/canvas/1055",
+      "image_url": "https://basepaint.net/v3/1055.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "e98b57049f1941c9b57720d8f2e325d23020808f474af1a826f576a0a0c4bb52",
+      "local_image": "art/1055.png"
+    },
+    {
+      "day": 1060,
+      "title": "Floral Pointillism",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-07-04",
+      "artists": 68,
+      "placements": 121934,
+      "minted": 89,
+      "palette_hex": [
+        "#615e85",
+        "#9c8dc2",
+        "#d9a3cd",
+        "#ebc3a7",
+        "#e0e0dc",
+        "#a3d1af",
+        "#90b4de",
+        "#717fb0"
+      ],
+      "page": "https://basepaint.xyz/canvas/1060",
+      "image_url": "https://basepaint.net/v3/1060.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "e678dd793ca08031c2e436932a351cbbe83a9fc217e067a19ff49be8adfe57c9",
+      "local_image": "art/1060.png"
+    },
+    {
+      "day": 1064,
+      "title": "Glitch Party",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-07-08",
+      "artists": 71,
+      "placements": 135317,
+      "minted": 125,
+      "palette_hex": [
+        "#000000",
+        "#1f246a",
+        "#8a1181",
+        "#d14444",
+        "#2ca53e",
+        "#68cbcb",
+        "#e3c72d",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/1064",
+      "image_url": "https://basepaint.net/v3/1064.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "155f68433a947ef640b368b7d7afb4f151dcb8059378040ae43fc4652e7878e7",
+      "local_image": "art/1064.png"
+    },
+    {
+      "day": 1088,
+      "title": "Chromatic Aberration",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-08-01",
+      "artists": 65,
+      "placements": 123205,
+      "minted": 73,
+      "palette_hex": [
+        "#000000",
+        "#6a00ff",
+        "#007bff",
+        "#ff0000",
+        "#ffb200",
+        "#ffffff",
+        "#6eff00"
+      ],
+      "page": "https://basepaint.xyz/canvas/1088",
+      "image_url": "https://basepaint.net/v3/1088.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "ebf2aa692e8148f76bc4969ad7ae958a8eb6dd136296a1c207aaa37c593adab9",
+      "local_image": "art/1088.png"
+    },
+    {
+      "day": 1106,
+      "title": "Floor & Sky",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-08-19",
+      "artists": 70,
+      "placements": 122056,
+      "minted": 70,
+      "palette_hex": [
+        "#9c5e76",
+        "#c98a63",
+        "#e2b758",
+        "#f1db85",
+        "#afc47a",
+        "#84b274",
+        "#7499a0",
+        "#7b7999",
+        "#8376d3",
+        "#a798eb",
+        "#dcaef3",
+        "#d48ddb",
+        "#c371ae",
+        "#e98fb1",
+        "#e6bcca",
+        "#f1e4fd"
+      ],
+      "page": "https://basepaint.xyz/canvas/1106",
+      "image_url": "https://basepaint.net/v3/1106.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "723a46138e3ad8c3b3343ef1ba3806134eaa1663e68bfc1b46e71eef2cfa6ad9",
+      "local_image": "art/1106.png"
+    },
+    {
+      "day": 1107,
+      "title": "The Scream of Pepe",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-08-20",
+      "artists": 73,
+      "placements": 139785,
+      "minted": 86,
+      "palette_hex": [
+        "#02180f",
+        "#181a2f",
+        "#072d36",
+        "#452729",
+        "#1d3e2c",
+        "#702c1f",
+        "#543e60",
+        "#85460f",
+        "#4f5878",
+        "#9a6147",
+        "#b4555b",
+        "#de7035",
+        "#e69375",
+        "#f9c762",
+        "#ffff9e"
+      ],
+      "page": "https://basepaint.xyz/canvas/1107",
+      "image_url": "https://basepaint.net/v3/1107.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "32283319657d5b23bc627a80429749cac3d56db909e0b6d84000566ca20689af",
+      "local_image": "art/1107.png"
+    },
+    {
+      "day": 1109,
+      "title": "Impasto Oil",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-08-22",
+      "artists": 69,
+      "placements": 157228,
+      "minted": 75,
+      "palette_hex": [
+        "#1a1616",
+        "#4f186b",
+        "#3e4db4",
+        "#91144e",
+        "#ea1f25",
+        "#ad6d37",
+        "#f1ca00",
+        "#ecddbe"
+      ],
+      "page": "https://basepaint.xyz/canvas/1109",
+      "image_url": "https://basepaint.net/v3/1109.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "afadd2575718747aec4f65039046bfd0ded18b3458bd62daf33916944872ffa9",
+      "local_image": "art/1109.png"
+    },
+    {
+      "day": 1115,
+      "title": "Warhol's Wizard",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-08-28",
+      "artists": 69,
+      "placements": 147563,
+      "minted": 75,
+      "palette_hex": [
+        "#232221",
+        "#cb2f2c",
+        "#1b96ba",
+        "#f1be43",
+        "#e2e9e9"
+      ],
+      "page": "https://basepaint.xyz/canvas/1115",
+      "image_url": "https://basepaint.net/v3/1115.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "28ddbdae7e572ed53591929bb273769e09652677b58efbe76a0c6151a123e36b",
+      "local_image": "art/1115.png"
+    },
+    {
+      "day": 1118,
+      "title": "Kids’ Drawings, Reimagined",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-08-31",
+      "artists": 71,
+      "placements": 160427,
+      "minted": 68,
+      "palette_hex": [
+        "#0d1415",
+        "#0d3b45",
+        "#56616c",
+        "#5e8d77",
+        "#ffe566",
+        "#e59f64",
+        "#9b5528",
+        "#603b44"
+      ],
+      "page": "https://basepaint.xyz/canvas/1118",
+      "image_url": "https://basepaint.net/v3/1118.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "ae92d715e44daa9872952192ef5fe463ceb9b812a6a275242d315fed65c11d2c",
+      "local_image": "art/1118.png"
+    },
+    {
+      "day": 1128,
+      "title": "Matte Suminagashi",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-09-10",
+      "artists": 73,
+      "placements": 148257,
+      "minted": 60,
+      "palette_hex": [
+        "#a3a29a",
+        "#545c7e",
+        "#282328",
+        "#c56981"
+      ],
+      "page": "https://basepaint.xyz/canvas/1128",
+      "image_url": "https://basepaint.net/v3/1128.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "0a35ceb7c9eb27e597d10a7bfc08105578e38856a67bf665dab5397cacee78c0",
+      "local_image": "art/1128.png"
+    },
+    {
+      "day": 1132,
+      "title": "Gifts",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-09-14",
+      "artists": 70,
+      "placements": 147531,
+      "minted": 66,
+      "palette_hex": [
+        "#2e2924",
+        "#55473b",
+        "#79614a",
+        "#9b7854",
+        "#bb9160",
+        "#d3a971",
+        "#e1c08b",
+        "#e5d2aa",
+        "#c2b99a",
+        "#989b7f",
+        "#6f806b",
+        "#58706b",
+        "#52646e",
+        "#705765",
+        "#8b4e50"
+      ],
+      "page": "https://basepaint.xyz/canvas/1132",
+      "image_url": "https://basepaint.net/v3/1132.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "2e4dfb369ba36252366fcea05cc0090a6db27d0b3b45fc9406d3f5c82ae94739",
+      "local_image": "art/1132.png"
+    },
+    {
+      "day": 1134,
+      "title": "Eggplant Comic Sans",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-09-16",
+      "artists": 61,
+      "placements": 122139,
+      "minted": 59,
+      "palette_hex": [
+        "#25213a",
+        "#6a528a",
+        "#a98abd",
+        "#bfd58a",
+        "#e8bc7a"
+      ],
+      "page": "https://basepaint.xyz/canvas/1134",
+      "image_url": "https://basepaint.net/v3/1134.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "e1501de809e295d1721441387acf5441c13cd9544abcc59b9091bd1c3e7f454d",
+      "local_image": "art/1134.png"
+    },
+    {
+      "day": 1135,
+      "title": "Tie-Dye Fever",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-09-17",
+      "artists": 70,
+      "placements": 152195,
+      "minted": 77,
+      "palette_hex": [
+        "#0a0d22",
+        "#296baa",
+        "#03a66b",
+        "#fcffff",
+        "#f3ac00",
+        "#c81922"
+      ],
+      "page": "https://basepaint.xyz/canvas/1135",
+      "image_url": "https://basepaint.net/v3/1135.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "a86cd863b8e81671fd252fc1e44cde80252fa82b2bcb91992d887e2024c87d9c",
+      "local_image": "art/1135.png"
+    },
+    {
+      "day": 1140,
+      "title": "Jelly Art",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-09-22",
+      "artists": 68,
+      "placements": 145601,
+      "minted": 117,
+      "palette_hex": [
+        "#11152e",
+        "#00338d",
+        "#0470cd",
+        "#6ef4f3",
+        "#ff51ce",
+        "#8d4dff",
+        "#ff7a5c",
+        "#ffd84a",
+        "#54d68a",
+        "#f3e8ff"
+      ],
+      "page": "https://basepaint.xyz/canvas/1140",
+      "image_url": "https://basepaint.net/v3/1140.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "8ee21f51778da702435e1cb005311db3c4f6de1a82213031663a83c07f540cbc",
+      "local_image": "art/1140.png"
+    },
+    {
+      "day": 1148,
+      "title": "The Wide Eye",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-09-30",
+      "artists": 64,
+      "placements": 135254,
+      "minted": 62,
+      "palette_hex": [
+        "#b8383d",
+        "#181a1e",
+        "#e6d5b4"
+      ],
+      "page": "https://basepaint.xyz/canvas/1148",
+      "image_url": "https://basepaint.net/v3/1148.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "59fcc8c65e6295ad0523f2e945d53a7b7a907bd0587bbcff38a3e1fc806e7c76",
+      "local_image": "art/1148.png"
+    },
+    {
+      "day": 1154,
+      "title": "Medieval Pepe Self-Portrait",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-10-06",
+      "artists": 70,
+      "placements": 149395,
+      "minted": 54,
+      "palette_hex": [
+        "#17162b",
+        "#28335f",
+        "#3857a6",
+        "#4f86d9",
+        "#8fc4e8",
+        "#7b2638",
+        "#c33c3c",
+        "#ed6a4f",
+        "#f29b63",
+        "#f3c28f",
+        "#667a3f",
+        "#a9b94f",
+        "#f2d94e"
+      ],
+      "page": "https://basepaint.xyz/canvas/1154",
+      "image_url": "https://basepaint.net/v3/1154.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "11b57bc96592701d2a9b6142fad9787ebcb0a38e960741c34fb853a58d02cf62",
+      "local_image": "art/1154.png"
+    },
+    {
+      "day": 1163,
+      "title": "Psycho-Chaos",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-10-15",
+      "artists": 69,
+      "placements": 138949,
+      "minted": 60,
+      "palette_hex": [
+        "#fbf5f6",
+        "#f6ff3d",
+        "#e5cf21",
+        "#9fc0ec",
+        "#f0a420",
+        "#938dd9",
+        "#fb6423",
+        "#ce4a5d",
+        "#724dc5",
+        "#9e4139",
+        "#6b375d",
+        "#302438"
+      ],
+      "page": "https://basepaint.xyz/canvas/1163",
+      "image_url": "https://basepaint.net/v3/1163.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "f8dc03c32bdc5dd93c241fa9bec01a0cd62b6c3f564f5ae6327d610bb98a56b0",
+      "local_image": "art/1163.png"
+    },
+    {
+      "day": 1164,
+      "title": "Prim Mary with Collars",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-10-16",
+      "artists": 68,
+      "placements": 143453,
+      "minted": 69,
+      "palette_hex": [
+        "#1b1d24",
+        "#27559a",
+        "#e24b43",
+        "#f0d94f",
+        "#f3eedb"
+      ],
+      "page": "https://basepaint.xyz/canvas/1164",
+      "image_url": "https://basepaint.net/v3/1164.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "f5d3389dc2804d794e78d5fe8623d65fc33ad5840e37482bbe298f51cac5189f",
+      "local_image": "art/1164.png"
+    },
+    {
+      "day": 1167,
+      "title": "Charcoal and Sepia Drawings",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-10-19",
+      "artists": 67,
+      "placements": 140307,
+      "minted": 45,
+      "palette_hex": [
+        "#e7daba",
+        "#b7a691",
+        "#7e6668",
+        "#54403f",
+        "#1b181c",
+        "#30322d",
+        "#515650",
+        "#9ba28c",
+        "#5e7b75",
+        "#1d272f",
+        "#191d29",
+        "#0a151f"
+      ],
+      "page": "https://basepaint.xyz/canvas/1167",
+      "image_url": "https://basepaint.net/v3/1167.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "a4d1e5289bd394e8c083e988a787d121883155a0c85b35cd098afe11a817ebee",
+      "local_image": "art/1167.png"
+    },
+    {
+      "day": 1170,
+      "title": "Abyssal Totem",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-10-22",
+      "artists": 66,
+      "placements": 132746,
+      "minted": 42,
+      "palette_hex": [
+        "#080808",
+        "#5f0000",
+        "#5a2908",
+        "#393939",
+        "#525252",
+        "#7b4a18",
+        "#b57321",
+        "#738c7b",
+        "#dea521",
+        "#bdbd84",
+        "#e7e7e7"
+      ],
+      "page": "https://basepaint.xyz/canvas/1170",
+      "image_url": "https://basepaint.net/v3/1170.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "9ffa1453b97e64f7ae1bf8dd9323cba22d22859c44998228d3c31b7ba7206a1d",
+      "local_image": "art/1170.png"
+    },
+    {
+      "day": 1177,
+      "title": "Mirrors and Dualities",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-10-29",
+      "artists": 63,
+      "placements": 147034,
+      "minted": 44,
+      "palette_hex": [
+        "#090b12",
+        "#073a67",
+        "#314f92",
+        "#0065bd",
+        "#7875c4",
+        "#73b2d5",
+        "#c4e2e2",
+        "#f2f8f9",
+        "#fbfbcb",
+        "#e6d15f",
+        "#e4b663",
+        "#cd9a56",
+        "#e57b2b",
+        "#d83934",
+        "#c8174e",
+        "#21bc41",
+        "#0c7f26"
+      ],
+      "page": "https://basepaint.xyz/canvas/1177",
+      "image_url": "https://basepaint.net/v3/1177.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "d3c3741f3ea9052d713e4cb8d5108ea4a938c5535843c2f13a730608e2680228",
+      "local_image": "art/1177.png"
+    },
+    {
+      "day": 1178,
+      "title": "#Inktober2026",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-10-30",
+      "artists": 71,
+      "placements": 142687,
+      "minted": 41,
+      "palette_hex": [
+        "#ffffff",
+        "#000000"
+      ],
+      "page": "https://basepaint.xyz/canvas/1178",
+      "image_url": "https://basepaint.net/v3/1178.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "64ac12e61545ab1809dbb297c459e87cc7a35843afceab24e1346870ee4514c9",
+      "local_image": "art/1178.png"
+    },
+    {
+      "day": 1184,
+      "title": "Shadow Theater",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-11-05",
+      "artists": 63,
+      "placements": 147313,
+      "minted": 42,
+      "palette_hex": [
+        "#263b57",
+        "#73464c",
+        "#ab5675",
+        "#367c79",
+        "#6672b2",
+        "#4b89c1",
+        "#ee6a7c",
+        "#34acba",
+        "#5ba77b",
+        "#ffa7a5",
+        "#72dcbb",
+        "#ffe07e",
+        "#ffe7d6"
+      ],
+      "page": "https://basepaint.xyz/canvas/1184",
+      "image_url": "https://basepaint.net/v3/1184.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "a33a295389f7416dd3098b5957c53aa51fb089411c805a032aa9ab086f7cc2e9",
+      "local_image": "art/1184.png"
+    },
+    {
+      "day": 1190,
+      "title": "Sacred Geometry",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-11-11",
+      "artists": 65,
+      "placements": 153777,
+      "minted": 42,
+      "palette_hex": [
+        "#302387",
+        "#278cff",
+        "#16c7f4",
+        "#9d42f4",
+        "#ff3796",
+        "#ff5e56",
+        "#ff873b",
+        "#00faac",
+        "#b7f538",
+        "#fffdaf"
+      ],
+      "page": "https://basepaint.xyz/canvas/1190",
+      "image_url": "https://basepaint.net/v3/1190.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "988c17eadf747ef546dc5ca2b4f2bc830fd5ef349d58414514de2f63a63d89e5",
+      "local_image": "art/1190.png"
+    },
+    {
+      "day": 1202,
+      "title": "If Eyes Were Masterpieces",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-11-23",
+      "artists": 68,
+      "placements": 119909,
+      "minted": 48,
+      "palette_hex": [
+        "#f4f4f4",
+        "#94b0c2",
+        "#566c86",
+        "#333c57",
+        "#1a1c2c",
+        "#5d275d",
+        "#b13e53",
+        "#ef7d57",
+        "#ffcd75",
+        "#a7f070",
+        "#38b764",
+        "#257179",
+        "#29366f",
+        "#3b5dc9",
+        "#41a6f6",
+        "#73eff7"
+      ],
+      "page": "https://basepaint.xyz/canvas/1202",
+      "image_url": "https://basepaint.net/v3/1202.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "eac68aae29c9ff4cd00dcb93b4f65c92de1c243beff49cc9222e6bd4e294f9dc",
+      "local_image": "art/1202.png"
+    },
+    {
+      "day": 1203,
+      "title": "Sumi-e Paintings",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-11-24",
+      "artists": 62,
+      "placements": 126118,
+      "minted": 40,
+      "palette_hex": [
+        "#f6faff",
+        "#d4e4f3",
+        "#a8c8e8",
+        "#6d88a6",
+        "#8e2438",
+        "#661025",
+        "#35111b",
+        "#12090e"
+      ],
+      "page": "https://basepaint.xyz/canvas/1203",
+      "image_url": "https://basepaint.net/v3/1203.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "30acc243dcf7a633d9e3524ddfafc68c905769b430ac37493ca5066c11f0c5e5",
+      "local_image": "art/1203.png"
+    },
+    {
+      "day": 1204,
+      "title": "Syndics of the Canvas' Guild",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-11-25",
+      "artists": 70,
+      "placements": 128241,
+      "minted": 41,
+      "palette_hex": [
+        "#21170d",
+        "#252b1d",
+        "#523b1e",
+        "#705259",
+        "#946f4b",
+        "#998d9f",
+        "#adc2b0",
+        "#f9e1aa"
+      ],
+      "page": "https://basepaint.xyz/canvas/1204",
+      "image_url": "https://basepaint.net/v3/1204.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "cdf37d01a5d3cb791587a6965218af9cb70f4887f323f20f05b8960a315e1774",
+      "local_image": "art/1204.png"
+    },
+    {
+      "day": 1205,
+      "title": "Coup d'état",
+      "subject": "Art & Masterpieces",
+      "archive_date": "2026-11-26",
+      "artists": 68,
+      "placements": 117248,
+      "minted": 41,
+      "palette_hex": [
+        "#08191c",
+        "#072e34",
+        "#28636a",
+        "#784718",
+        "#ab6d1b",
+        "#d89024",
+        "#d5c4a7",
+        "#f8f2e6"
+      ],
+      "page": "https://basepaint.xyz/canvas/1205",
+      "image_url": "https://basepaint.net/v3/1205.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "932b5e6b391c7da7c4af94266abb0c76ba6a7d0091533c994b87918d624e4c69",
+      "local_image": "art/1205.png"
+    }
+  ]
+}

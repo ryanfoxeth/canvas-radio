@@ -1,0 +1,4199 @@
+{
+  "art_credit": "BasePaint and the contributing artists of each canvas",
+  "art_license": "CC0-1.0",
+  "license_source": "https://basepaint.xyz/about",
+  "metadata_verified_at": "2026-11-27T22:21:28+00:00",
+  "canvases": [
+    {
+      "day": 18,
+      "title": "Dungeons",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2023-08-27",
+      "artists": 444,
+      "placements": 73314,
+      "minted": 1448,
+      "palette_hex": [
+        "#191B1A",
+        "#2F4255",
+        "#689B9A",
+        "#A3C8B5",
+        "#F58E4A",
+        "#742727"
+      ],
+      "page": "https://basepaint.xyz/canvas/18",
+      "image_url": "https://basepaint.xyz/api/art/image?day=18&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "281dcf642798d449e7d0508dd7273a23cb74b4300cb9f8ddcb94639d1d0cb12f",
+      "local_image": "art/18.png"
+    },
+    {
+      "day": 20,
+      "title": "Dreams",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2023-08-29",
+      "artists": 462,
+      "placements": 84701,
+      "minted": 899,
+      "palette_hex": [
+        "#F8FFB7",
+        "#F4B6CA",
+        "#AEF9CB",
+        "#6F5797"
+      ],
+      "page": "https://basepaint.xyz/canvas/20",
+      "image_url": "https://basepaint.xyz/api/art/image?day=20&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "201dd8acaf21b4c0dc6da14647cea0df69dfe50df2c74fbca4695fac07620faa",
+      "local_image": "art/20.png"
+    },
+    {
+      "day": 35,
+      "title": "Underwater Atlantis",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2023-09-13",
+      "artists": 556,
+      "placements": 91219,
+      "minted": 468,
+      "palette_hex": [
+        "#ffffff",
+        "#6edad3",
+        "#0b3066",
+        "#f74618",
+        "#f8dba1"
+      ],
+      "page": "https://basepaint.xyz/canvas/35",
+      "image_url": "https://basepaint.xyz/api/art/image?day=35&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "eea48c08fdb8519c8d94218a9ef716b388512e11aedbef1ffab719e50b1be21e",
+      "local_image": "art/35.png"
+    },
+    {
+      "day": 38,
+      "title": "Bestiary",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2023-09-16",
+      "artists": 527,
+      "placements": 78844,
+      "minted": 659,
+      "palette_hex": [
+        "#1f1e24",
+        "#10475a",
+        "#d38b41",
+        "#eedccc"
+      ],
+      "page": "https://basepaint.xyz/canvas/38",
+      "image_url": "https://basepaint.xyz/api/art/image?day=38&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "848eb3647b91bd27222738d096dfb04faafb8c6f1c63f46949fa0ea018e84293",
+      "local_image": "art/38.png"
+    },
+    {
+      "day": 43,
+      "title": "Norse Mythology",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2023-09-21",
+      "artists": 621,
+      "placements": 105557,
+      "minted": 640,
+      "palette_hex": [
+        "#332633",
+        "#28414a",
+        "#136969",
+        "#e78291",
+        "#ffd2b4"
+      ],
+      "page": "https://basepaint.xyz/canvas/43",
+      "image_url": "https://basepaint.xyz/api/art/image?day=43&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "58dcf39f53a488a6443f7d1a9cd83d4385f8396be6e2e88cf7915e39c654e371",
+      "local_image": "art/43.png"
+    },
+    {
+      "day": 50,
+      "title": "Cats",
+      "subject": "Animals",
+      "archive_date": "2023-09-28",
+      "artists": 610,
+      "placements": 102131,
+      "minted": 723,
+      "palette_hex": [
+        "#121B25",
+        "#f3e8d3",
+        "#4fa3a5",
+        "#cd5f43"
+      ],
+      "page": "https://basepaint.xyz/canvas/50",
+      "image_url": "https://basepaint.xyz/api/art/image?day=50&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "bd0f68320eb7281478a9b796d49d9c22025871a7f44b5db335010fc5aba38479",
+      "local_image": "art/50.png"
+    },
+    {
+      "day": 52,
+      "title": "Dogs",
+      "subject": "Animals",
+      "archive_date": "2023-09-30",
+      "artists": 511,
+      "placements": 89046,
+      "minted": 761,
+      "palette_hex": [
+        "#704647",
+        "#af7958",
+        "#aeb970",
+        "#f4f2a8"
+      ],
+      "page": "https://basepaint.xyz/canvas/52",
+      "image_url": "https://basepaint.xyz/api/art/image?day=52&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "8312b0869d134754d1a6d0e3ae95295e72d9e38386c7706f3a885346a82da24b",
+      "local_image": "art/52.png"
+    },
+    {
+      "day": 62,
+      "title": "Rainbows and Unicorns",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2023-10-10",
+      "artists": 730,
+      "placements": 115247,
+      "minted": 548,
+      "palette_hex": [
+        "#0f214b",
+        "#19d0b3",
+        "#fff9d3",
+        "#fca0be",
+        "#fd4d90"
+      ],
+      "page": "https://basepaint.xyz/canvas/62",
+      "image_url": "https://basepaint.xyz/api/art/image?day=62&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "6710a79469b5fc982c6213bee3d0e5a7c30c8b6a22dd4ee665050ca13e506cab",
+      "local_image": "art/62.png"
+    },
+    {
+      "day": 64,
+      "title": "The Lord of the Rings",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2023-10-12",
+      "artists": 787,
+      "placements": 119659,
+      "minted": 541,
+      "palette_hex": [
+        "#f5f6e1",
+        "#668e79",
+        "#3f4f66",
+        "#352a4f"
+      ],
+      "page": "https://basepaint.xyz/canvas/64",
+      "image_url": "https://basepaint.xyz/api/art/image?day=64&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "d2f974fcd9dcac26c617274d63245224b6617382a65489011bdedd8355e6af92",
+      "local_image": "art/64.png"
+    },
+    {
+      "day": 66,
+      "title": "Alice in Wonderland",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2023-10-14",
+      "artists": 775,
+      "placements": 110256,
+      "minted": 474,
+      "palette_hex": [
+        "#be959b",
+        "#f0cca4",
+        "#faf3ed",
+        "#7f6390",
+        "#404571",
+        "#23243b"
+      ],
+      "page": "https://basepaint.xyz/canvas/66",
+      "image_url": "https://basepaint.xyz/api/art/image?day=66&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "a71ee0b2a3231e28454a426ae58fea878d05265851a058d6ac236495f38a979e",
+      "local_image": "art/66.png"
+    },
+    {
+      "day": 70,
+      "title": "Dinosaurs",
+      "subject": "Animals",
+      "archive_date": "2023-10-18",
+      "artists": 794,
+      "placements": 119689,
+      "minted": 452,
+      "palette_hex": [
+        "#d2c784",
+        "#e6a53b",
+        "#4ba480",
+        "#215274",
+        "#132e5c"
+      ],
+      "page": "https://basepaint.xyz/canvas/70",
+      "image_url": "https://basepaint.xyz/api/art/image?day=70&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "ecc99cea75204d666d78f451195829bcea374223f4f7c3d9ee2aa19f9344e56c",
+      "local_image": "art/70.png"
+    },
+    {
+      "day": 72,
+      "title": "Mystical forest",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2023-10-20",
+      "artists": 784,
+      "placements": 116552,
+      "minted": 412,
+      "palette_hex": [
+        "#3e154e",
+        "#7e3b74",
+        "#bd67be",
+        "#e08ab3",
+        "#ffd3ce"
+      ],
+      "page": "https://basepaint.xyz/canvas/72",
+      "image_url": "https://basepaint.xyz/api/art/image?day=72&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "18f43a4db6d74bcedca61324248696df35a156c914d068fc8d2e563018e6866e",
+      "local_image": "art/72.png"
+    },
+    {
+      "day": 85,
+      "title": "🐳 Base Whale",
+      "subject": "Animals",
+      "archive_date": "2023-11-02",
+      "artists": 751,
+      "placements": 111818,
+      "minted": 291,
+      "palette_hex": [
+        "#efe3d5",
+        "#ecd1ae",
+        "#cd8f9a",
+        "#a1c0b9",
+        "#8b7eba"
+      ],
+      "page": "https://basepaint.xyz/canvas/85",
+      "image_url": "https://basepaint.xyz/api/art/image?day=85&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "0a46dbd8ed377b5c11bb0b8ee72a057f81e189f15bdaac1dc2d55f8d66e6ca38",
+      "local_image": "art/85.png"
+    },
+    {
+      "day": 93,
+      "title": "Tales of Reynard",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2023-11-10",
+      "artists": 645,
+      "placements": 100446,
+      "minted": 203,
+      "palette_hex": [
+        "#eaedf1",
+        "#785033",
+        "#b37a3c",
+        "#9d6d41",
+        "#3a241b"
+      ],
+      "page": "https://basepaint.xyz/canvas/93",
+      "image_url": "https://basepaint.xyz/api/art/image?day=93&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "50b90a0f6da852151cb9ff8f24603441a7edfac6f2bfaf26a17f203313220ba3",
+      "local_image": "art/93.png"
+    },
+    {
+      "day": 101,
+      "title": "Nocturnal Critters",
+      "subject": "Animals",
+      "archive_date": "2023-11-18",
+      "artists": 656,
+      "placements": 105420,
+      "minted": 208,
+      "palette_hex": [
+        "#211e20",
+        "#555568",
+        "#a0a08b",
+        "#e9efec"
+      ],
+      "page": "https://basepaint.xyz/canvas/101",
+      "image_url": "https://basepaint.net/v3/0101.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "30660c38e5bada991487c4a38ed605e3cf09e52b51109eaa1d1ad2441151f67f",
+      "local_image": "art/101.png"
+    },
+    {
+      "day": 102,
+      "title": "Bottom of the Ocean",
+      "subject": "Animals",
+      "archive_date": "2023-11-19",
+      "artists": 616,
+      "placements": 89970,
+      "minted": 193,
+      "palette_hex": [
+        "#261049",
+        "#FE7842",
+        "#45E2E7",
+        "#2F5CD4"
+      ],
+      "page": "https://basepaint.xyz/canvas/102",
+      "image_url": "https://basepaint.net/v3/0102.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "aec4b0c78f93b9eb056d7df05188ea1e7a3dd59fa8bae9f20301030d54f5bcb1",
+      "local_image": "art/102.png"
+    },
+    {
+      "day": 109,
+      "title": "Castle in the Clouds",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2023-11-26",
+      "artists": 589,
+      "placements": 89255,
+      "minted": 174,
+      "palette_hex": [
+        "#0b4f6c",
+        "#01baef",
+        "#fbfbff",
+        "#757575"
+      ],
+      "page": "https://basepaint.xyz/canvas/109",
+      "image_url": "https://basepaint.net/v3/0109.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "8580ddb58938817c0660316b7c115d9f9ac7ae5834d75c5ae9218de99781da36",
+      "local_image": "art/109.png"
+    },
+    {
+      "day": 110,
+      "title": "Greek Mythology",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2023-11-27",
+      "artists": 574,
+      "placements": 88522,
+      "minted": 155,
+      "palette_hex": [
+        "#331e36",
+        "#41337a",
+        "#6ea4bf",
+        "#c2efeb",
+        "#ecfee8"
+      ],
+      "page": "https://basepaint.xyz/canvas/110",
+      "image_url": "https://basepaint.net/v3/0110.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "a337d07b812af4678f65a9c986617ce15985ff48266216e1189f445c24cbec17",
+      "local_image": "art/110.png"
+    },
+    {
+      "day": 122,
+      "title": "Overgrown Ruin",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2023-12-09",
+      "artists": 593,
+      "placements": 94907,
+      "minted": 270,
+      "palette_hex": [
+        "#8dc664",
+        "#4a9643",
+        "#faf074",
+        "#54acb5"
+      ],
+      "page": "https://basepaint.xyz/canvas/122",
+      "image_url": "https://basepaint.net/v3/0122.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "db6868c5274c83f66a75929a5c24832751f76aa53dcfd00266cf59f2a0aa5c62",
+      "local_image": "art/122.png"
+    },
+    {
+      "day": 125,
+      "title": "Monkey Business",
+      "subject": "Animals",
+      "archive_date": "2023-12-12",
+      "artists": 613,
+      "placements": 102112,
+      "minted": 552,
+      "palette_hex": [
+        "#fec196",
+        "#d6a184",
+        "#ffa686",
+        "#63474d",
+        "#aa767c"
+      ],
+      "page": "https://basepaint.xyz/canvas/125",
+      "image_url": "https://basepaint.net/v3/0125.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "6ad2df1e7e71d8c3bc8b22619349fbd0256ce36a43272946c5216e8f28d48326",
+      "local_image": "art/125.png"
+    },
+    {
+      "day": 128,
+      "title": "Orcs! Orcs! Orcs!",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2023-12-15",
+      "artists": 618,
+      "placements": 102093,
+      "minted": 398,
+      "palette_hex": [
+        "#644536",
+        "#b2675e",
+        "#c4a381",
+        "#bbd686",
+        "#eef1bd"
+      ],
+      "page": "https://basepaint.xyz/canvas/128",
+      "image_url": "https://basepaint.net/v3/0128.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "c03d23f1a884992dee5da29fa119bcc5972f21e7bd6031375a3146ac6d5b9510",
+      "local_image": "art/128.png"
+    },
+    {
+      "day": 133,
+      "title": "Treasure Map",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2023-12-20",
+      "artists": 600,
+      "placements": 103125,
+      "minted": 375,
+      "palette_hex": [
+        "#f1bb87",
+        "#f78e69",
+        "#5d675b"
+      ],
+      "page": "https://basepaint.xyz/canvas/133",
+      "image_url": "https://basepaint.net/v3/0133.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "a1056c98dd3aeacded60e090df2c4e328daf550d9c129a66f1fa51abf1853205",
+      "local_image": "art/133.png"
+    },
+    {
+      "day": 134,
+      "title": "Witchcraft and Wizardry",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2023-12-21",
+      "artists": 568,
+      "placements": 93143,
+      "minted": 423,
+      "palette_hex": [
+        "#97dffc",
+        "#858ae3",
+        "#613dc1",
+        "#4e148c",
+        "#2c0735"
+      ],
+      "page": "https://basepaint.xyz/canvas/134",
+      "image_url": "https://basepaint.net/v3/0134.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "552efeb08187ec8a703db159113112902bdbb68917b6fae376c3eba5f1051e1c",
+      "local_image": "art/134.png"
+    },
+    {
+      "day": 135,
+      "title": "Mirrors",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2023-12-22",
+      "artists": 645,
+      "placements": 100625,
+      "minted": 338,
+      "palette_hex": [
+        "#86bbbd",
+        "#5f506b",
+        "#6a6b83",
+        "#76949f"
+      ],
+      "page": "https://basepaint.xyz/canvas/135",
+      "image_url": "https://basepaint.net/v3/0135.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "56f37fc6235bfbebe1667be3ef4f11b02754a57e6a2989e56cf837af67137f77",
+      "local_image": "art/135.png"
+    },
+    {
+      "day": 136,
+      "title": "Pandas",
+      "subject": "Animals",
+      "archive_date": "2023-12-23",
+      "artists": 648,
+      "placements": 104759,
+      "minted": 338,
+      "palette_hex": [
+        "#221915",
+        "#463f38",
+        "#807d70",
+        "#e0dfd4"
+      ],
+      "page": "https://basepaint.xyz/canvas/136",
+      "image_url": "https://basepaint.net/v3/0136.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "86266bb752942c7dc44202b98a30b6ca59ec8e0f5e619dd72a849e92a3fbee81",
+      "local_image": "art/136.png"
+    },
+    {
+      "day": 144,
+      "title": "Howl at the Moon",
+      "subject": "Animals",
+      "archive_date": "2023-12-31",
+      "artists": 435,
+      "placements": 94690,
+      "minted": 283,
+      "palette_hex": [
+        "#ffffff",
+        "#b3b3b3",
+        "#1E2546"
+      ],
+      "page": "https://basepaint.xyz/canvas/144",
+      "image_url": "https://basepaint.net/v3/0144.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "9cfae568c5d79a967fdf4eeae3039e767cc2e21967cba304acdb65fee4914240",
+      "local_image": "art/144.png"
+    },
+    {
+      "day": 148,
+      "title": "Australian Outback 🦘",
+      "subject": "Animals",
+      "archive_date": "2024-01-04",
+      "artists": 474,
+      "placements": 111894,
+      "minted": 348,
+      "palette_hex": [
+        "#2c3d3b",
+        "#658758",
+        "#cfa03f",
+        "#f7c27b",
+        "#f7eebb"
+      ],
+      "page": "https://basepaint.xyz/canvas/148",
+      "image_url": "https://basepaint.net/v3/0148.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "ccb1a00d21d0eb7704e0f6605a9048b95fbb8338c437c359e384aa85fcf446ee",
+      "local_image": "art/148.png"
+    },
+    {
+      "day": 157,
+      "title": "Ice Fishing",
+      "subject": "Animals",
+      "archive_date": "2024-01-13",
+      "artists": 456,
+      "placements": 104136,
+      "minted": 266,
+      "palette_hex": [
+        "#115b7d",
+        "#4ca9ab",
+        "#98d8d9",
+        "#fffefd",
+        "#572d31"
+      ],
+      "page": "https://basepaint.xyz/canvas/157",
+      "image_url": "https://basepaint.net/v3/0157.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "76dcf4406243945fdb305814a7f45d3d67305eb910a8494736f34162c70d58ab",
+      "local_image": "art/157.png"
+    },
+    {
+      "day": 165,
+      "title": "A Parliament of Owls",
+      "subject": "Animals",
+      "archive_date": "2024-01-21",
+      "artists": 458,
+      "placements": 101511,
+      "minted": 241,
+      "palette_hex": [
+        "#504c4a",
+        "#d4d6ae",
+        "#c7b573",
+        "#ca734d"
+      ],
+      "page": "https://basepaint.xyz/canvas/165",
+      "image_url": "https://basepaint.net/v3/0165.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "899a17ea8ff124ecc435715bf528a8547b8efa0fd31a6a7e7fb087b98fce1926",
+      "local_image": "art/165.png"
+    },
+    {
+      "day": 176,
+      "title": "Bugs",
+      "subject": "Animals",
+      "archive_date": "2024-02-01",
+      "artists": 448,
+      "placements": 102546,
+      "minted": 266,
+      "palette_hex": [
+        "#453942",
+        "#7c5a5a",
+        "#c2ce7d",
+        "#f8eab5"
+      ],
+      "page": "https://basepaint.xyz/canvas/176",
+      "image_url": "https://basepaint.net/v3/0176.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "87966a0c4774b551aea0b9c378b3dca25a74141afb0668f8dfd8c1d0a8e6f89a",
+      "local_image": "art/176.png"
+    },
+    {
+      "day": 177,
+      "title": "Marine Mammals",
+      "subject": "Animals",
+      "archive_date": "2024-02-02",
+      "artists": 440,
+      "placements": 103233,
+      "minted": 278,
+      "palette_hex": [
+        "#f9b177",
+        "#c49a5f",
+        "#376e7e",
+        "#074660",
+        "#333332"
+      ],
+      "page": "https://basepaint.xyz/canvas/177",
+      "image_url": "https://basepaint.net/v3/0177.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "48f2ee645bf87f1fe7ecdec2c1715ad8f3080ee8a3cf6ddb5518546583614297",
+      "local_image": "art/177.png"
+    },
+    {
+      "day": 178,
+      "title": "Year of the Dragon 🐉",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2024-02-03",
+      "artists": 450,
+      "placements": 102632,
+      "minted": 329,
+      "palette_hex": [
+        "#51847e",
+        "#d4c98c",
+        "#f86d6a",
+        "#e57482"
+      ],
+      "page": "https://basepaint.xyz/canvas/178",
+      "image_url": "https://basepaint.net/v3/0178.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "417764a32cac823b8bb1125b965be44bbd7348a2d367f6490a21bf48111f8ebf",
+      "local_image": "art/178.png"
+    },
+    {
+      "day": 181,
+      "title": "Reptile Prom",
+      "subject": "Animals",
+      "archive_date": "2024-02-06",
+      "artists": 408,
+      "placements": 95820,
+      "minted": 275,
+      "palette_hex": [
+        "#0a2c26",
+        "#199310",
+        "#79f039",
+        "#FFA7EC",
+        "#D432B1",
+        "#7C1A66"
+      ],
+      "page": "https://basepaint.xyz/canvas/181",
+      "image_url": "https://basepaint.net/v3/0181.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "b3f18c296db05fc41735094d8600d6c8a4e87a26c6143825fea92bc51601bd07",
+      "local_image": "art/181.png"
+    },
+    {
+      "day": 189,
+      "title": "Dinosaur Lake Party",
+      "subject": "Animals",
+      "archive_date": "2024-02-14",
+      "artists": 455,
+      "placements": 97734,
+      "minted": 281,
+      "palette_hex": [
+        "#3dced6",
+        "#574330",
+        "#3E5730",
+        "#87dc6b",
+        "#def8f1"
+      ],
+      "page": "https://basepaint.xyz/canvas/189",
+      "image_url": "https://basepaint.net/v3/0189.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "1b0de62cc9de87e724247ce0e105c484a72ff33d2b572a74f6019d4a566cdf3b",
+      "local_image": "art/189.png"
+    },
+    {
+      "day": 193,
+      "title": "The Emerald City",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2024-02-18",
+      "artists": 431,
+      "placements": 97516,
+      "minted": 510,
+      "palette_hex": [
+        "#4d2b45",
+        "#2a8b8e",
+        "#6ab872",
+        "#fff6b4",
+        "#9be842"
+      ],
+      "page": "https://basepaint.xyz/canvas/193",
+      "image_url": "https://basepaint.net/v3/0193.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "6b7f34d8974caac7a02c786067eabae3c7df618c3df936d978a3887d6c7fdefa",
+      "local_image": "art/193.png"
+    },
+    {
+      "day": 196,
+      "title": "African Safari 🦒🐘",
+      "subject": "Animals",
+      "archive_date": "2024-02-21",
+      "artists": 449,
+      "placements": 96228,
+      "minted": 316,
+      "palette_hex": [
+        "#e0de91",
+        "#f49b50",
+        "#e9703d",
+        "#517d6d"
+      ],
+      "page": "https://basepaint.xyz/canvas/196",
+      "image_url": "https://basepaint.net/v3/0196.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "e120a997818a16eb3a8bce9ead8766f84acfa9691a437eb329a384a04d94cb21",
+      "local_image": "art/196.png"
+    },
+    {
+      "day": 203,
+      "title": "Crustacean Nation 🦞🦐🦀",
+      "subject": "Animals",
+      "archive_date": "2024-02-28",
+      "artists": 632,
+      "placements": 126282,
+      "minted": 530,
+      "palette_hex": [
+        "#d96664",
+        "#d3d2bd",
+        "#aac4bc",
+        "#52a6a8",
+        "#505956"
+      ],
+      "page": "https://basepaint.xyz/canvas/203",
+      "image_url": "https://basepaint.net/v3/0203.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "2365ed8f0ed3657101bc83f9aa309989d5654d57b9217bb06de20fd7852c0346",
+      "local_image": "art/203.png"
+    },
+    {
+      "day": 212,
+      "title": "Wood Trolls",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2024-03-08",
+      "artists": 562,
+      "placements": 108919,
+      "minted": 537,
+      "palette_hex": [
+        "#4d3e41",
+        "#ad9f5a",
+        "#fbf1ad",
+        "#dfda74",
+        "#ded899"
+      ],
+      "page": "https://basepaint.xyz/canvas/212",
+      "image_url": "https://basepaint.net/v3/0212.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "32435d5baf1a1e6062a94c722c9d92d20a685319acf133d872d9eebc60f003df",
+      "local_image": "art/212.png"
+    },
+    {
+      "day": 221,
+      "title": "Garden Gnomes Misbehavin'",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2024-03-17",
+      "artists": 566,
+      "placements": 120620,
+      "minted": 515,
+      "palette_hex": [
+        "#263037",
+        "#99a563",
+        "#eec079",
+        "#e36810",
+        "#c0321a"
+      ],
+      "page": "https://basepaint.xyz/canvas/221",
+      "image_url": "https://basepaint.net/v3/0221.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "165a9415904e6607bf38bf2fee5847dfa9f4ed6284a5a16a8e77f776bdeb79f1",
+      "local_image": "art/221.png"
+    },
+    {
+      "day": 233,
+      "title": "The Bear Necessities",
+      "subject": "Animals",
+      "archive_date": "2024-03-29",
+      "artists": 489,
+      "placements": 111761,
+      "minted": 531,
+      "palette_hex": [
+        "#439f5c",
+        "#fac26c",
+        "#ddb544",
+        "#b46739",
+        "#4b3c37",
+        "#124420"
+      ],
+      "page": "https://basepaint.xyz/canvas/233",
+      "image_url": "https://basepaint.net/v3/0233.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "c37d9b914e70240aba94e2c446a6929c0c5d41d9290afcfefe0cea85c25a9863",
+      "local_image": "art/233.png"
+    },
+    {
+      "day": 242,
+      "title": "Dragon's Lair",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2024-04-07",
+      "artists": 456,
+      "placements": 114513,
+      "minted": 649,
+      "palette_hex": [
+        "#34111b",
+        "#600f11",
+        "#a23a1e",
+        "#b6a244",
+        "#f9e972"
+      ],
+      "page": "https://basepaint.xyz/canvas/242",
+      "image_url": "https://basepaint.net/v3/0242.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "3a8f4f3623fb9849a62d3237400991a5a2d73d045b8cf9f28be25a47172a7137",
+      "local_image": "art/242.png"
+    },
+    {
+      "day": 263,
+      "title": "The Afterlife",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2024-04-28",
+      "artists": 509,
+      "placements": 108688,
+      "minted": 378,
+      "palette_hex": [
+        "#fae6cd",
+        "#f3c0ce",
+        "#979bc7"
+      ],
+      "page": "https://basepaint.xyz/canvas/263",
+      "image_url": "https://basepaint.net/v3/0263.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "efb196490b41432d2027b452549c81308e2f2312e21ecfe522090306dcab5dae",
+      "local_image": "art/263.png"
+    },
+    {
+      "day": 282,
+      "title": "Cows",
+      "subject": "Animals",
+      "archive_date": "2024-05-17",
+      "artists": 420,
+      "placements": 111062,
+      "minted": 333,
+      "palette_hex": [
+        "#262423",
+        "#69463e",
+        "#ac9c9b",
+        "#e2ebe7"
+      ],
+      "page": "https://basepaint.xyz/canvas/282",
+      "image_url": "https://basepaint.net/v3/0282.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "8b17fec20e1331cf789ae590e5e57a09ae4de7cb476b5a548d2e1d6c82e755c8",
+      "local_image": "art/282.png"
+    },
+    {
+      "day": 286,
+      "title": "Elves vs Goblins",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2024-05-21",
+      "artists": 424,
+      "placements": 108152,
+      "minted": 314,
+      "palette_hex": [
+        "#774346",
+        "#b87652",
+        "#acb965",
+        "#f5f29e"
+      ],
+      "page": "https://basepaint.xyz/canvas/286",
+      "image_url": "https://basepaint.net/v3/0286.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "531c897ba91ba520454956a212c468906824bfe465ad105a697a47b4b346ae24",
+      "local_image": "art/286.png"
+    },
+    {
+      "day": 308,
+      "title": "Noah's Ark",
+      "subject": "Animals",
+      "archive_date": "2024-06-12",
+      "artists": 406,
+      "placements": 95842,
+      "minted": 257,
+      "palette_hex": [
+        "#67af75",
+        "#377f49",
+        "#f4de4f",
+        "#deb351",
+        "#e75847",
+        "#af231e"
+      ],
+      "page": "https://basepaint.xyz/canvas/308",
+      "image_url": "https://basepaint.net/v3/0308.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "34ad3e4569e814b322dea3d2542b465d0e09ccf3774f3b1dfcd488e347b44846",
+      "local_image": "art/308.png"
+    },
+    {
+      "day": 318,
+      "title": "What is hatching out these eggs?",
+      "subject": "Animals",
+      "archive_date": "2024-06-22",
+      "artists": 365,
+      "placements": 90464,
+      "minted": 246,
+      "palette_hex": [
+        "#292724",
+        "#3a6755",
+        "#58a385",
+        "#d8d4ba",
+        "#fbfaeb"
+      ],
+      "page": "https://basepaint.xyz/canvas/318",
+      "image_url": "https://basepaint.net/v3/0318.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "1e28d35f4333b15939a15a4ef03af4b5349043cec0df743a2a3c9a643b2eae58",
+      "local_image": "art/318.png"
+    },
+    {
+      "day": 322,
+      "title": "Kami (神)",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2024-06-26",
+      "artists": 330,
+      "placements": 84726,
+      "minted": 232,
+      "palette_hex": [
+        "#d3d4d5",
+        "#b8cac4",
+        "#f6f8f7",
+        "#a0a48f",
+        "#6b6f65"
+      ],
+      "page": "https://basepaint.xyz/canvas/322",
+      "image_url": "https://basepaint.net/v3/0322.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "9ffbc4049c10e78dbcec7ad3b99394d1b84ccd1b8981ebdc2c04d58ed3773da4",
+      "local_image": "art/322.png"
+    },
+    {
+      "day": 326,
+      "title": "Arabian Nights",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2024-06-30",
+      "artists": 372,
+      "placements": 85048,
+      "minted": 221,
+      "palette_hex": [
+        "#232226",
+        "#b09559",
+        "#fac36b",
+        "#ed9d54",
+        "#a66a34"
+      ],
+      "page": "https://basepaint.xyz/canvas/326",
+      "image_url": "https://basepaint.net/v3/0326.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "47b6e3e7cd5b96504015446530c8277454945079cdde6536386d7a3f1ad1d5e3",
+      "local_image": "art/326.png"
+    },
+    {
+      "day": 328,
+      "title": "Mermaids",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2024-07-02",
+      "artists": 361,
+      "placements": 94167,
+      "minted": 220,
+      "palette_hex": [
+        "#0d363f",
+        "#0f535a",
+        "#19868e",
+        "#d2d3a8",
+        "#b66f00",
+        "#d19b46"
+      ],
+      "page": "https://basepaint.xyz/canvas/328",
+      "image_url": "https://basepaint.net/v3/0328.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "6ac46001f4167b4fb909cfc690be9a530ad1b1540e0670c3d4fcc39e3917d4fd",
+      "local_image": "art/328.png"
+    },
+    {
+      "day": 331,
+      "title": "Beehive",
+      "subject": "Animals",
+      "archive_date": "2024-07-05",
+      "artists": 357,
+      "placements": 89497,
+      "minted": 218,
+      "palette_hex": [
+        "#12151e",
+        "#ffcc3e",
+        "#ba8512",
+        "#ffffff",
+        "#664d21",
+        "#383024"
+      ],
+      "page": "https://basepaint.xyz/canvas/331",
+      "image_url": "https://basepaint.net/v3/0331.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "808c2df61b18adcc91afca52134da89523324c7faf0aa2ccdf1cc93e974bbce3",
+      "local_image": "art/331.png"
+    },
+    {
+      "day": 335,
+      "title": "The Garden of Eden",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2024-07-09",
+      "artists": 396,
+      "placements": 101629,
+      "minted": 237,
+      "palette_hex": [
+        "#e07838",
+        "#e2b66c",
+        "#b69660",
+        "#4a5c58",
+        "#303136"
+      ],
+      "page": "https://basepaint.xyz/canvas/335",
+      "image_url": "https://basepaint.net/v3/0335.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "5a6ef4bb46bbca2511b66dfde7afea53c45e9aaa81023b3714cd5b6b052d6ab2",
+      "local_image": "art/335.png"
+    },
+    {
+      "day": 338,
+      "title": "The worms have built a machine",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2024-07-12",
+      "artists": 297,
+      "placements": 83166,
+      "minted": 212,
+      "palette_hex": [
+        "#481d24",
+        "#831525",
+        "#b76a3b",
+        "#cea83d",
+        "#875c0f"
+      ],
+      "page": "https://basepaint.xyz/canvas/338",
+      "image_url": "https://basepaint.net/v3/0338.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "183b0b39ac2e92798ab2fd2eb182ff424ff314fa1d5c8a858e6f5773f4ec9ab9",
+      "local_image": "art/338.png"
+    },
+    {
+      "day": 344,
+      "title": "Deva in Southeast Asia",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2024-07-18",
+      "artists": 275,
+      "placements": 90598,
+      "minted": 213,
+      "palette_hex": [
+        "#b27cfc",
+        "#583a81",
+        "#aabbff",
+        "#dedfff",
+        "#fd4d90",
+        "#fe8592",
+        "#fec592",
+        "#33826e",
+        "#35d1a9",
+        "#53f9a3",
+        "#c5ffa3"
+      ],
+      "page": "https://basepaint.xyz/canvas/344",
+      "image_url": "https://basepaint.net/v3/0344.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "e0b70c41324a64a53460020852dfa818e909bba539cd76439270b0ed11b01d1f",
+      "local_image": "art/344.png"
+    },
+    {
+      "day": 354,
+      "title": "Lillypad Hoppin’",
+      "subject": "Animals",
+      "archive_date": "2024-07-28",
+      "artists": 285,
+      "placements": 85617,
+      "minted": 223,
+      "palette_hex": [
+        "#ecffbc",
+        "#bdb40d",
+        "#66a94c",
+        "#1c4f14",
+        "#d31155"
+      ],
+      "page": "https://basepaint.xyz/canvas/354",
+      "image_url": "https://basepaint.net/v3/0354.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "0b5196e2ca2cf03dc0297c736ee2db0ed1269be7c39fe9500ac23bb2e2919a88",
+      "local_image": "art/354.png"
+    },
+    {
+      "day": 359,
+      "title": "Imaginary Friends",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2024-08-02",
+      "artists": 320,
+      "placements": 85885,
+      "minted": 213,
+      "palette_hex": [
+        "#fbf5ef",
+        "#f2d3ab",
+        "#c69fa5",
+        "#8b6d9c",
+        "#494d7e",
+        "#272744"
+      ],
+      "page": "https://basepaint.xyz/canvas/359",
+      "image_url": "https://basepaint.net/v3/0359.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "4e2645165e04bf6bcf305bdf51d4ac1bcf40d2552ec2574e46ec535ba52b9138",
+      "local_image": "art/359.png"
+    },
+    {
+      "day": 397,
+      "title": "Ice Palace",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2024-09-09",
+      "artists": 217,
+      "placements": 115748,
+      "minted": 249,
+      "palette_hex": [
+        "#ffffff",
+        "#0ce6f2",
+        "#0098db",
+        "#1e579c",
+        "#203562",
+        "#201533"
+      ],
+      "page": "https://basepaint.xyz/canvas/397",
+      "image_url": "https://basepaint.net/v3/0397.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "fe35fb5bb050ed8b5c889de54901cf7355aac1f120ccf12d31410c1f743e3d6a",
+      "local_image": "art/397.png"
+    },
+    {
+      "day": 401,
+      "title": "Rats! Rats! Rats!",
+      "subject": "Animals",
+      "archive_date": "2024-09-13",
+      "artists": 226,
+      "placements": 124411,
+      "minted": 269,
+      "palette_hex": [
+        "#1a2129",
+        "#312137",
+        "#512839",
+        "#713141"
+      ],
+      "page": "https://basepaint.xyz/canvas/401",
+      "image_url": "https://basepaint.net/v3/0401.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "c01764eaccc2146f31ebc799f10a8299fec7fb1da52777223eebff14183e830e",
+      "local_image": "art/401.png"
+    },
+    {
+      "day": 402,
+      "title": "Cats! Cats! Cats!",
+      "subject": "Animals",
+      "archive_date": "2024-09-14",
+      "artists": 214,
+      "placements": 121990,
+      "minted": 269,
+      "palette_hex": [
+        "#2d162c",
+        "#412752",
+        "#683a68",
+        "#9775a6"
+      ],
+      "page": "https://basepaint.xyz/canvas/402",
+      "image_url": "https://basepaint.net/v3/0402.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "55f240ba69903e1b7a975d6c3974ec9b328edd601ab5dc52f427892fe081c271",
+      "local_image": "art/402.png"
+    },
+    {
+      "day": 422,
+      "title": "Robin Hood",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2024-10-04",
+      "artists": 222,
+      "placements": 132341,
+      "minted": 221,
+      "palette_hex": [
+        "#8b4442",
+        "#35212a",
+        "#9a6b52",
+        "#f9e4af",
+        "#809e4f",
+        "#4e535d",
+        "#7aa1a4",
+        "#639153"
+      ],
+      "page": "https://basepaint.xyz/canvas/422",
+      "image_url": "https://basepaint.net/v3/0422.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "aa359446a78cb2e84e02cdaecb86ba41d04dd10472f5d6e3c2fd046b42601796",
+      "local_image": "art/422.png"
+    },
+    {
+      "day": 424,
+      "title": "Mushroom Forest",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2024-10-06",
+      "artists": 225,
+      "placements": 119785,
+      "minted": 239,
+      "palette_hex": [
+        "#622e4c",
+        "#7550e8",
+        "#608fcf",
+        "#8be5ff"
+      ],
+      "page": "https://basepaint.xyz/canvas/424",
+      "image_url": "https://basepaint.net/v3/0424.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "a7004b012dfd70a828441ed326a8c90f13dff5a8c6a81322a60c281f4fe1532d",
+      "local_image": "art/424.png"
+    },
+    {
+      "day": 433,
+      "title": "Olivia’s Grove, Page 1",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2024-10-15",
+      "artists": 215,
+      "placements": 131763,
+      "minted": 260,
+      "palette_hex": [
+        "#40333F",
+        "#576422",
+        "#AF9750",
+        "#FF5410",
+        "#D27306",
+        "#703113"
+      ],
+      "page": "https://basepaint.xyz/canvas/433",
+      "image_url": "https://basepaint.net/v3/0433.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "03375fee2134ec4fcbd58ab350c17e45c733167a6043661d508552123e3feb66",
+      "local_image": "art/433.png"
+    },
+    {
+      "day": 434,
+      "title": "Olivia’s Grove, Page 2",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2024-10-16",
+      "artists": 214,
+      "placements": 134573,
+      "minted": 239,
+      "palette_hex": [
+        "#40333F",
+        "#8D1616",
+        "#576422",
+        "#264519",
+        "#B96E19",
+        "#79511D",
+        "#5D2003"
+      ],
+      "page": "https://basepaint.xyz/canvas/434",
+      "image_url": "https://basepaint.net/v3/0434.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "2fb60610acce2583779810a6e23c68a66e371cbb6789f4300fbe26eb0e4f90f4",
+      "local_image": "art/434.png"
+    },
+    {
+      "day": 435,
+      "title": "Olivia’s Grove, Page 3",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2024-10-17",
+      "artists": 208,
+      "placements": 116818,
+      "minted": 240,
+      "palette_hex": [
+        "#40333F",
+        "#A955A1",
+        "#DA42B1",
+        "#2B4C1C",
+        "#576422",
+        "#A5BC2F",
+        "#703113",
+        "#D27306"
+      ],
+      "page": "https://basepaint.xyz/canvas/435",
+      "image_url": "https://basepaint.net/v3/0435.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "ad357791da5e7d3fa8a4c621e62c2355888829e4098859eee8723cab679eac82",
+      "local_image": "art/435.png"
+    },
+    {
+      "day": 436,
+      "title": "Olivia’s Grove, Page 4",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2024-10-18",
+      "artists": 205,
+      "placements": 113252,
+      "minted": 238,
+      "palette_hex": [
+        "#40333F",
+        "#9A3F91",
+        "#B257C7",
+        "#FF6FD9",
+        "#703113",
+        "#D27306",
+        "#FF5410",
+        "#23510E",
+        "#667A16"
+      ],
+      "page": "https://basepaint.xyz/canvas/436",
+      "image_url": "https://basepaint.net/v3/0436.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "75be9f7d92ce531286a47038e967d66ffe67dacefb00808c03071bef98e830c2",
+      "local_image": "art/436.png"
+    },
+    {
+      "day": 437,
+      "title": "Olivia's Grove, Page 5",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2024-10-19",
+      "artists": 194,
+      "placements": 101731,
+      "minted": 268,
+      "palette_hex": [
+        "#40333F",
+        "#A42A30",
+        "#CA5A50",
+        "#FF6FD9",
+        "#D27306",
+        "#DABA3F",
+        "#FF5410",
+        "#387825",
+        "#27541A"
+      ],
+      "page": "https://basepaint.xyz/canvas/437",
+      "image_url": "https://basepaint.net/v3/0437.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "6c1b31d68fe36c2dae8ae12b42e0752a59cb092e18dbf9514dab76b1076bd791",
+      "local_image": "art/437.png"
+    },
+    {
+      "day": 438,
+      "title": "Bigfoot Sightings",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2024-10-20",
+      "artists": 201,
+      "placements": 123370,
+      "minted": 226,
+      "palette_hex": [
+        "#40332f",
+        "#856d52",
+        "#95c798",
+        "#fbffe0"
+      ],
+      "page": "https://basepaint.xyz/canvas/438",
+      "image_url": "https://basepaint.net/v3/0438.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "2f852ae9d5e469e06b4ee9fbd8a948112f25f57a1b8663f35e73f7215881560b",
+      "local_image": "art/438.png"
+    },
+    {
+      "day": 439,
+      "title": "El Chupacabra for President",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2024-10-21",
+      "artists": 211,
+      "placements": 121322,
+      "minted": 224,
+      "palette_hex": [
+        "#4b1727",
+        "#c94845",
+        "#fbb041",
+        "#dbc46f",
+        "#589a6b"
+      ],
+      "page": "https://basepaint.xyz/canvas/439",
+      "image_url": "https://basepaint.net/v3/0439.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "eafcfd95876f7c4ff3e34abd8621db527cccbb42808f6e58b56b2383bdc3cec3",
+      "local_image": "art/439.png"
+    },
+    {
+      "day": 445,
+      "title": "The Land of Milk and Honey",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2024-10-27",
+      "artists": 211,
+      "placements": 120071,
+      "minted": 237,
+      "palette_hex": [
+        "#5f6773",
+        "#59c9d3",
+        "#eeeadc",
+        "#f1c645",
+        "#c7a14e"
+      ],
+      "page": "https://basepaint.xyz/canvas/445",
+      "image_url": "https://basepaint.net/v3/0445.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "768aaf0ed81d58847d163ec12b43e0eee4ff55325ef5019a6bd80da22c96910f",
+      "local_image": "art/445.png"
+    },
+    {
+      "day": 472,
+      "title": "Koi Fish Pond",
+      "subject": "Animals",
+      "archive_date": "2024-11-23",
+      "artists": 167,
+      "placements": 122331,
+      "minted": 185,
+      "palette_hex": [
+        "#bcd7e7",
+        "#6db5b8",
+        "#5c8dab",
+        "#375a6e",
+        "#bd6a62",
+        "#a33c47",
+        "#52333f",
+        "#291d2b"
+      ],
+      "page": "https://basepaint.xyz/canvas/472",
+      "image_url": "https://basepaint.net/v3/0472.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "fe6351afd46cf9d9a2c207484478bbc12e96b9b38a45b9ccb306ae0b345c2ac1",
+      "local_image": "art/472.png"
+    },
+    {
+      "day": 475,
+      "title": "Elephant in the Room",
+      "subject": "Animals",
+      "archive_date": "2024-11-26",
+      "artists": 179,
+      "placements": 133818,
+      "minted": 191,
+      "palette_hex": [
+        "#000000",
+        "#303030",
+        "#5e5e5e",
+        "#919191",
+        "#c6c6c6",
+        "#ffffff",
+        "#ff8c8c",
+        "#ff0000",
+        "#7b0000"
+      ],
+      "page": "https://basepaint.xyz/canvas/475",
+      "image_url": "https://basepaint.net/v3/0475.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "0f1078c956ebcf8ec34981fcd810a04096c96e700360346ec3822cc017b41d54",
+      "local_image": "art/475.png"
+    },
+    {
+      "day": 477,
+      "title": "Tarot",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2024-11-28",
+      "artists": 161,
+      "placements": 117705,
+      "minted": 207,
+      "palette_hex": [
+        "#76b899",
+        "#549e9f",
+        "#368578",
+        "#27596c",
+        "#3c3787",
+        "#2d1952",
+        "#13051b",
+        "#4d1852",
+        "#863945"
+      ],
+      "page": "https://basepaint.xyz/canvas/477",
+      "image_url": "https://basepaint.net/v3/0477.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "509825c1d7059ea5a01a0eb62963453d998ac143272d07106fced336fd395b68",
+      "local_image": "art/477.png"
+    },
+    {
+      "day": 492,
+      "title": "Night Vision",
+      "subject": "Animals",
+      "archive_date": "2024-12-13",
+      "artists": 158,
+      "placements": 110090,
+      "minted": 173,
+      "palette_hex": [
+        "#0d1d38",
+        "#223840",
+        "#42985d",
+        "#3acd85",
+        "#61ec7c",
+        "#98ffad",
+        "#ccffdf",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/492",
+      "image_url": "https://basepaint.net/v3/0492.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "0313ad489481dff9833726b725f06bfddb20d5b4261a7bbe1b8dfd7dcf840d9b",
+      "local_image": "art/492.png"
+    },
+    {
+      "day": 494,
+      "title": "Bird Paradise",
+      "subject": "Animals",
+      "archive_date": "2024-12-15",
+      "artists": 154,
+      "placements": 138423,
+      "minted": 171,
+      "palette_hex": [
+        "#083756",
+        "#136a74",
+        "#84bd42",
+        "#f5eb4b",
+        "#ffff7f",
+        "#ffffb1",
+        "#bb4717",
+        "#f37643",
+        "#ffa770",
+        "#ffd99f"
+      ],
+      "page": "https://basepaint.xyz/canvas/494",
+      "image_url": "https://basepaint.net/v3/0494.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "367f29bae6d0dd039a59e979937de1166dd0fc50024c068ea8e515969a82da7c",
+      "local_image": "art/494.png"
+    },
+    {
+      "day": 497,
+      "title": "Lost City of Atlantis",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2024-12-18",
+      "artists": 167,
+      "placements": 129865,
+      "minted": 171,
+      "palette_hex": [
+        "#072d58",
+        "#074873",
+        "#3f9fb4",
+        "#76d0e6",
+        "#aaffff",
+        "#deffff",
+        "#fcdda1",
+        "#c8ab72",
+        "#967c46",
+        "#66501c"
+      ],
+      "page": "https://basepaint.xyz/canvas/497",
+      "image_url": "https://basepaint.net/v3/0497.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "dd06c875fa38fa8db8c37c2e8e6f8de1127e67f7d23f106ae8f06cd473836471",
+      "local_image": "art/497.png"
+    },
+    {
+      "day": 506,
+      "title": "Neptune",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2024-12-27",
+      "artists": 160,
+      "placements": 130182,
+      "minted": 157,
+      "palette_hex": [
+        "#c8e1c0",
+        "#fbfff3",
+        "#2d8770",
+        "#60b79e",
+        "#92eacf",
+        "#103c4f",
+        "#001627"
+      ],
+      "page": "https://basepaint.xyz/canvas/506",
+      "image_url": "https://basepaint.net/v3/0506.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "2b30700f20af832992014516cecfc19bc9d22e88c79b48f614fbc5b4f9420534",
+      "local_image": "art/506.png"
+    },
+    {
+      "day": 510,
+      "title": "Ogre Swamp",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2024-12-31",
+      "artists": 164,
+      "placements": 135046,
+      "minted": 150,
+      "palette_hex": [
+        "#92bd15",
+        "#c6f051",
+        "#709715",
+        "#406900",
+        "#92461e",
+        "#c77348",
+        "#fda275"
+      ],
+      "page": "https://basepaint.xyz/canvas/510",
+      "image_url": "https://basepaint.net/v3/0510.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "3e335822e980f6d2620985babdfa8ef63f58c1ef0d63fde413d8dafee8154ee9",
+      "local_image": "art/510.png"
+    },
+    {
+      "day": 529,
+      "title": "Toad and Frog: Friendship Magic",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2025-01-19",
+      "artists": 151,
+      "placements": 131450,
+      "minted": 135,
+      "palette_hex": [
+        "#361334",
+        "#613b5e",
+        "#8f668b",
+        "#7d6942",
+        "#a3ad6a",
+        "#d5df99",
+        "#ffffca"
+      ],
+      "page": "https://basepaint.xyz/canvas/529",
+      "image_url": "https://basepaint.net/v3/0529.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "18ca67e17ba91754b6048395f70ac83f46e45b46dffc87ea1e484fe750f4f4c2",
+      "local_image": "art/529.png"
+    },
+    {
+      "day": 552,
+      "title": "Golden Retriever",
+      "subject": "Animals",
+      "archive_date": "2025-02-11",
+      "artists": 144,
+      "placements": 145129,
+      "minted": 128,
+      "palette_hex": [
+        "#59424f",
+        "#b69baa",
+        "#c89439",
+        "#fec468",
+        "#fff798",
+        "#b25459",
+        "#e78386",
+        "#ffe7e8"
+      ],
+      "page": "https://basepaint.xyz/canvas/552",
+      "image_url": "https://basepaint.net/v3/0552.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "e11f678865eaba10a5e966a7e3c968aa7deac4a1828bd7abe77538c954723b30",
+      "local_image": "art/552.png"
+    },
+    {
+      "day": 554,
+      "title": "Jonah",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2025-02-13",
+      "artists": 142,
+      "placements": 134717,
+      "minted": 118,
+      "palette_hex": [
+        "#253741",
+        "#9ad7da",
+        "#fffffe",
+        "#30211e"
+      ],
+      "page": "https://basepaint.xyz/canvas/554",
+      "image_url": "https://basepaint.net/v3/0554.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "01ec1100a26925dfeab5042d6c6831df8c769ee92936cdbb08ab2c8dbb96ce2d",
+      "local_image": "art/554.png"
+    },
+    {
+      "day": 559,
+      "title": "Tree of Life",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2025-02-18",
+      "artists": 148,
+      "placements": 137524,
+      "minted": 119,
+      "palette_hex": [
+        "#683a23",
+        "#cc9377",
+        "#ffc4a6",
+        "#ffe6da",
+        "#ffffff",
+        "#d7e5d9",
+        "#adbea1",
+        "#96a572",
+        "#677646"
+      ],
+      "page": "https://basepaint.xyz/canvas/559",
+      "image_url": "https://basepaint.net/v3/0559.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "8897ff4d74784a1434e100a4f73a7d9344a0e462684cfd7e35748dd0805153aa",
+      "local_image": "art/559.png"
+    },
+    {
+      "day": 561,
+      "title": "Love Your Pet Day",
+      "subject": "Animals",
+      "archive_date": "2025-02-20",
+      "artists": 135,
+      "placements": 121849,
+      "minted": 111,
+      "palette_hex": [
+        "#292e41",
+        "#506e88",
+        "#6fbc84",
+        "#9cfbf5",
+        "#65362e",
+        "#825b4a",
+        "#938256",
+        "#e07d68",
+        "#5f4199",
+        "#000000"
+      ],
+      "page": "https://basepaint.xyz/canvas/561",
+      "image_url": "https://basepaint.net/v3/0561.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "d182ac988f2f6921dc447c3c16debb5d1e68c8ac2981df626d56e3afe02ed1ca",
+      "local_image": "art/561.png"
+    },
+    {
+      "day": 573,
+      "title": "Firefly Night",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2025-03-04",
+      "artists": 121,
+      "placements": 125508,
+      "minted": 116,
+      "palette_hex": [
+        "#211d38",
+        "#2e2a4f",
+        "#3b405e",
+        "#60556e",
+        "#9a6278",
+        "#c7786f",
+        "#cfa98a",
+        "#cdd4a5"
+      ],
+      "page": "https://basepaint.xyz/canvas/573",
+      "image_url": "https://basepaint.net/v3/0573.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "24b64f2df02412483a4785b02f591003888e60e579fc77caabf972f0ff7e5ad2",
+      "local_image": "art/573.png"
+    },
+    {
+      "day": 576,
+      "title": "The cat got into the paint!",
+      "subject": "Animals",
+      "archive_date": "2025-03-07",
+      "artists": 123,
+      "placements": 146407,
+      "minted": 105,
+      "palette_hex": [
+        "#3a2b3b",
+        "#2d4a54",
+        "#0c7475",
+        "#bc4a9b",
+        "#eb8d9c",
+        "#ffd8ba"
+      ],
+      "page": "https://basepaint.xyz/canvas/576",
+      "image_url": "https://basepaint.net/v3/0576.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "775e4d28f4e8df6b517a9734d470eb8ef86aa9f5b0c3d5509e3fc6ceb5b4e377",
+      "local_image": "art/576.png"
+    },
+    {
+      "day": 578,
+      "title": "Hungry Octopus",
+      "subject": "Animals",
+      "archive_date": "2025-03-09",
+      "artists": 130,
+      "placements": 139975,
+      "minted": 119,
+      "palette_hex": [
+        "#933a63",
+        "#ff95b1",
+        "#ffc4cf",
+        "#ffecf0",
+        "#d4d5f6",
+        "#96b3fd",
+        "#7679db",
+        "#44387a"
+      ],
+      "page": "https://basepaint.xyz/canvas/578",
+      "image_url": "https://basepaint.net/v3/0578.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "85999aa869fe2c9d4084564d004766aa1d147968b1181fc5574771590f084689",
+      "local_image": "art/578.png"
+    },
+    {
+      "day": 618,
+      "title": "Stone People",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2025-04-18",
+      "artists": 100,
+      "placements": 141007,
+      "minted": 155,
+      "palette_hex": [
+        "#37364e",
+        "#355d69",
+        "#6aae9d",
+        "#b9d4b4",
+        "#f4e9d4",
+        "#d0baa9",
+        "#9e8e91",
+        "#5b4a68"
+      ],
+      "page": "https://basepaint.xyz/canvas/618",
+      "image_url": "https://basepaint.net/v3/0618.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "50464d54d9572ac4c1bcb0570dd4567078cfc0bb91f75a7fa708d7ee08d39394",
+      "local_image": "art/618.png"
+    },
+    {
+      "day": 620,
+      "title": "Zodiac",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2025-04-20",
+      "artists": 107,
+      "placements": 107364,
+      "minted": 201,
+      "palette_hex": [
+        "#0d0812",
+        "#162c54",
+        "#1c4c62",
+        "#3b6166",
+        "#46857b",
+        "#8f154f",
+        "#b82d46",
+        "#df803e",
+        "#e2a560",
+        "#edce5e"
+      ],
+      "page": "https://basepaint.xyz/canvas/620",
+      "image_url": "https://basepaint.net/v3/0620.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "72d1d486aeb8814de7eeaa9889586c9b40d0d9b79d61ee3c1347d8169d9c400a",
+      "local_image": "art/620.png"
+    },
+    {
+      "day": 626,
+      "title": "Loch Ness",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2025-04-26",
+      "artists": 103,
+      "placements": 120809,
+      "minted": 161,
+      "palette_hex": [
+        "#2aa683",
+        "#83d8a5",
+        "#d0f2df",
+        "#277aa5",
+        "#083d57",
+        "#1e2505"
+      ],
+      "page": "https://basepaint.xyz/canvas/626",
+      "image_url": "https://basepaint.net/v3/0626.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "68f0d38edb9fe2030bb0cdb31d4f63908d093155c0f2c14caa77bae211ee5e94",
+      "local_image": "art/626.png"
+    },
+    {
+      "day": 637,
+      "title": "Jade Dragon",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2025-05-07",
+      "artists": 100,
+      "placements": 120603,
+      "minted": 163,
+      "palette_hex": [
+        "#0f052d",
+        "#203671",
+        "#36868f",
+        "#5fc75d"
+      ],
+      "page": "https://basepaint.xyz/canvas/637",
+      "image_url": "https://basepaint.net/v3/0637.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "82bb2c638c5d7e54cc8716f0bc5fedd77270c9f10505ddc4fe29e784e44528f6",
+      "local_image": "art/637.png"
+    },
+    {
+      "day": 648,
+      "title": "The Mirror Oracle",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2025-05-18",
+      "artists": 94,
+      "placements": 132213,
+      "minted": 161,
+      "palette_hex": [
+        "#1a3554",
+        "#735f79",
+        "#7b8288",
+        "#e45244",
+        "#0b1122",
+        "#6e8d9d",
+        "#723962",
+        "#a1b8c7"
+      ],
+      "page": "https://basepaint.xyz/canvas/648",
+      "image_url": "https://basepaint.net/v3/0648.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "b379e742a4fdf0b36d6b5e3100f2a28be4c3449d191da2260abffcab9d939d30",
+      "local_image": "art/648.png"
+    },
+    {
+      "day": 656,
+      "title": "Insectarium",
+      "subject": "Animals",
+      "archive_date": "2025-05-26",
+      "artists": 106,
+      "placements": 121638,
+      "minted": 129,
+      "palette_hex": [
+        "#b2aea1",
+        "#1f3d4c",
+        "#597d80",
+        "#8da674",
+        "#fff8f2",
+        "#e6daa1",
+        "#cc9a8f",
+        "#995c5c",
+        "#66334f"
+      ],
+      "page": "https://basepaint.xyz/canvas/656",
+      "image_url": "https://basepaint.net/v3/0656.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "21c47e5b2ff27982c9d5083692cb48c0a98613302daed56d8d7a03e7462660d2",
+      "local_image": "art/656.png"
+    },
+    {
+      "day": 663,
+      "title": "Cute Baby Animals",
+      "subject": "Animals",
+      "archive_date": "2025-06-02",
+      "artists": 109,
+      "placements": 127081,
+      "minted": 144,
+      "palette_hex": [
+        "#191d19",
+        "#575753",
+        "#7d7f7d",
+        "#a3a7a7",
+        "#cfc9c5",
+        "#a397ff",
+        "#4f44d8",
+        "#7f5307",
+        "#a36d79",
+        "#c98dcf",
+        "#ef839f",
+        "#f5bf95",
+        "#fbfb8b",
+        "#b2e57d",
+        "#6acf6f",
+        "#609361"
+      ],
+      "page": "https://basepaint.xyz/canvas/663",
+      "image_url": "https://basepaint.net/v3/0663.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "ef29e036f4c51a937f30639280867ba7ff3088e0203445861c8328475a6bba31",
+      "local_image": "art/663.png"
+    },
+    {
+      "day": 672,
+      "title": "The Four Winds",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2025-06-11",
+      "artists": 99,
+      "placements": 106697,
+      "minted": 163,
+      "palette_hex": [
+        "#5f5a6b",
+        "#9e7893",
+        "#a8bbd1",
+        "#e7ece0"
+      ],
+      "page": "https://basepaint.xyz/canvas/672",
+      "image_url": "https://basepaint.net/v3/0672.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "a1dfca7cd3cb82ec6041684be7a5e558e21cdcd96bdfa9d7c053634184db9f5c",
+      "local_image": "art/672.png"
+    },
+    {
+      "day": 679,
+      "title": "Maneki Animals",
+      "subject": "Animals",
+      "archive_date": "2025-06-18",
+      "artists": 95,
+      "placements": 120793,
+      "minted": 145,
+      "palette_hex": [
+        "#fcd59a",
+        "#ff8063",
+        "#019401",
+        "#314d01"
+      ],
+      "page": "https://basepaint.xyz/canvas/679",
+      "image_url": "https://basepaint.net/v3/0679.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "6f2e57e29f75c14837d9de658372788dc8ca6da5afbc98be751f7912a9773931",
+      "local_image": "art/679.png"
+    },
+    {
+      "day": 690,
+      "title": "Flamingo Party",
+      "subject": "Animals",
+      "archive_date": "2025-06-29",
+      "artists": 112,
+      "placements": 117375,
+      "minted": 134,
+      "palette_hex": [
+        "#282d3c",
+        "#5b5d70",
+        "#74838c",
+        "#ffc4b8",
+        "#f69197"
+      ],
+      "page": "https://basepaint.xyz/canvas/690",
+      "image_url": "https://basepaint.net/v3/0690.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "9c27043fb8aea01e7c8103fbe524414aa7afb081df1e9656d45645da762536bc",
+      "local_image": "art/690.png"
+    },
+    {
+      "day": 692,
+      "title": "Bioluminescent Mushroom Jungle",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2025-07-01",
+      "artists": 105,
+      "placements": 133272,
+      "minted": 119,
+      "palette_hex": [
+        "#180331",
+        "#233974",
+        "#feff85",
+        "#d6d61d",
+        "#b69b1f",
+        "#db703e"
+      ],
+      "page": "https://basepaint.xyz/canvas/692",
+      "image_url": "https://basepaint.net/v3/0692.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "f7475139c1916e4a7100734b3e87c46cb80c1c1a76534229470bd59c59c892f9",
+      "local_image": "art/692.png"
+    },
+    {
+      "day": 696,
+      "title": "Bee Yourself",
+      "subject": "Animals",
+      "archive_date": "2025-07-05",
+      "artists": 98,
+      "placements": 121807,
+      "minted": 127,
+      "palette_hex": [
+        "#dbbe85",
+        "#898eae",
+        "#000b4f"
+      ],
+      "page": "https://basepaint.xyz/canvas/696",
+      "image_url": "https://basepaint.net/v3/0696.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "5604cb5829bddcd947975c14c35072ff410c76bc20b33bbdf28fb22a7047bd6a",
+      "local_image": "art/696.png"
+    },
+    {
+      "day": 699,
+      "title": "A TV Fish Tank",
+      "subject": "Animals",
+      "archive_date": "2025-07-08",
+      "artists": 103,
+      "placements": 167207,
+      "minted": 131,
+      "palette_hex": [
+        "#84836C",
+        "#8181EC",
+        "#4E5BE7",
+        "#294071",
+        "#272635"
+      ],
+      "page": "https://basepaint.xyz/canvas/699",
+      "image_url": "https://basepaint.net/v3/0699.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "216aa50bd404026d79d6f157906d07f7cd8fddb8b5f0107701fc6498dd44d555",
+      "local_image": "art/699.png"
+    },
+    {
+      "day": 713,
+      "title": "Wall of the Wild",
+      "subject": "Animals",
+      "archive_date": "2025-07-22",
+      "artists": 107,
+      "placements": 143275,
+      "minted": 130,
+      "palette_hex": [
+        "#bfd4b0",
+        "#b07972",
+        "#524352",
+        "#686887",
+        "#7f9bb0",
+        "#d9af80",
+        "#90b870",
+        "#628c70"
+      ],
+      "page": "https://basepaint.xyz/canvas/713",
+      "image_url": "https://basepaint.net/v3/0713.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "e51aa21486b8dc59091c806d48f1b3df8781c72d3feff483335c2170c0956b06",
+      "local_image": "art/713.png"
+    },
+    {
+      "day": 735,
+      "title": "Snail Mail",
+      "subject": "Animals",
+      "archive_date": "2025-08-13",
+      "artists": 119,
+      "placements": 158350,
+      "minted": 182,
+      "palette_hex": [
+        "#f3eee2",
+        "#e5dcc3",
+        "#c3a775",
+        "#c8e1b5",
+        "#679c46",
+        "#3e5f2c",
+        "#2f4225",
+        "#cfcfdb",
+        "#a19fb5",
+        "#8f89a2",
+        "#53515e",
+        "#312f37",
+        "#6e9ba2",
+        "#3f585f",
+        "#1e292e"
+      ],
+      "page": "https://basepaint.xyz/canvas/735",
+      "image_url": "https://basepaint.net/v3/0735.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "71f4738409d5263b2af9229779c95473cd3fc25444be6428c18261be9dbfdcd9",
+      "local_image": "art/735.png"
+    },
+    {
+      "day": 747,
+      "title": "The Somnolent Mycoforest",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2025-08-25",
+      "artists": 108,
+      "placements": 132314,
+      "minted": 107,
+      "palette_hex": [
+        "#090c34",
+        "#111f58",
+        "#1a3884",
+        "#0fd2e9",
+        "#b5eaf8",
+        "#fdfeff",
+        "#b0b8d4",
+        "#6d7ea0"
+      ],
+      "page": "https://basepaint.xyz/canvas/747",
+      "image_url": "https://basepaint.net/v3/0747.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "9a63e5dd37cb628ec799033b6921c27f18be730d430969e5e4b7d96ca152bb79",
+      "local_image": "art/747.png"
+    },
+    {
+      "day": 753,
+      "title": "Fantasy Ocean",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2025-08-31",
+      "artists": 120,
+      "placements": 143006,
+      "minted": 94,
+      "palette_hex": [
+        "#000000",
+        "#2038ec",
+        "#5c94fc",
+        "#a3b9f1",
+        "#fcbcb0",
+        "#fce4a0",
+        "#fcfcfc",
+        "#fcd8a8",
+        "#e55492"
+      ],
+      "page": "https://basepaint.xyz/canvas/753",
+      "image_url": "https://basepaint.net/v3/0753.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "0afd73e5ca86e3e6eb76c4934c91eb29c31b1d389e14edf27400f0a3a8c3dbc3",
+      "local_image": "art/753.png"
+    },
+    {
+      "day": 760,
+      "title": "A Flooded City",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2025-09-07",
+      "artists": 119,
+      "placements": 151183,
+      "minted": 101,
+      "palette_hex": [
+        "#372134",
+        "#474476",
+        "#4888b7",
+        "#6dbcb9",
+        "#8cefb6"
+      ],
+      "page": "https://basepaint.xyz/canvas/760",
+      "image_url": "https://basepaint.net/v3/0760.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "210d2d2a5e55611aac69b2ae02eb7fdeb4ec4fd177a63c61b1e3abbaf534cb5d",
+      "local_image": "art/760.png"
+    },
+    {
+      "day": 766,
+      "title": "Cat Tree",
+      "subject": "Animals",
+      "archive_date": "2025-09-13",
+      "artists": 103,
+      "placements": 134330,
+      "minted": 116,
+      "palette_hex": [
+        "#e3ebcf",
+        "#d8c397",
+        "#c4a77e",
+        "#ac8d68",
+        "#856c47",
+        "#645138",
+        "#4a4936",
+        "#363d3f",
+        "#445547",
+        "#54714b",
+        "#708460",
+        "#a1a27c"
+      ],
+      "page": "https://basepaint.xyz/canvas/766",
+      "image_url": "https://basepaint.net/v3/0766.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "b6baff5907260f5dc2e7aeaf943470a0a35cf91a3806e7f94fccc5694eb299fd",
+      "local_image": "art/766.png"
+    },
+    {
+      "day": 768,
+      "title": "Medieval Toad & Frog War",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2025-09-15",
+      "artists": 123,
+      "placements": 142785,
+      "minted": 129,
+      "palette_hex": [
+        "#191d19",
+        "#4c3810",
+        "#7f5307",
+        "#383a36",
+        "#575753",
+        "#8b8c8b",
+        "#bea782",
+        "#a498ff",
+        "#4f44d9",
+        "#417644",
+        "#609461",
+        "#74923b",
+        "#6ad06f",
+        "#b4e5b6",
+        "#fdfafd"
+      ],
+      "page": "https://basepaint.xyz/canvas/768",
+      "image_url": "https://basepaint.net/v3/0768.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "656c86ef22e3bbef6c380d61aaf2c4111b9f2b772b36c2420fe78c3a392ca04b",
+      "local_image": "art/768.png"
+    },
+    {
+      "day": 776,
+      "title": "Cryptozoology",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2025-09-23",
+      "artists": 122,
+      "placements": 152563,
+      "minted": 109,
+      "palette_hex": [
+        "#40241f",
+        "#703448",
+        "#a43627",
+        "#d58863",
+        "#f3d597",
+        "#749211",
+        "#3eae62",
+        "#2d5c15",
+        "#034229",
+        "#0b0f1f"
+      ],
+      "page": "https://basepaint.xyz/canvas/776",
+      "image_url": "https://basepaint.net/v3/0776.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "1c1504b1ddf5de74c671130a9e497b6e26bd2208c97dd941a4abfaf36dcf1548",
+      "local_image": "art/776.png"
+    },
+    {
+      "day": 779,
+      "title": "Four Towers",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2025-09-26",
+      "artists": 107,
+      "placements": 144689,
+      "minted": 127,
+      "palette_hex": [
+        "#21181b",
+        "#1b1f22",
+        "#283440",
+        "#404974",
+        "#686f9a",
+        "#291d2b",
+        "#4e1d4c",
+        "#771d50",
+        "#ac2f45",
+        "#e64639",
+        "#ff8a32",
+        "#f1b640",
+        "#3d2935",
+        "#904d57",
+        "#be6a62",
+        "#ffc5a3"
+      ],
+      "page": "https://basepaint.xyz/canvas/779",
+      "image_url": "https://basepaint.net/v3/0779.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "99d0ebf7f7d63ded79e6db6518ab3875cefc0ff9ac63c090483860b845275ed0",
+      "local_image": "art/779.png"
+    },
+    {
+      "day": 785,
+      "title": "Whales Wearing Hawaiian Shirts",
+      "subject": "Animals",
+      "archive_date": "2025-10-02",
+      "artists": 122,
+      "placements": 173191,
+      "minted": 127,
+      "palette_hex": [
+        "#1c0a14",
+        "#2a1a39",
+        "#302464",
+        "#6516bf",
+        "#bf1db0",
+        "#ff007d",
+        "#9d1237",
+        "#094774",
+        "#134ac9",
+        "#026186",
+        "#11795c",
+        "#3aa02d",
+        "#7fc92a",
+        "#d6d237"
+      ],
+      "page": "https://basepaint.xyz/canvas/785",
+      "image_url": "https://basepaint.net/v3/0785.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "2a84d092cce75a932fc1ffa77ca6d1c0d030ad7546a028e289ab1197d7c86e4a",
+      "local_image": "art/785.png"
+    },
+    {
+      "day": 795,
+      "title": "Drunk Gnomes",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2025-10-12",
+      "artists": 110,
+      "placements": 151989,
+      "minted": 110,
+      "palette_hex": [
+        "#fda98b",
+        "#7b4b57",
+        "#ff5383",
+        "#ea9db5",
+        "#927581",
+        "#596676",
+        "#437a89",
+        "#7d9783",
+        "#828f4b",
+        "#bd9d00",
+        "#febe00",
+        "#ff970d",
+        "#fd5d01"
+      ],
+      "page": "https://basepaint.xyz/canvas/795",
+      "image_url": "https://basepaint.net/v3/0795.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "5fecc36403f4c372f13624d78158fb07df3c27a24e9e3c919952784e8a2b9c39",
+      "local_image": "art/795.png"
+    },
+    {
+      "day": 798,
+      "title": "Extravagant Animals",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2025-10-15",
+      "artists": 110,
+      "placements": 157340,
+      "minted": 121,
+      "palette_hex": [
+        "#0a001b",
+        "#1c2938",
+        "#323c50",
+        "#434a61",
+        "#58617d",
+        "#697395",
+        "#8d99bf",
+        "#1b165d",
+        "#212284",
+        "#074dc3",
+        "#0a3048",
+        "#074d5f",
+        "#1f7071",
+        "#6e0f87",
+        "#d30066",
+        "#f08213",
+        "#e7ff7d"
+      ],
+      "page": "https://basepaint.xyz/canvas/798",
+      "image_url": "https://basepaint.net/v3/0798.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "5f5a676fabc876531cea88c44b2cc0c296df23f6fa936e5e574119a762e8a6d6",
+      "local_image": "art/798.png"
+    },
+    {
+      "day": 799,
+      "title": "Catpuccino",
+      "subject": "Animals",
+      "archive_date": "2025-10-16",
+      "artists": 112,
+      "placements": 148983,
+      "minted": 109,
+      "palette_hex": [
+        "#695e39",
+        "#cab26b",
+        "#fff6bc"
+      ],
+      "page": "https://basepaint.xyz/canvas/799",
+      "image_url": "https://basepaint.net/v3/0799.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "7475c1606d3a1b82512775858372a3bf841dd9ed9b87d3facaf4bedf6b1cb697",
+      "local_image": "art/799.png"
+    },
+    {
+      "day": 807,
+      "title": "The Castle",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2025-10-24",
+      "artists": 105,
+      "placements": 152488,
+      "minted": 106,
+      "palette_hex": [
+        "#1a183b",
+        "#617baa",
+        "#45598b",
+        "#302a58",
+        "#493c60",
+        "#6b607a",
+        "#81869b",
+        "#5e7284",
+        "#37516a"
+      ],
+      "page": "https://basepaint.xyz/canvas/807",
+      "image_url": "https://basepaint.net/v3/0807.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "5e8ccae6ae10f513328b00da48a274cadb933ddbd4fe113c9ebb2d0050c2655a",
+      "local_image": "art/807.png"
+    },
+    {
+      "day": 808,
+      "title": "Yōkai Night Parade",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2025-10-25",
+      "artists": 107,
+      "placements": 158405,
+      "minted": 103,
+      "palette_hex": [
+        "#000000",
+        "#400000",
+        "#602000",
+        "#802000",
+        "#a02000",
+        "#a04020",
+        "#c06040",
+        "#e08060",
+        "#e0a080",
+        "#e0e0c0",
+        "#402020",
+        "#604040",
+        "#806060"
+      ],
+      "page": "https://basepaint.xyz/canvas/808",
+      "image_url": "https://basepaint.net/v3/0808.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "c83b9772f36f7e3cd94f048e03363fb8b723cd4159969008b0025cfd2ba12c59",
+      "local_image": "art/808.png"
+    },
+    {
+      "day": 809,
+      "title": "Forgotten Apothecary",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2025-10-26",
+      "artists": 94,
+      "placements": 143299,
+      "minted": 102,
+      "palette_hex": [
+        "#31222c",
+        "#332d58",
+        "#3b337a",
+        "#4c428d",
+        "#6a5c9d",
+        "#402b55",
+        "#5d375a",
+        "#904a5d",
+        "#3f5d92",
+        "#4e7a80",
+        "#8b7c99",
+        "#bab59e",
+        "#d2d2ba"
+      ],
+      "page": "https://basepaint.xyz/canvas/809",
+      "image_url": "https://basepaint.net/v3/0809.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "fce26271263f12ed28d608e30ae30a6811522f6f07d72609a6ed57ab1aaf8ef4",
+      "local_image": "art/809.png"
+    },
+    {
+      "day": 815,
+      "title": "Cataclysmic Collision",
+      "subject": "Animals",
+      "archive_date": "2025-11-01",
+      "artists": 102,
+      "placements": 140212,
+      "minted": 113,
+      "palette_hex": [
+        "#191b1a",
+        "#2f4255",
+        "#689b9a",
+        "#a3c8b5",
+        "#f58e4a",
+        "#742727"
+      ],
+      "page": "https://basepaint.xyz/canvas/815",
+      "image_url": "https://basepaint.net/v3/0815.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "789bcc74c3d41d6c388dd07377b9359a138e0e764e0b52d7d428f65d50a9910c",
+      "local_image": "art/815.png"
+    },
+    {
+      "day": 822,
+      "title": "Mushroom Brotherhood",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2025-11-08",
+      "artists": 109,
+      "placements": 151850,
+      "minted": 105,
+      "palette_hex": [
+        "#ffffff",
+        "#6df7c1",
+        "#11adc1",
+        "#606c81",
+        "#393457",
+        "#1e8875",
+        "#5bb361",
+        "#a1e55a",
+        "#f7e476",
+        "#f99252",
+        "#cb4d68",
+        "#6a3771",
+        "#c92464",
+        "#f48cb6",
+        "#f7b69e",
+        "#9b9c82"
+      ],
+      "page": "https://basepaint.xyz/canvas/822",
+      "image_url": "https://basepaint.net/v3/0822.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "29fdb696dd650bf9584bbd8410124f75d89ff3bb909a9d3b1d0f4e013e79a01b",
+      "local_image": "art/822.png"
+    },
+    {
+      "day": 834,
+      "title": "Anthill",
+      "subject": "Animals",
+      "archive_date": "2025-11-20",
+      "artists": 98,
+      "placements": 139526,
+      "minted": 105,
+      "palette_hex": [
+        "#6e3850",
+        "#292449",
+        "#8d4e59",
+        "#805978",
+        "#c2707d",
+        "#d99770",
+        "#eabc74",
+        "#e0ae92",
+        "#ffe6c6",
+        "#6c848d",
+        "#9fa05e",
+        "#b49d61"
+      ],
+      "page": "https://basepaint.xyz/canvas/834",
+      "image_url": "https://basepaint.net/v3/0834.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "91f2f3249cbfc076506b7984135c39330c7d61b4604c6d64e1fcc40364385ae3",
+      "local_image": "art/834.png"
+    },
+    {
+      "day": 839,
+      "title": "Medieval Beasts",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2025-11-25",
+      "artists": 103,
+      "placements": 136196,
+      "minted": 105,
+      "palette_hex": [
+        "#000000",
+        "#201946",
+        "#1e2d37",
+        "#323453",
+        "#503c44",
+        "#354c64",
+        "#654f4e",
+        "#4e5f6d",
+        "#7e544e",
+        "#77715b",
+        "#426f96",
+        "#3f8484",
+        "#5294c6",
+        "#54ae97",
+        "#7dca9a",
+        "#dfd4bb"
+      ],
+      "page": "https://basepaint.xyz/canvas/839",
+      "image_url": "https://basepaint.net/v3/0839.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "1ccecf5e925e69f3c466ed7e9027151ea4b7a6f2bbe19807a99e40a046a0ee1a",
+      "local_image": "art/839.png"
+    },
+    {
+      "day": 850,
+      "title": "Potion Shop",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2025-12-06",
+      "artists": 102,
+      "placements": 137001,
+      "minted": 99,
+      "palette_hex": [
+        "#9c5e76",
+        "#c98a63",
+        "#e2b758",
+        "#f1db85",
+        "#afc47a",
+        "#84b274",
+        "#7499a0",
+        "#7b7999",
+        "#8376d3",
+        "#a798eb",
+        "#dcaef3",
+        "#d48ddb",
+        "#c371ae",
+        "#e98fb1",
+        "#e6bcca",
+        "#f1e4fd"
+      ],
+      "page": "https://basepaint.xyz/canvas/850",
+      "image_url": "https://basepaint.net/v3/0850.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "0f204494450111006a481f5465596ac041aa90a8af18609d137d736dadf9c4ae",
+      "local_image": "art/850.png"
+    },
+    {
+      "day": 854,
+      "title": "Picture Book",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2025-12-10",
+      "artists": 98,
+      "placements": 144139,
+      "minted": 98,
+      "palette_hex": [
+        "#ffd0a4",
+        "#f4949c",
+        "#7c9aac",
+        "#68518a"
+      ],
+      "page": "https://basepaint.xyz/canvas/854",
+      "image_url": "https://basepaint.net/v3/0854.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "df267ae02c6b481c3c4d5b1fb97ebc8faa2193852c62fd1c31442afcc1a986c6",
+      "local_image": "art/854.png"
+    },
+    {
+      "day": 857,
+      "title": "the floor is lava!",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2025-12-13",
+      "artists": 97,
+      "placements": 132352,
+      "minted": 99,
+      "palette_hex": [
+        "#e4600f",
+        "#ff7e2e",
+        "#ffc172",
+        "#e5a621",
+        "#ffd757",
+        "#4f5c62",
+        "#7b898f",
+        "#aab9bf"
+      ],
+      "page": "https://basepaint.xyz/canvas/857",
+      "image_url": "https://basepaint.net/v3/0857.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "e589bc93113962c014ab6148cf73338ac35d393afa73f81c93ed4b332c5886c5",
+      "local_image": "art/857.png"
+    },
+    {
+      "day": 859,
+      "title": "Slime World",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2025-12-15",
+      "artists": 98,
+      "placements": 138998,
+      "minted": 97,
+      "palette_hex": [
+        "#332c4e",
+        "#46878f",
+        "#94e344",
+        "#e2f3e4",
+        "#4d949d",
+        "#478b94",
+        "#151221"
+      ],
+      "page": "https://basepaint.xyz/canvas/859",
+      "image_url": "https://basepaint.net/v3/0859.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "8c46a75908769fcf441bf25a2cc1ec01a882497a4ad19e55d7d1496779ae4c89",
+      "local_image": "art/859.png"
+    },
+    {
+      "day": 877,
+      "title": "Oracle cards",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2026-01-02",
+      "artists": 92,
+      "placements": 130866,
+      "minted": 98,
+      "palette_hex": [
+        "#2c2c2a",
+        "#a07cff",
+        "#fff3f3"
+      ],
+      "page": "https://basepaint.xyz/canvas/877",
+      "image_url": "https://basepaint.net/v3/0877.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "4a1e1afe76044e0e0fec150ab8e1be4d663ae2d781e728ac149589e110cfbebd",
+      "local_image": "art/877.png"
+    },
+    {
+      "day": 879,
+      "title": "The Arcane City",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2026-01-04",
+      "artists": 93,
+      "placements": 127218,
+      "minted": 101,
+      "palette_hex": [
+        "#615fed",
+        "#220780",
+        "#ffba5a",
+        "#fffab2"
+      ],
+      "page": "https://basepaint.xyz/canvas/879",
+      "image_url": "https://basepaint.net/v3/0879.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "1cb5db14e5675e3db1ed0b7284112ecb07fca779569517a4e58b14f06f638e15",
+      "local_image": "art/879.png"
+    },
+    {
+      "day": 881,
+      "title": "Penguins",
+      "subject": "Animals",
+      "archive_date": "2026-01-06",
+      "artists": 101,
+      "placements": 132615,
+      "minted": 101,
+      "palette_hex": [
+        "#c4f0c2",
+        "#5ab9a8",
+        "#1e606e",
+        "#2d1b00"
+      ],
+      "page": "https://basepaint.xyz/canvas/881",
+      "image_url": "https://basepaint.net/v3/0881.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "f49b4e5634cea304ebe572b0d040530972ed2ce49b24652b7d6368d57406c360",
+      "local_image": "art/881.png"
+    },
+    {
+      "day": 889,
+      "title": "Sweet Dreams",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2026-01-14",
+      "artists": 74,
+      "placements": 128207,
+      "minted": 95,
+      "palette_hex": [
+        "#fda9a9",
+        "#f3eded",
+        "#b9eedc",
+        "#96beb1",
+        "#82939b"
+      ],
+      "page": "https://basepaint.xyz/canvas/889",
+      "image_url": "https://basepaint.net/v3/0889.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "cf44908be46c531558da57bb8717d04c18eef9b01244ba772bcebdb04d430915",
+      "local_image": "art/889.png"
+    },
+    {
+      "day": 897,
+      "title": "Elf Village",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2026-01-22",
+      "artists": 76,
+      "placements": 134863,
+      "minted": 95,
+      "palette_hex": [
+        "#b30000",
+        "#ff8000",
+        "#ffffaa",
+        "#6cd900",
+        "#008000",
+        "#000000",
+        "#404080",
+        "#888888"
+      ],
+      "page": "https://basepaint.xyz/canvas/897",
+      "image_url": "https://basepaint.net/v3/0897.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "4ad90c8bfa2aa9b1ec1ffb4a1405a94a79d001f5a9f8a39e97dc724528f524f5",
+      "local_image": "art/897.png"
+    },
+    {
+      "day": 901,
+      "title": "Ruby City",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2026-01-26",
+      "artists": 73,
+      "placements": 107840,
+      "minted": 90,
+      "palette_hex": [
+        "#240006",
+        "#4a0010",
+        "#7a001a",
+        "#b00022",
+        "#e11d2e",
+        "#ff5a5a",
+        "#ffd0d0"
+      ],
+      "page": "https://basepaint.xyz/canvas/901",
+      "image_url": "https://basepaint.net/v3/0901.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "816f259a3e50bb7a6ae5d464dcd8bb570cdf580cd4a3f2b6493f88ba0f605d3c",
+      "local_image": "art/901.png"
+    },
+    {
+      "day": 905,
+      "title": "Crystal Ball Predictions",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2026-01-30",
+      "artists": 83,
+      "placements": 156786,
+      "minted": 88,
+      "palette_hex": [
+        "#00152a",
+        "#002a4a",
+        "#00457a",
+        "#006bb8",
+        "#00a3ff",
+        "#66d0ff",
+        "#d1f3ff"
+      ],
+      "page": "https://basepaint.xyz/canvas/905",
+      "image_url": "https://basepaint.net/v3/0905.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "932d985fe82891a7ee19c0c51295affffae41433924f67310f8c879b8b40eca1",
+      "local_image": "art/905.png"
+    },
+    {
+      "day": 915,
+      "title": "Wooden Birds",
+      "subject": "Animals",
+      "archive_date": "2026-02-09",
+      "artists": 85,
+      "placements": 134105,
+      "minted": 96,
+      "palette_hex": [
+        "#230000",
+        "#712f30",
+        "#a54932",
+        "#e18866",
+        "#f0bb9c",
+        "#ffe2c6"
+      ],
+      "page": "https://basepaint.xyz/canvas/915",
+      "image_url": "https://basepaint.net/v3/0915.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "32e344acc7888ee8395772e40431d7c0207b47a24d7f0eddfdaf8518bcde7b9f",
+      "local_image": "art/915.png"
+    },
+    {
+      "day": 917,
+      "title": "Sunset Forest Band",
+      "subject": "Animals",
+      "archive_date": "2026-02-11",
+      "artists": 90,
+      "placements": 148498,
+      "minted": 93,
+      "palette_hex": [
+        "#100b2a",
+        "#2a213a",
+        "#314743",
+        "#65856d",
+        "#adca9a",
+        "#ecfeca",
+        "#582d27",
+        "#974133",
+        "#d67654",
+        "#5d3441",
+        "#a3685b",
+        "#ffb379",
+        "#ffe6a9",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/917",
+      "image_url": "https://basepaint.net/v3/0917.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "9c2fd8eec18fd81e0597bcc351869f37ba750fd027a00926ee3fdcd10dd6a57b",
+      "local_image": "art/917.png"
+    },
+    {
+      "day": 929,
+      "title": "The Forest Portal",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2026-02-23",
+      "artists": 91,
+      "placements": 143681,
+      "minted": 101,
+      "palette_hex": [
+        "#171015",
+        "#332628",
+        "#633b2c",
+        "#a67935",
+        "#a8a743",
+        "#a7b593",
+        "#476b42",
+        "#2a453d"
+      ],
+      "page": "https://basepaint.xyz/canvas/929",
+      "image_url": "https://basepaint.net/v3/0929.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "db0983a2331742284ecd532ffa64817e5fb2bc99437e2383c2a499d58c4f2671",
+      "local_image": "art/929.png"
+    },
+    {
+      "day": 935,
+      "title": "Sword in the Stone",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2026-03-01",
+      "artists": 67,
+      "placements": 124066,
+      "minted": 86,
+      "palette_hex": [
+        "#0c0a1b",
+        "#222034",
+        "#394c62",
+        "#626d83",
+        "#6882b6",
+        "#83aa9c",
+        "#a4c2cd",
+        "#cbdbfc"
+      ],
+      "page": "https://basepaint.xyz/canvas/935",
+      "image_url": "https://basepaint.net/v3/0935.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "1e067873d5e524337665037e582e9dd6922a63bbfc4744bef117babc648b77db",
+      "local_image": "art/935.png"
+    },
+    {
+      "day": 942,
+      "title": "Cat Alley",
+      "subject": "Animals",
+      "archive_date": "2026-03-08",
+      "artists": 67,
+      "placements": 112712,
+      "minted": 83,
+      "palette_hex": [
+        "#341a1a",
+        "#563d4d",
+        "#64739c",
+        "#57aab6",
+        "#90d8b4",
+        "#fff1da"
+      ],
+      "page": "https://basepaint.xyz/canvas/942",
+      "image_url": "https://basepaint.net/v3/0942.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "04f4839718525f8df594b6b0ed98c02f7ab4d04b95a38fff50602d550e99a8ab",
+      "local_image": "art/942.png"
+    },
+    {
+      "day": 945,
+      "title": "Fantasy Map",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2026-03-11",
+      "artists": 78,
+      "placements": 126609,
+      "minted": 83,
+      "palette_hex": [
+        "#c0c188",
+        "#a09878",
+        "#526143",
+        "#272910",
+        "#866350",
+        "#823f3a",
+        "#432015",
+        "#1c1009"
+      ],
+      "page": "https://basepaint.xyz/canvas/945",
+      "image_url": "https://basepaint.net/v3/0945.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "0bee16e3d7887bec64a0244f10113fe86ae44df26f28d5b47735216984ddfe4c",
+      "local_image": "art/945.png"
+    },
+    {
+      "day": 961,
+      "title": "Moles",
+      "subject": "Animals",
+      "archive_date": "2026-03-27",
+      "artists": 61,
+      "placements": 133683,
+      "minted": 90,
+      "palette_hex": [
+        "#1e110c",
+        "#6c110c",
+        "#b32a12",
+        "#d65709",
+        "#db7209",
+        "#df8c00",
+        "#d7ac64"
+      ],
+      "page": "https://basepaint.xyz/canvas/961",
+      "image_url": "https://basepaint.net/v3/0961.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "b4fb8d07dd1bfaf950432bebb329a2d11ffb8d97828db3c14cd455b4f36f56cc",
+      "local_image": "art/961.png"
+    },
+    {
+      "day": 964,
+      "title": "Aquarium",
+      "subject": "Animals",
+      "archive_date": "2026-03-30",
+      "artists": 70,
+      "placements": 134754,
+      "minted": 91,
+      "palette_hex": [
+        "#5d51d7",
+        "#8f43c6",
+        "#df4fcd",
+        "#ed9f2a",
+        "#e8ea60",
+        "#4ae3bf",
+        "#f6fbd9",
+        "#1e1a20"
+      ],
+      "page": "https://basepaint.xyz/canvas/964",
+      "image_url": "https://basepaint.net/v3/0964.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "8f69a601cae436f61d705d28ad57fe0d7ae3797d8d5a4c85ac1111a07702e37a",
+      "local_image": "art/964.png"
+    },
+    {
+      "day": 1007,
+      "title": "City of Clocks",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2026-05-12",
+      "artists": 76,
+      "placements": 128794,
+      "minted": 75,
+      "palette_hex": [
+        "#19302b",
+        "#423e0a",
+        "#704e16",
+        "#9e5020",
+        "#b55e7a",
+        "#a776b5",
+        "#8e8ed4",
+        "#74b5d6"
+      ],
+      "page": "https://basepaint.xyz/canvas/1007",
+      "image_url": "https://basepaint.net/v3/1007.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "14d5ae51a5d4e3fd0b78a3bc725ce1b47a978b885207c4c01836d14396e5e707",
+      "local_image": "art/1007.png"
+    },
+    {
+      "day": 1014,
+      "title": "Into the Aether",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2026-05-19",
+      "artists": 79,
+      "placements": 143980,
+      "minted": 89,
+      "palette_hex": [
+        "#5c94fc",
+        "#7c0800",
+        "#887000",
+        "#000000",
+        "#fc7460",
+        "#fcbcb0",
+        "#fcfcfc"
+      ],
+      "page": "https://basepaint.xyz/canvas/1014",
+      "image_url": "https://basepaint.net/v3/1014.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "be3275c5c1beee0729c0a5f3a45bad9a323a958b1f21b8bbce5a199f8acf49b8",
+      "local_image": "art/1014.png"
+    },
+    {
+      "day": 1019,
+      "title": "Exotic Birds",
+      "subject": "Animals",
+      "archive_date": "2026-05-24",
+      "artists": 74,
+      "placements": 111954,
+      "minted": 99,
+      "palette_hex": [
+        "#141716",
+        "#1f2928",
+        "#203536",
+        "#3d2b79",
+        "#6f2a69",
+        "#3343ff",
+        "#456c2e",
+        "#1b7e51",
+        "#8533c4",
+        "#ff334e",
+        "#836cf2",
+        "#6a8ba7",
+        "#57b277",
+        "#22c6bc",
+        "#ea6be8",
+        "#47f232",
+        "#6bc9c3",
+        "#c1c2fa",
+        "#b0ed95",
+        "#f8ffbb"
+      ],
+      "page": "https://basepaint.xyz/canvas/1019",
+      "image_url": "https://basepaint.net/v3/1019.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "a23876e41cd72f65351ba09075bba84f7d140c749f97bee8aae166010676f154",
+      "local_image": "art/1019.png"
+    },
+    {
+      "day": 1020,
+      "title": "Book of Spells",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2026-05-25",
+      "artists": 74,
+      "placements": 124464,
+      "minted": 82,
+      "palette_hex": [
+        "#6c475a",
+        "#976c73",
+        "#b4b18f",
+        "#ac9253",
+        "#976a4a",
+        "#7e4d4b",
+        "#583a41",
+        "#41303a",
+        "#453c55",
+        "#43526c",
+        "#4b7b7d",
+        "#6ca28d",
+        "#9fb49a",
+        "#c9c4b6",
+        "#749c6b",
+        "#457967"
+      ],
+      "page": "https://basepaint.xyz/canvas/1020",
+      "image_url": "https://basepaint.net/v3/1020.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "f32c6864c3220e9b21c207f2a8fb13c20a078d5a58127ed690e2b96a1548d086",
+      "local_image": "art/1020.png"
+    },
+    {
+      "day": 1028,
+      "title": "The Last Frog King",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2026-06-02",
+      "artists": 83,
+      "placements": 141962,
+      "minted": 80,
+      "palette_hex": [
+        "#f2ff66",
+        "#9af089",
+        "#38d88e",
+        "#00be91",
+        "#009a98",
+        "#085562",
+        "#001d2a"
+      ],
+      "page": "https://basepaint.xyz/canvas/1028",
+      "image_url": "https://basepaint.net/v3/1028.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "25248fab678e5b36a3b649fbd5c8148ab2005cb2ed0095ba6a46c8c1ba6c638c",
+      "local_image": "art/1028.png"
+    },
+    {
+      "day": 1042,
+      "title": "Unbound Dreams",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2026-06-16",
+      "artists": 79,
+      "placements": 140608,
+      "minted": 85,
+      "palette_hex": [
+        "#924a92",
+        "#b47d8b",
+        "#c3a68c",
+        "#ccdcc9",
+        "#93baad",
+        "#668c9d",
+        "#4c487c",
+        "#413164"
+      ],
+      "page": "https://basepaint.xyz/canvas/1042",
+      "image_url": "https://basepaint.net/v3/1042.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "de99fd8e9a210fae859c7e4ecc38ba1e89d1ead94e47887513a3d2132bd5cb52",
+      "local_image": "art/1042.png"
+    },
+    {
+      "day": 1048,
+      "title": "Cat Noir",
+      "subject": "Animals",
+      "archive_date": "2026-06-22",
+      "artists": 68,
+      "placements": 120468,
+      "minted": 79,
+      "palette_hex": [
+        "#933a63",
+        "#ff95b1",
+        "#ffc4cf",
+        "#ffecf0",
+        "#d4d5f6",
+        "#96b3fd",
+        "#7679db",
+        "#44387a"
+      ],
+      "page": "https://basepaint.xyz/canvas/1048",
+      "image_url": "https://basepaint.net/v3/1048.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "fe0229a148923883c6654756c7281d7fb21217988f6af2bf17d34b0708e10969",
+      "local_image": "art/1048.png"
+    },
+    {
+      "day": 1057,
+      "title": "Sky Sanctuary",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2026-07-01",
+      "artists": 72,
+      "placements": 130300,
+      "minted": 74,
+      "palette_hex": [
+        "#b9eedc",
+        "#96beb1",
+        "#82939b",
+        "#fda9a9",
+        "#f3eded"
+      ],
+      "page": "https://basepaint.xyz/canvas/1057",
+      "image_url": "https://basepaint.net/v3/1057.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "9d33c768be17bb6afebbc889158dbf0a2d5bdfd4d2ec1a6f69d935a72d5e8361",
+      "local_image": "art/1057.png"
+    },
+    {
+      "day": 1058,
+      "title": "Dino-Society",
+      "subject": "Animals",
+      "archive_date": "2026-07-02",
+      "artists": 75,
+      "placements": 137349,
+      "minted": 73,
+      "palette_hex": [
+        "#2028be",
+        "#4140fb",
+        "#bcd785",
+        "#62b75d",
+        "#143b0c",
+        "#623559",
+        "#935dc8"
+      ],
+      "page": "https://basepaint.xyz/canvas/1058",
+      "image_url": "https://basepaint.net/v3/1058.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "b2b1ced3a367ecae1c1552cd354d9a121f00d42f8037f724c25ebfcdc7a60b70",
+      "local_image": "art/1058.png"
+    },
+    {
+      "day": 1069,
+      "title": "The Rising of the Phoenix",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2026-07-13",
+      "artists": 77,
+      "placements": 127542,
+      "minted": 82,
+      "palette_hex": [
+        "#151c18",
+        "#094466",
+        "#cc1242",
+        "#f0745c"
+      ],
+      "page": "https://basepaint.xyz/canvas/1069",
+      "image_url": "https://basepaint.net/v3/1069.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "7df5a4f29302428c5073ecdb537a55e4f76f032498561028c306495cdfc3eb7f",
+      "local_image": "art/1069.png"
+    },
+    {
+      "day": 1073,
+      "title": "Ouroboros",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2026-07-17",
+      "artists": 71,
+      "placements": 133141,
+      "minted": 77,
+      "palette_hex": [
+        "#202215",
+        "#ebc275",
+        "#f39949",
+        "#ff7831",
+        "#ca5a2e",
+        "#963c3c",
+        "#3a2802",
+        "#dfd785"
+      ],
+      "page": "https://basepaint.xyz/canvas/1073",
+      "image_url": "https://basepaint.net/v3/1073.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "53e6cf355bcca6dcb6e2a884e2bc5ce8308ea333d0389e0ca1d314ae8ff7c6a8",
+      "local_image": "art/1073.png"
+    },
+    {
+      "day": 1080,
+      "title": "Anthropomorphic Animals",
+      "subject": "Animals",
+      "archive_date": "2026-07-24",
+      "artists": 68,
+      "placements": 139618,
+      "minted": 79,
+      "palette_hex": [
+        "#ddcf99",
+        "#cca87b",
+        "#b97a60",
+        "#9c524e",
+        "#774251",
+        "#4b3d44",
+        "#4e5463",
+        "#5b7d73",
+        "#8e9f7d",
+        "#645355",
+        "#8c7c79",
+        "#a99c8d",
+        "#7d7b62",
+        "#aaa25d",
+        "#846d59",
+        "#a88a5e"
+      ],
+      "page": "https://basepaint.xyz/canvas/1080",
+      "image_url": "https://basepaint.net/v3/1080.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "a58fdffc5a67e0fe63ecba8a5e78191a9a82d0b50daefa52101ace1d5d7ec375",
+      "local_image": "art/1080.png"
+    },
+    {
+      "day": 1086,
+      "title": "Medieval Cats",
+      "subject": "Animals",
+      "archive_date": "2026-07-30",
+      "artists": 73,
+      "placements": 138225,
+      "minted": 70,
+      "palette_hex": [
+        "#101010",
+        "#19363f",
+        "#413b2f",
+        "#6a431f",
+        "#2d5662",
+        "#2b632b",
+        "#725643",
+        "#686868",
+        "#916d38",
+        "#8f8f8f"
+      ],
+      "page": "https://basepaint.xyz/canvas/1086",
+      "image_url": "https://basepaint.net/v3/1086.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "d9274726ed466b6f28bfa9815fb91b651e524b02b6ffded6d88bf8b6cba3a797",
+      "local_image": "art/1086.png"
+    },
+    {
+      "day": 1111,
+      "title": "Lucky Canvas",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2026-08-24",
+      "artists": 72,
+      "placements": 142087,
+      "minted": 80,
+      "palette_hex": [
+        "#000000",
+        "#0044e8",
+        "#6f8fff",
+        "#a84dd1",
+        "#f05bb5",
+        "#19a84b",
+        "#65d45e",
+        "#9f8508",
+        "#facd18",
+        "#fff2b3",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/1111",
+      "image_url": "https://basepaint.net/v3/1111.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "3705370a6c690c0d2d882177f0f7e0894c450f0c0bd88bb9e433fbf7051cb135",
+      "local_image": "art/1111.png"
+    },
+    {
+      "day": 1112,
+      "title": "Mythical Creatures",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2026-08-25",
+      "artists": 69,
+      "placements": 144509,
+      "minted": 68,
+      "palette_hex": [
+        "#ecece0",
+        "#e8c498",
+        "#d47564",
+        "#4fa4a5",
+        "#aad395",
+        "#3b324a",
+        "#5c6182"
+      ],
+      "page": "https://basepaint.xyz/canvas/1112",
+      "image_url": "https://basepaint.net/v3/1112.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "33396b579a176302c6616a6b9d73c55ffbbe57393bf8c694200ed662bac27229",
+      "local_image": "art/1112.png"
+    },
+    {
+      "day": 1124,
+      "title": "Iridescence",
+      "subject": "Animals",
+      "archive_date": "2026-09-06",
+      "artists": 70,
+      "placements": 129248,
+      "minted": 69,
+      "palette_hex": [
+        "#8bc7bf",
+        "#5796a1",
+        "#524bb3",
+        "#471b6e",
+        "#702782",
+        "#b0455a",
+        "#de8b6f",
+        "#ebd694"
+      ],
+      "page": "https://basepaint.xyz/canvas/1124",
+      "image_url": "https://basepaint.net/v3/1124.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "8b32f4d1ae075603f69680152bafc1da7fcb25f1be0762128f4cf3ca2977bbff",
+      "local_image": "art/1124.png"
+    },
+    {
+      "day": 1126,
+      "title": "Fluffy Warrior and the Bonfire",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2026-09-08",
+      "artists": 78,
+      "placements": 149714,
+      "minted": 58,
+      "palette_hex": [
+        "#f0dab1",
+        "#e39aac",
+        "#c45d9f",
+        "#634b7d",
+        "#6461c2",
+        "#2ba9b4",
+        "#93d4b5",
+        "#f0f6e8"
+      ],
+      "page": "https://basepaint.xyz/canvas/1126",
+      "image_url": "https://basepaint.net/v3/1126.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "e01e14df70041d86e79b7c93d3dec772bf45334a058a0c1c5a0a6b5662b4c2c5",
+      "local_image": "art/1126.png"
+    },
+    {
+      "day": 1131,
+      "title": "Relentless Potential",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2026-09-13",
+      "artists": 68,
+      "placements": 144722,
+      "minted": 65,
+      "palette_hex": [
+        "#1a1417",
+        "#67413a",
+        "#af4b3b",
+        "#c18549",
+        "#d9cbae",
+        "#8db35e",
+        "#7c8381",
+        "#384d64"
+      ],
+      "page": "https://basepaint.xyz/canvas/1131",
+      "image_url": "https://basepaint.net/v3/1131.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "e6662e92be97b20972d1935871cbf1bd5adf60205ee9599b941f2a25634cc175",
+      "local_image": "art/1131.png"
+    },
+    {
+      "day": 1133,
+      "title": "Autumn Forest Hollow",
+      "subject": "Animals",
+      "archive_date": "2026-09-15",
+      "artists": 75,
+      "placements": 133169,
+      "minted": 57,
+      "palette_hex": [
+        "#f6cd26",
+        "#ac6b26",
+        "#563226",
+        "#331c17",
+        "#bb7f57",
+        "#725956",
+        "#393939",
+        "#202020"
+      ],
+      "page": "https://basepaint.xyz/canvas/1133",
+      "image_url": "https://basepaint.net/v3/1133.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "e5d06fac6e066639781528e878c8356bf6b6e9ddcdf111bee900dfb582b4e799",
+      "local_image": "art/1133.png"
+    },
+    {
+      "day": 1160,
+      "title": "The Coastal Edge",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2026-10-12",
+      "artists": 69,
+      "placements": 133443,
+      "minted": 42,
+      "palette_hex": [
+        "#121013",
+        "#2f2538",
+        "#4f3423",
+        "#7d262b",
+        "#b83333",
+        "#1e4526",
+        "#3f7838",
+        "#3b526b",
+        "#87745d",
+        "#bda37e",
+        "#e8dbc3",
+        "#efede6"
+      ],
+      "page": "https://basepaint.xyz/canvas/1160",
+      "image_url": "https://basepaint.net/v3/1160.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "477bc0759798121db4ce6cae65769224e77e43ea34f26381886bf3a2310349db",
+      "local_image": "art/1160.png"
+    },
+    {
+      "day": 1186,
+      "title": "Pepe in Wonderland",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2026-11-07",
+      "artists": 59,
+      "placements": 132144,
+      "minted": 43,
+      "palette_hex": [
+        "#282c38",
+        "#423030",
+        "#3b3f3f",
+        "#5c4047",
+        "#365252",
+        "#4d6760",
+        "#007281",
+        "#4d7890",
+        "#6f989b",
+        "#9eaaa1",
+        "#c0c5c9",
+        "#e1d6c5"
+      ],
+      "page": "https://basepaint.xyz/canvas/1186",
+      "image_url": "https://basepaint.net/v3/1186.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "6f0a258b15af9384c6be52fd5aa47f1895f46d1175f4d282fe5944d4cf6869c7",
+      "local_image": "art/1186.png"
+    },
+    {
+      "day": 1191,
+      "title": "Fairy Forest",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2026-11-12",
+      "artists": 63,
+      "placements": 144646,
+      "minted": 42,
+      "palette_hex": [
+        "#f0f0eb",
+        "#ffff8f",
+        "#7be098",
+        "#849ad8",
+        "#e8b382",
+        "#d8828e",
+        "#a776c1",
+        "#545155"
+      ],
+      "page": "https://basepaint.xyz/canvas/1191",
+      "image_url": "https://basepaint.net/v3/1191.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "c9bebf4919c72ee8f911f2f8527229f39521c50286fcdbaf8f4e4dda584aacf2",
+      "local_image": "art/1191.png"
+    },
+    {
+      "day": 1193,
+      "title": "The Cloud Castle",
+      "subject": "Fantasy & Myth",
+      "archive_date": "2026-11-14",
+      "artists": 64,
+      "placements": 147088,
+      "minted": 40,
+      "palette_hex": [
+        "#e55388",
+        "#e57d88",
+        "#e59f88",
+        "#e5d988",
+        "#e3d5cc",
+        "#bad5cc",
+        "#6dd5cc",
+        "#5ac5cc"
+      ],
+      "page": "https://basepaint.xyz/canvas/1193",
+      "image_url": "https://basepaint.net/v3/1193.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "3f48f8923f07268b12975c990b9c916495ed793f1023776c0507145c8b94d733",
+      "local_image": "art/1193.png"
+    },
+    {
+      "day": 1194,
+      "title": "Smol Cubs",
+      "subject": "Animals",
+      "archive_date": "2026-11-15",
+      "artists": 70,
+      "placements": 132091,
+      "minted": 38,
+      "palette_hex": [
+        "#e5dabf",
+        "#9dc492",
+        "#60a79b",
+        "#423f7a",
+        "#3f1f32",
+        "#6f3f7a",
+        "#a7609d",
+        "#d89a9a"
+      ],
+      "page": "https://basepaint.xyz/canvas/1194",
+      "image_url": "https://basepaint.net/v3/1194.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "9fb613ec0199954a213a11721ea6c3a012be9b8935390a7d6af52c5e99e4c8ea",
+      "local_image": "art/1194.png"
+    }
+  ]
+}

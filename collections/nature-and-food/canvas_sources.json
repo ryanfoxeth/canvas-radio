@@ -1,0 +1,3671 @@
+{
+  "art_credit": "BasePaint and the contributing artists of each canvas",
+  "art_license": "CC0-1.0",
+  "license_source": "https://basepaint.xyz/about",
+  "metadata_verified_at": "2026-11-27T22:21:28+00:00",
+  "canvases": [
+    {
+      "day": 26,
+      "title": "Autumn",
+      "subject": "Nature",
+      "archive_date": "2023-09-04",
+      "artists": 600,
+      "placements": 102949,
+      "minted": 1227,
+      "palette_hex": [
+        "#FDF2D8",
+        "#F7D051",
+        "#D6703B",
+        "#C44834",
+        "#6B3725"
+      ],
+      "page": "https://basepaint.xyz/canvas/26",
+      "image_url": "https://basepaint.xyz/api/art/image?day=26&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "050a290407bbdb858d77dfeab9317310181b1d11a7e080db7fc086870265dae9",
+      "local_image": "art/26.png"
+    },
+    {
+      "day": 44,
+      "title": "Lens Garden",
+      "subject": "Nature",
+      "archive_date": "2023-09-22",
+      "artists": 645,
+      "placements": 106610,
+      "minted": 3474,
+      "palette_hex": [
+        "#91b98d",
+        "#1d422e",
+        "#fcecbe",
+        "#f4b6ca",
+        "#c5577a"
+      ],
+      "page": "https://basepaint.xyz/canvas/44",
+      "image_url": "https://basepaint.xyz/api/art/image?day=44&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "f9c1ecc0d4e21748564a8e67a46045a0846e84db7234a57b8833bfca75677226",
+      "local_image": "art/44.png"
+    },
+    {
+      "day": 47,
+      "title": "Ice Cream Party",
+      "subject": "Food & Drink",
+      "archive_date": "2023-09-25",
+      "artists": 713,
+      "placements": 116317,
+      "minted": 802,
+      "palette_hex": [
+        "#0f214b",
+        "#19d0b3",
+        "#fff9d3",
+        "#fca0be",
+        "#fd4d90"
+      ],
+      "page": "https://basepaint.xyz/canvas/47",
+      "image_url": "https://basepaint.xyz/api/art/image?day=47&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "4e591bf4f7a9b8b65613ec812a48ab6e9b9b09f57f62f436d705065c6665fad7",
+      "local_image": "art/47.png"
+    },
+    {
+      "day": 54,
+      "title": "Candy Land",
+      "subject": "Food & Drink",
+      "archive_date": "2023-10-02",
+      "artists": 577,
+      "placements": 93024,
+      "minted": 612,
+      "palette_hex": [
+        "#d44f71",
+        "#7bbfbc",
+        "#e7d874",
+        "#e3e6e8"
+      ],
+      "page": "https://basepaint.xyz/canvas/54",
+      "image_url": "https://basepaint.xyz/api/art/image?day=54&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "b4dbd316dda9b3a666a1fede746ef231c22521490d688b3cf661e7b714be8e45",
+      "local_image": "art/54.png"
+    },
+    {
+      "day": 57,
+      "title": "Coca-cola",
+      "subject": "Food & Drink",
+      "archive_date": "2023-10-05",
+      "artists": 609,
+      "placements": 98932,
+      "minted": 737,
+      "palette_hex": [
+        "#ffffff",
+        "#e04330",
+        "#2d2567",
+        "#060608"
+      ],
+      "page": "https://basepaint.xyz/canvas/57",
+      "image_url": "https://basepaint.xyz/api/art/image?day=57&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "c27b95acd425aa4baac49e6cbf1bf5a55f129d6b23b312a8e5f65602a068344d",
+      "local_image": "art/57.png"
+    },
+    {
+      "day": 69,
+      "title": "Beach",
+      "subject": "Nature",
+      "archive_date": "2023-10-17",
+      "artists": 809,
+      "placements": 115996,
+      "minted": 445,
+      "palette_hex": [
+        "#d6cfb2",
+        "#dfbaa0",
+        "#e09792",
+        "#e37bac",
+        "#3a523f"
+      ],
+      "page": "https://basepaint.xyz/canvas/69",
+      "image_url": "https://basepaint.xyz/api/art/image?day=69&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "ccf59be341055496ec277e7e73720323d43d4faad0e11cb7a1ef84d1fbc68e49",
+      "local_image": "art/69.png"
+    },
+    {
+      "day": 71,
+      "title": "Coffee",
+      "subject": "Food & Drink",
+      "archive_date": "2023-10-19",
+      "artists": 803,
+      "placements": 120273,
+      "minted": 411,
+      "palette_hex": [
+        "#f7dfa4",
+        "#f2a962",
+        "#ad5c31",
+        "#341e29"
+      ],
+      "page": "https://basepaint.xyz/canvas/71",
+      "image_url": "https://basepaint.xyz/api/art/image?day=71&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "fb1c43c3ef9552031afac38cbb6623e1439ac8fb998ba5c9a8221edb7b56a5e5",
+      "local_image": "art/71.png"
+    },
+    {
+      "day": 80,
+      "title": "Cherry Blossom in October",
+      "subject": "Nature",
+      "archive_date": "2023-10-28",
+      "artists": 764,
+      "placements": 111588,
+      "minted": 328,
+      "palette_hex": [
+        "#c1dffe",
+        "#ccb3db",
+        "#faaecd",
+        "#a05875"
+      ],
+      "page": "https://basepaint.xyz/canvas/80",
+      "image_url": "https://basepaint.xyz/api/art/image?day=80&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "d5bf7ca6931f37c998d9e5294c10767428352dab8d7bfe367e25aabce4fb03fa",
+      "local_image": "art/80.png"
+    },
+    {
+      "day": 81,
+      "title": "Pizza Party",
+      "subject": "Food & Drink",
+      "archive_date": "2023-10-29",
+      "artists": 775,
+      "placements": 114052,
+      "minted": 348,
+      "palette_hex": [
+        "#fbf8b1",
+        "#f2b52f",
+        "#afe6bb",
+        "#db171a",
+        "#2c1d2f"
+      ],
+      "page": "https://basepaint.xyz/canvas/81",
+      "image_url": "https://basepaint.xyz/api/art/image?day=81&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "c2cb712a3a5cb7d337329ffa3a6e8893dcd1281ab240f0faf1d92a37416fb761",
+      "local_image": "art/81.png"
+    },
+    {
+      "day": 91,
+      "title": "Amazon Jungle",
+      "subject": "Nature",
+      "archive_date": "2023-11-08",
+      "artists": 694,
+      "placements": 109233,
+      "minted": 218,
+      "palette_hex": [
+        "#84a98c",
+        "#52796f",
+        "#354f52",
+        "#2f3e46"
+      ],
+      "page": "https://basepaint.xyz/canvas/91",
+      "image_url": "https://basepaint.xyz/api/art/image?day=91&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "f1270421110d8b9a25af9ec46f9aaa81dc307e967c029f68abf62b832396bf9f",
+      "local_image": "art/91.png"
+    },
+    {
+      "day": 94,
+      "title": "Dinosaur Laser Borscht",
+      "subject": "Food & Drink",
+      "archive_date": "2023-11-11",
+      "artists": 550,
+      "placements": 81862,
+      "minted": 204,
+      "palette_hex": [
+        "#ffffff",
+        "#ffe74c",
+        "#ff5964",
+        "#38618c",
+        "#35a7ff"
+      ],
+      "page": "https://basepaint.xyz/canvas/94",
+      "image_url": "https://basepaint.xyz/api/art/image?day=94&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "e03f85d1634d74e691ed3459b639a6a8bb9d7c2036bda233332fbae1f5f92594",
+      "local_image": "art/94.png"
+    },
+    {
+      "day": 97,
+      "title": "Microscopic Life",
+      "subject": "Nature",
+      "archive_date": "2023-11-14",
+      "artists": 594,
+      "placements": 96990,
+      "minted": 163,
+      "palette_hex": [
+        "#ffffff",
+        "#fe6c90",
+        "#d03791",
+        "#87286a",
+        "#452459",
+        "#260d34"
+      ],
+      "page": "https://basepaint.xyz/canvas/97",
+      "image_url": "https://basepaint.xyz/api/art/image?day=97&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "b7030d9b80250365aac4e6226eae05bc21ffdba5c20474da4e33422a9b61c6fe",
+      "local_image": "art/97.png"
+    },
+    {
+      "day": 105,
+      "title": "🌹 Rose Garden 🌹",
+      "subject": "Nature",
+      "archive_date": "2023-11-22",
+      "artists": 498,
+      "placements": 82076,
+      "minted": 181,
+      "palette_hex": [
+        "#480a30",
+        "#b41360",
+        "#ff327c",
+        "#ff80ae",
+        "#ffdae8"
+      ],
+      "page": "https://basepaint.xyz/canvas/105",
+      "image_url": "https://basepaint.net/v3/0105.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "7a1dd4f6eedd2124c52aeecd8b1c69bc3810ed6bcd979e3e0f56ee72864246e4",
+      "local_image": "art/105.png"
+    },
+    {
+      "day": 107,
+      "title": "Polar Expedition",
+      "subject": "Nature",
+      "archive_date": "2023-11-24",
+      "artists": 600,
+      "placements": 86848,
+      "minted": 165,
+      "palette_hex": [
+        "#ddfff7",
+        "#93e1d8",
+        "#ffa69e"
+      ],
+      "page": "https://basepaint.xyz/canvas/107",
+      "image_url": "https://basepaint.net/v3/0107.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "af430e4b9f89a9b36bd7d5241178a98ebb1727b6da4852ebd39b6f8353f78387",
+      "local_image": "art/107.png"
+    },
+    {
+      "day": 123,
+      "title": "Grape Battle: Purple v Green",
+      "subject": "Food & Drink",
+      "archive_date": "2023-12-10",
+      "artists": 613,
+      "placements": 96223,
+      "minted": 444,
+      "palette_hex": [
+        "#54428e",
+        "#8963ba",
+        "#afe3c0",
+        "#90c290"
+      ],
+      "page": "https://basepaint.xyz/canvas/123",
+      "image_url": "https://basepaint.net/v3/0123.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "a6b64ebf6929ebc919210f1a7702aeca20ffadce2bc5d852b5509ebb9fab3f7f",
+      "local_image": "art/123.png"
+    },
+    {
+      "day": 138,
+      "title": "Strawberry Fields Forever",
+      "subject": "Food & Drink",
+      "archive_date": "2023-12-25",
+      "artists": 647,
+      "placements": 100623,
+      "minted": 291,
+      "palette_hex": [
+        "#82ad70",
+        "#e9c5c4",
+        "#b2354d",
+        "#581132",
+        "#2a0822"
+      ],
+      "page": "https://basepaint.xyz/canvas/138",
+      "image_url": "https://basepaint.net/v3/0138.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "f2eeacacea369278c13b35185b26adc36a2f9b7a31f73fb30549abc754ae092d",
+      "local_image": "art/138.png"
+    },
+    {
+      "day": 151,
+      "title": "High Desert 🏜️",
+      "subject": "Nature",
+      "archive_date": "2024-01-07",
+      "artists": 416,
+      "placements": 103154,
+      "minted": 239,
+      "palette_hex": [
+        "#23877f",
+        "#faa86f",
+        "#cc5850",
+        "#501c2c"
+      ],
+      "page": "https://basepaint.xyz/canvas/151",
+      "image_url": "https://basepaint.net/v3/0151.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "7f793014bf7bbd8fe48d102447d741f94177e70cfe652556074cf9ac5e579996",
+      "local_image": "art/151.png"
+    },
+    {
+      "day": 153,
+      "title": "Fungi",
+      "subject": "Nature",
+      "archive_date": "2024-01-09",
+      "artists": 277,
+      "placements": 80840,
+      "minted": 309,
+      "palette_hex": [
+        "#2b453c",
+        "#55c39a",
+        "#f3e184",
+        "#f9aa55"
+      ],
+      "page": "https://basepaint.xyz/canvas/153",
+      "image_url": "https://basepaint.net/v3/0153.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "401ca5c1efb88f59997b80dd4bdbeb2fbcc2e4190887900ec8310ad74cc7e081",
+      "local_image": "art/153.png"
+    },
+    {
+      "day": 154,
+      "title": "Snowy Woods",
+      "subject": "Nature",
+      "archive_date": "2024-01-10",
+      "artists": 458,
+      "placements": 102759,
+      "minted": 222,
+      "palette_hex": [
+        "#2a4535",
+        "#808b6a",
+        "#e8efdd"
+      ],
+      "page": "https://basepaint.xyz/canvas/154",
+      "image_url": "https://basepaint.net/v3/0154.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "0161c271842787652f620e88e948602589269b50e027a4d61c0f54698db6ba50",
+      "local_image": "art/154.png"
+    },
+    {
+      "day": 160,
+      "title": "The Volcano",
+      "subject": "Nature",
+      "archive_date": "2024-01-16",
+      "artists": 435,
+      "placements": 101510,
+      "minted": 277,
+      "palette_hex": [
+        "#171928",
+        "#4e1c2f",
+        "#bd342a",
+        "#ed6326",
+        "#f4822b"
+      ],
+      "page": "https://basepaint.xyz/canvas/160",
+      "image_url": "https://basepaint.net/v3/0160.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "bececfa110a7aab1f72b587235fdff504fa2655a67b65316967181302e2a3b11",
+      "local_image": "art/160.png"
+    },
+    {
+      "day": 163,
+      "title": "Sushi",
+      "subject": "Food & Drink",
+      "archive_date": "2024-01-19",
+      "artists": 456,
+      "placements": 97839,
+      "minted": 327,
+      "palette_hex": [
+        "#31384e",
+        "#4e787e",
+        "#8FEBF9",
+        "#F98F8F",
+        "#FFE3E3"
+      ],
+      "page": "https://basepaint.xyz/canvas/163",
+      "image_url": "https://basepaint.net/v3/0163.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "1d1f556c03722b19045c621955855772d636183ac9ead69b838b03260d95b82e",
+      "local_image": "art/163.png"
+    },
+    {
+      "day": 172,
+      "title": "BasePaint BBQ",
+      "subject": "Food & Drink",
+      "archive_date": "2024-01-28",
+      "artists": 425,
+      "placements": 96577,
+      "minted": 274,
+      "palette_hex": [
+        "#639eed",
+        "#7ecfaa",
+        "#c2ab60",
+        "#b3704e",
+        "#ac5254"
+      ],
+      "page": "https://basepaint.xyz/canvas/172",
+      "image_url": "https://basepaint.net/v3/0172.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "6d4fd0c32c020f588181acaf4dce0a6ec5171bb930cf11bf5312865067dfef6a",
+      "local_image": "art/172.png"
+    },
+    {
+      "day": 174,
+      "title": "Fast Food",
+      "subject": "Food & Drink",
+      "archive_date": "2024-01-30",
+      "artists": 464,
+      "placements": 106939,
+      "minted": 309,
+      "palette_hex": [
+        "#d25552",
+        "#f6ea92",
+        "#c3aa6d",
+        "#4f4149"
+      ],
+      "page": "https://basepaint.xyz/canvas/174",
+      "image_url": "https://basepaint.net/v3/0174.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "de656fad9ff6162c484ab175802a54381cf05b1fd9fd7dcf254c4b2da2a8929e",
+      "local_image": "art/174.png"
+    },
+    {
+      "day": 180,
+      "title": "Chocolate",
+      "subject": "Food & Drink",
+      "archive_date": "2024-02-05",
+      "artists": 453,
+      "placements": 101390,
+      "minted": 242,
+      "palette_hex": [
+        "#433030",
+        "#b28280",
+        "#c3a19f",
+        "#f5f0eb"
+      ],
+      "page": "https://basepaint.xyz/canvas/180",
+      "image_url": "https://basepaint.net/v3/0180.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "e05239174d12166698bef88d0d5f775e1cb85f420325b018e6039403c0d7131f",
+      "local_image": "art/180.png"
+    },
+    {
+      "day": 191,
+      "title": "Tea 🍵",
+      "subject": "Food & Drink",
+      "archive_date": "2024-02-16",
+      "artists": 427,
+      "placements": 100687,
+      "minted": 614,
+      "palette_hex": [
+        "#49574d",
+        "#526a5b",
+        "#6b946f",
+        "#9fc677",
+        "#bed740"
+      ],
+      "page": "https://basepaint.xyz/canvas/191",
+      "image_url": "https://basepaint.net/v3/0191.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "103656e8b710f847095048444c0d7def56d832b7da3ddade5651d2a5f8dacf44",
+      "local_image": "art/191.png"
+    },
+    {
+      "day": 205,
+      "title": "The Base Hunting Party",
+      "subject": "Nature",
+      "archive_date": "2024-03-01",
+      "artists": 566,
+      "placements": 113590,
+      "minted": 1259,
+      "palette_hex": [
+        "#b4cee4",
+        "#35425a",
+        "#c8644f",
+        "#efeee3",
+        "#a0ad6a"
+      ],
+      "page": "https://basepaint.xyz/canvas/205",
+      "image_url": "https://basepaint.net/v3/0205.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "193ee96ca6d08b927e65b4f93a38144a6fc0fa6ba87d17adeba8c57e414b42f1",
+      "local_image": "art/205.png"
+    },
+    {
+      "day": 222,
+      "title": "Candy Store 🍭🍬",
+      "subject": "Food & Drink",
+      "archive_date": "2024-03-18",
+      "artists": 521,
+      "placements": 112370,
+      "minted": 587,
+      "palette_hex": [
+        "#64a69f",
+        "#f4e1a2",
+        "#f2836a",
+        "#f4584b",
+        "#cd484d"
+      ],
+      "page": "https://basepaint.xyz/canvas/222",
+      "image_url": "https://basepaint.net/v3/0222.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "d477607bfefe366d647f6532374354825bb9f1b8e65c85ea71e4c324d3f1d709",
+      "local_image": "art/222.png"
+    },
+    {
+      "day": 231,
+      "title": "7 Deadly Sins: Gluttony",
+      "subject": "Food & Drink",
+      "archive_date": "2024-03-27",
+      "artists": 531,
+      "placements": 117938,
+      "minted": 616,
+      "palette_hex": [
+        "#9ec1a8",
+        "#f5ebc3",
+        "#dc999c",
+        "#b67b7b",
+        "#6e4c5b"
+      ],
+      "page": "https://basepaint.xyz/canvas/231",
+      "image_url": "https://basepaint.net/v3/0231.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "8bde02289d02b161034483729a1a5aeb04f7d096eb727156b944c23189640999",
+      "local_image": "art/231.png"
+    },
+    {
+      "day": 237,
+      "title": "Beer!",
+      "subject": "Food & Drink",
+      "archive_date": "2024-04-02",
+      "artists": 527,
+      "placements": 114807,
+      "minted": 594,
+      "palette_hex": [
+        "#575549",
+        "#7e6d55",
+        "#daa44e",
+        "#f9d358",
+        "#f7f5b0"
+      ],
+      "page": "https://basepaint.xyz/canvas/237",
+      "image_url": "https://basepaint.net/v3/0237.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "f07d76bc898b568f7b022e765c52847f0c936aa3850ec5f16633ef3d149adb10",
+      "local_image": "art/237.png"
+    },
+    {
+      "day": 245,
+      "title": "Zion National Park",
+      "subject": "Nature",
+      "archive_date": "2024-04-10",
+      "artists": 463,
+      "placements": 105987,
+      "minted": 552,
+      "palette_hex": [
+        "#483f4f",
+        "#9e6b70",
+        "#d38278",
+        "#fb8b69",
+        "#f4be96"
+      ],
+      "page": "https://basepaint.xyz/canvas/245",
+      "image_url": "https://basepaint.net/v3/0245.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "073d803e074e6d0b5ac7061edd2f32425ca9dd4ee43923b21882b606a2fa4e44",
+      "local_image": "art/245.png"
+    },
+    {
+      "day": 250,
+      "title": "Cheese Factory",
+      "subject": "Food & Drink",
+      "archive_date": "2024-04-15",
+      "artists": 496,
+      "placements": 108647,
+      "minted": 418,
+      "palette_hex": [
+        "#934039",
+        "#b16245",
+        "#cbaa69",
+        "#dbbb5f",
+        "#b1b695"
+      ],
+      "page": "https://basepaint.xyz/canvas/250",
+      "image_url": "https://basepaint.net/v3/0250.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "90335f505e5016e6a30d6e049a6ebd59872fcd5431aeb04bb9327c387146bcfa",
+      "local_image": "art/250.png"
+    },
+    {
+      "day": 254,
+      "title": "Zen Garden",
+      "subject": "Nature",
+      "archive_date": "2024-04-19",
+      "artists": 470,
+      "placements": 104455,
+      "minted": 471,
+      "palette_hex": [
+        "#7ac0a9",
+        "#fef2c1",
+        "#bfdbbf",
+        "#5b9991",
+        "#4a3e44"
+      ],
+      "page": "https://basepaint.xyz/canvas/254",
+      "image_url": "https://basepaint.net/v3/0254.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "50a98ba694c804d9c27903530cbbdb6c9a027a515980fd0b2eb517a7d11c2339",
+      "local_image": "art/254.png"
+    },
+    {
+      "day": 257,
+      "title": "Winemaking",
+      "subject": "Food & Drink",
+      "archive_date": "2024-04-22",
+      "artists": 477,
+      "placements": 108536,
+      "minted": 422,
+      "palette_hex": [
+        "#ffffff",
+        "#fe6c90",
+        "#d03791",
+        "#87286a",
+        "#452459",
+        "#260d34"
+      ],
+      "page": "https://basepaint.xyz/canvas/257",
+      "image_url": "https://basepaint.net/v3/0257.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "7ad2e88de949ac7de01e9653b2e401af469a34b4c66fac3101ed2012c2033d13",
+      "local_image": "art/257.png"
+    },
+    {
+      "day": 258,
+      "title": "Steampunk Café",
+      "subject": "Food & Drink",
+      "archive_date": "2024-04-23",
+      "artists": 486,
+      "placements": 103587,
+      "minted": 408,
+      "palette_hex": [
+        "#3c262f",
+        "#8a4150",
+        "#b0654e",
+        "#e0a150",
+        "#efb986"
+      ],
+      "page": "https://basepaint.xyz/canvas/258",
+      "image_url": "https://basepaint.net/v3/0258.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "771ee4d223afb28cef07592e024368f52a6056d7cdb082f25c7ae00134536548",
+      "local_image": "art/258.png"
+    },
+    {
+      "day": 259,
+      "title": "Glacier National Park",
+      "subject": "Nature",
+      "archive_date": "2024-04-24",
+      "artists": 493,
+      "placements": 103594,
+      "minted": 427,
+      "palette_hex": [
+        "#0b3946",
+        "#3c979b",
+        "#e7f3ea",
+        "#476c5e"
+      ],
+      "page": "https://basepaint.xyz/canvas/259",
+      "image_url": "https://basepaint.net/v3/0259.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "876653ffb9a544be70fba9a3fc950198d580788e18bb8323feba5c9e906230f9",
+      "local_image": "art/259.png"
+    },
+    {
+      "day": 269,
+      "title": "Absinthe: Chase the Green Fairy",
+      "subject": "Food & Drink",
+      "archive_date": "2024-05-04",
+      "artists": 434,
+      "placements": 100525,
+      "minted": 444,
+      "palette_hex": [
+        "#e3d42f",
+        "#8cf212",
+        "#1cd813",
+        "#154535"
+      ],
+      "page": "https://basepaint.xyz/canvas/269",
+      "image_url": "https://basepaint.net/v3/0269.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "cc80c1ffed3e93f45d020f8eb3d96a1cd1fce4e46641f176a3ba55ecdad006fa",
+      "local_image": "art/269.png"
+    },
+    {
+      "day": 283,
+      "title": "Plants",
+      "subject": "Nature",
+      "archive_date": "2024-05-18",
+      "artists": 412,
+      "placements": 99141,
+      "minted": 321,
+      "palette_hex": [
+        "#dee1b2",
+        "#92aa8a",
+        "#436a55",
+        "#343635",
+        "#1e262b"
+      ],
+      "page": "https://basepaint.xyz/canvas/283",
+      "image_url": "https://basepaint.net/v3/0283.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "0d33411d832aaeb072d7c956ab8d8475140bea340563fdae01c1023aa0b02018",
+      "local_image": "art/283.png"
+    },
+    {
+      "day": 284,
+      "title": "Great Barrier Reef",
+      "subject": "Nature",
+      "archive_date": "2024-05-19",
+      "artists": 379,
+      "placements": 92729,
+      "minted": 351,
+      "palette_hex": [
+        "#f4c4d4",
+        "#ea92ab",
+        "#af7fc2",
+        "#9085d0",
+        "#8c76be",
+        "#61567d"
+      ],
+      "page": "https://basepaint.xyz/canvas/284",
+      "image_url": "https://basepaint.net/v3/0284.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "670b28615d01d5a1d1e9ff331ef8d3777d6117dcdfa817aa397798f97741f50c",
+      "local_image": "art/284.png"
+    },
+    {
+      "day": 292,
+      "title": "Food Truck Fiesta",
+      "subject": "Food & Drink",
+      "archive_date": "2024-05-27",
+      "artists": 424,
+      "placements": 100866,
+      "minted": 344,
+      "palette_hex": [
+        "#cce1bb",
+        "#3e687c",
+        "#3d5549",
+        "#e66636",
+        "#665043"
+      ],
+      "page": "https://basepaint.xyz/canvas/292",
+      "image_url": "https://basepaint.net/v3/0292.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "5ac1b04c89f108c254e90efaa866752b74945c772b52831bbc87129a39f1b6d3",
+      "local_image": "art/292.png"
+    },
+    {
+      "day": 297,
+      "title": "Summer Garden",
+      "subject": "Nature",
+      "archive_date": "2024-06-01",
+      "artists": 416,
+      "placements": 95703,
+      "minted": 280,
+      "palette_hex": [
+        "#644434",
+        "#a99c7a",
+        "#f9c59f",
+        "#e6ad86",
+        "#d98e87"
+      ],
+      "page": "https://basepaint.xyz/canvas/297",
+      "image_url": "https://basepaint.net/v3/0297.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "9ea82a900eb743f54a558bff57b9544628a4648807d26adb261fbacb1ded40c5",
+      "local_image": "art/297.png"
+    },
+    {
+      "day": 327,
+      "title": "Cupcakes vs Muffins",
+      "subject": "Food & Drink",
+      "archive_date": "2024-07-01",
+      "artists": 340,
+      "placements": 87599,
+      "minted": 237,
+      "palette_hex": [
+        "#4f3e4a",
+        "#b39664",
+        "#ece087",
+        "#cea048",
+        "#c25055"
+      ],
+      "page": "https://basepaint.xyz/canvas/327",
+      "image_url": "https://basepaint.net/v3/0327.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "6c055f7f99a892394297d8d490d1302e4a2ea036b4fa4445062647a075c171ba",
+      "local_image": "art/327.png"
+    },
+    {
+      "day": 330,
+      "title": "When life gives you lemons...",
+      "subject": "Food & Drink",
+      "archive_date": "2024-07-04",
+      "artists": 359,
+      "placements": 94243,
+      "minted": 214,
+      "palette_hex": [
+        "#11271a",
+        "#447115",
+        "#77a614",
+        "#e2d639",
+        "#f4ed14"
+      ],
+      "page": "https://basepaint.xyz/canvas/330",
+      "image_url": "https://basepaint.net/v3/0330.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "f7d39edad2cee4db6e3111a54a20a1f20b0bd445426ff20860acf33102b37fff",
+      "local_image": "art/330.png"
+    },
+    {
+      "day": 349,
+      "title": "Avocados",
+      "subject": "Food & Drink",
+      "archive_date": "2024-07-23",
+      "artists": 337,
+      "placements": 94754,
+      "minted": 396,
+      "palette_hex": [
+        "#1f2b24",
+        "#445e4e",
+        "#a9ab3a",
+        "#826b24",
+        "#644e1c",
+        "#453013"
+      ],
+      "page": "https://basepaint.xyz/canvas/349",
+      "image_url": "https://basepaint.net/v3/0349.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "b4998f7502c1ba8f81085e267e6ae671db2d3ceaafcb618bee7a16f095683cb3",
+      "local_image": "art/349.png"
+    },
+    {
+      "day": 350,
+      "title": "Taco Tuesday",
+      "subject": "Food & Drink",
+      "archive_date": "2024-07-24",
+      "artists": 322,
+      "placements": 85458,
+      "minted": 324,
+      "palette_hex": [
+        "#3e1a23",
+        "#7b5332",
+        "#f69b3a",
+        "#d72836",
+        "#25392e",
+        "#338433"
+      ],
+      "page": "https://basepaint.xyz/canvas/350",
+      "image_url": "https://basepaint.net/v3/0350.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "592aa06b845722d799fa7c0b4b7bd857d270e57e75fa8e05f4c12dd0ee1afb72",
+      "local_image": "art/350.png"
+    },
+    {
+      "day": 356,
+      "title": "Bubblegum",
+      "subject": "Food & Drink",
+      "archive_date": "2024-07-30",
+      "artists": 296,
+      "placements": 87017,
+      "minted": 206,
+      "palette_hex": [
+        "#a13567",
+        "#e06767",
+        "#7d309c",
+        "#bd46b7"
+      ],
+      "page": "https://basepaint.xyz/canvas/356",
+      "image_url": "https://basepaint.net/v3/0356.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "3898a6face5d9cd898e246182ff4e349ff59e769e4008aaf6177928d8fafd134",
+      "local_image": "art/356.png"
+    },
+    {
+      "day": 375,
+      "title": "Bakery",
+      "subject": "Food & Drink",
+      "archive_date": "2024-08-18",
+      "artists": 247,
+      "placements": 120833,
+      "minted": 228,
+      "palette_hex": [
+        "#ffecbd",
+        "#facf7a",
+        "#e18a50",
+        "#744631",
+        "#362719",
+        "#ae6138"
+      ],
+      "page": "https://basepaint.xyz/canvas/375",
+      "image_url": "https://basepaint.net/v3/0375.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "4e79a73230eab41a766883248199938ccd84db825146accaa04f8722a7394135",
+      "local_image": "art/375.png"
+    },
+    {
+      "day": 383,
+      "title": "99 Bottles of Beer on the Wall",
+      "subject": "Food & Drink",
+      "archive_date": "2024-08-26",
+      "artists": 263,
+      "placements": 130458,
+      "minted": 230,
+      "palette_hex": [
+        "#313638",
+        "#574729",
+        "#975330",
+        "#c57938",
+        "#ffad3b",
+        "#ffe596"
+      ],
+      "page": "https://basepaint.xyz/canvas/383",
+      "image_url": "https://basepaint.net/v3/0383.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "ba7e35fad183f20fa7804308a7d93905e0eca56cca60ac166c69c51952c57ee8",
+      "local_image": "art/383.png"
+    },
+    {
+      "day": 386,
+      "title": "Terrarium",
+      "subject": "Nature",
+      "archive_date": "2024-08-29",
+      "artists": 236,
+      "placements": 111764,
+      "minted": 220,
+      "palette_hex": [
+        "#008b41",
+        "#9fd669",
+        "#efac6c",
+        "#f8e8da",
+        "#1e0f2e"
+      ],
+      "page": "https://basepaint.xyz/canvas/386",
+      "image_url": "https://basepaint.net/v3/0386.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "c3fb9ed6cb7d1bcf2f26fb7c8cef8fc0cafaf8b09cc4574dfe96c8d21e3a1678",
+      "local_image": "art/386.png"
+    },
+    {
+      "day": 417,
+      "title": "Extra Spicy!",
+      "subject": "Food & Drink",
+      "archive_date": "2024-09-29",
+      "artists": 220,
+      "placements": 114173,
+      "minted": 224,
+      "palette_hex": [
+        "#0d101b",
+        "#281a2d",
+        "#6b2341",
+        "#af2747",
+        "#ee243d"
+      ],
+      "page": "https://basepaint.xyz/canvas/417",
+      "image_url": "https://basepaint.net/v3/0417.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "fe7b844056c58920c97c92984e2bdacb94bbef74c97bd0b3e721e14af40f31d1",
+      "local_image": "art/417.png"
+    },
+    {
+      "day": 421,
+      "title": "Fallen Leaves, Silent Paths",
+      "subject": "Nature",
+      "archive_date": "2024-10-03",
+      "artists": 229,
+      "placements": 126842,
+      "minted": 238,
+      "palette_hex": [
+        "#160402",
+        "#4c3012",
+        "#585931",
+        "#b1954c",
+        "#98b568",
+        "#274D57",
+        "#366E7F"
+      ],
+      "page": "https://basepaint.xyz/canvas/421",
+      "image_url": "https://basepaint.net/v3/0421.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "bc196bde5fa267f3fd5d02d8fbd26ce4261a102d8f583fdc57718e9baee15d8b",
+      "local_image": "art/421.png"
+    },
+    {
+      "day": 425,
+      "title": "Cenote Angelita",
+      "subject": "Nature",
+      "archive_date": "2024-10-07",
+      "artists": 227,
+      "placements": 114752,
+      "minted": 253,
+      "palette_hex": [
+        "#2d1b00",
+        "#1e606e",
+        "#5ab9a8",
+        "#c4f0c2"
+      ],
+      "page": "https://basepaint.xyz/canvas/425",
+      "image_url": "https://basepaint.net/v3/0425.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "a6c9ef808d40bc08fad01b1aafb18eed6339ec0cb555b4ef0c8d76c1475e243c",
+      "local_image": "art/425.png"
+    },
+    {
+      "day": 454,
+      "title": "Leaf Collection",
+      "subject": "Nature",
+      "archive_date": "2024-11-05",
+      "artists": 201,
+      "placements": 135275,
+      "minted": 214,
+      "palette_hex": [
+        "#213b36",
+        "#f3c5b0",
+        "#f58f09",
+        "#d74d09",
+        "#841730",
+        "#e46f22",
+        "#ad3326"
+      ],
+      "page": "https://basepaint.xyz/canvas/454",
+      "image_url": "https://basepaint.net/v3/0454.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "5972ac3821ce46d5925a4585cb6e9c98bc5fc0ba2e1e7c50014f2e9a4b75efa4",
+      "local_image": "art/454.png"
+    },
+    {
+      "day": 455,
+      "title": "Pastel Landscape",
+      "subject": "Nature",
+      "archive_date": "2024-11-06",
+      "artists": 182,
+      "placements": 138867,
+      "minted": 220,
+      "palette_hex": [
+        "#697d71",
+        "#8da581",
+        "#f1aa84",
+        "#db6659",
+        "#a5372f",
+        "#f88689"
+      ],
+      "page": "https://basepaint.xyz/canvas/455",
+      "image_url": "https://basepaint.net/v3/0455.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "acfee0469d61c44b1da05abb4a063e5928a52ebbc19d3fbde04ee98329549d04",
+      "local_image": "art/455.png"
+    },
+    {
+      "day": 462,
+      "title": "Amber Fossils",
+      "subject": "Nature",
+      "archive_date": "2024-11-13",
+      "artists": 206,
+      "placements": 142988,
+      "minted": 201,
+      "palette_hex": [
+        "#181617",
+        "#84110f",
+        "#f8130f",
+        "#df682e",
+        "#ff985b",
+        "#ffc98a"
+      ],
+      "page": "https://basepaint.xyz/canvas/462",
+      "image_url": "https://basepaint.net/v3/0462.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "918fcb973a77f20f818eea130f5ac495d88338cc2c38fb3a8ed76afcadd31306",
+      "local_image": "art/462.png"
+    },
+    {
+      "day": 474,
+      "title": "Moon Garden",
+      "subject": "Nature",
+      "archive_date": "2024-11-25",
+      "artists": 167,
+      "placements": 129900,
+      "minted": 195,
+      "palette_hex": [
+        "#574858",
+        "#746994",
+        "#8e8dea",
+        "#e2b0ee",
+        "#e4e1dc"
+      ],
+      "page": "https://basepaint.xyz/canvas/474",
+      "image_url": "https://basepaint.net/v3/0474.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "9d531937a22c6775c1dbbd0f892519bcf0ce58bedb250d15572cbb6e9d354e5e",
+      "local_image": "art/474.png"
+    },
+    {
+      "day": 476,
+      "title": "Charcuterie Board",
+      "subject": "Food & Drink",
+      "archive_date": "2024-11-27",
+      "artists": 182,
+      "placements": 130982,
+      "minted": 157,
+      "palette_hex": [
+        "#5a3a60",
+        "#774f71",
+        "#8c657b",
+        "#baa1a0",
+        "#e5e0ac",
+        "#d9b882",
+        "#cc7c52",
+        "#ba3c38"
+      ],
+      "page": "https://basepaint.xyz/canvas/476",
+      "image_url": "https://basepaint.net/v3/0476.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "494f6792726bd66ca506fd424b2776656c0d7b998fc721d7de866cda6cbe19d0",
+      "local_image": "art/476.png"
+    },
+    {
+      "day": 482,
+      "title": "Gingerbread Kingdom",
+      "subject": "Food & Drink",
+      "archive_date": "2024-12-03",
+      "artists": 180,
+      "placements": 139632,
+      "minted": 181,
+      "palette_hex": [
+        "#2f213f",
+        "#59496a",
+        "#867598",
+        "#ab4c67",
+        "#df7b95",
+        "#ffacc5",
+        "#e8973f",
+        "#ffc86e",
+        "#fffb9e"
+      ],
+      "page": "https://basepaint.xyz/canvas/482",
+      "image_url": "https://basepaint.net/v3/0482.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "11d1eab67638f2ae45981c0e7c707b0277de83ae392859d2ce1ec541bdf9a17f",
+      "local_image": "art/482.png"
+    },
+    {
+      "day": 483,
+      "title": "Peppermint Forest",
+      "subject": "Food & Drink",
+      "archive_date": "2024-12-04",
+      "artists": 176,
+      "placements": 132985,
+      "minted": 180,
+      "palette_hex": [
+        "#1d2145",
+        "#6e2d5f",
+        "#bf4359",
+        "#f67486",
+        "#ffa6b6",
+        "#f2eaca",
+        "#bfb899",
+        "#8e886b"
+      ],
+      "page": "https://basepaint.xyz/canvas/483",
+      "image_url": "https://basepaint.net/v3/0483.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "b474cc8f452c75a47df54547279fec7f4ef47ae8fc179edf4ea1fdc8980b4322",
+      "local_image": "art/483.png"
+    },
+    {
+      "day": 489,
+      "title": "Somethings Growing in the Fridge",
+      "subject": "Food & Drink",
+      "archive_date": "2024-12-10",
+      "artists": 196,
+      "placements": 139511,
+      "minted": 180,
+      "palette_hex": [
+        "#353859",
+        "#6e7b8f",
+        "#cab2ae",
+        "#fde4e0",
+        "#dfdf8f",
+        "#acad60",
+        "#7b7e34"
+      ],
+      "page": "https://basepaint.xyz/canvas/489",
+      "image_url": "https://basepaint.net/v3/0489.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "0c6830df1314d81626392995a60bbd6b8bf8b702614b12475085232590370b47",
+      "local_image": "art/489.png"
+    },
+    {
+      "day": 491,
+      "title": "Hot Dog Cart",
+      "subject": "Food & Drink",
+      "archive_date": "2024-12-12",
+      "artists": 176,
+      "placements": 138694,
+      "minted": 171,
+      "palette_hex": [
+        "#521315",
+        "#821d1a",
+        "#d52224",
+        "#d47613",
+        "#e2ab0d",
+        "#ffdc4d",
+        "#ffffb2"
+      ],
+      "page": "https://basepaint.xyz/canvas/491",
+      "image_url": "https://basepaint.net/v3/0491.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "63c1461f10231d5b7b10779b68fe88dbeaafb532f01847bdede6c39c5a439c8f",
+      "local_image": "art/491.png"
+    },
+    {
+      "day": 501,
+      "title": "The Secret Life of Marshmallows",
+      "subject": "Food & Drink",
+      "archive_date": "2024-12-22",
+      "artists": 159,
+      "placements": 127781,
+      "minted": 156,
+      "palette_hex": [
+        "#bb676b",
+        "#f09699",
+        "#ffc7ca",
+        "#fffafd",
+        "#5d292c",
+        "#310000"
+      ],
+      "page": "https://basepaint.xyz/canvas/501",
+      "image_url": "https://basepaint.net/v3/0501.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "e157c9c9e9bd769f18ecc028e03d0f750315606ab83cf4678e6cf6cca929224a",
+      "local_image": "art/501.png"
+    },
+    {
+      "day": 504,
+      "title": "Where the mountains meet the sea",
+      "subject": "Nature",
+      "archive_date": "2024-12-25",
+      "artists": 156,
+      "placements": 122294,
+      "minted": 167,
+      "palette_hex": [
+        "#1a4360",
+        "#6f8aad",
+        "#a1b0e7",
+        "#f2c68c",
+        "#be965e",
+        "#fff9bd"
+      ],
+      "page": "https://basepaint.xyz/canvas/504",
+      "image_url": "https://basepaint.net/v3/0504.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "f478710228b1bef63dbcc81801630f37d71a44c91be8de0a5bc3f472c299e739",
+      "local_image": "art/504.png"
+    },
+    {
+      "day": 514,
+      "title": "🎶When a Banana Loves a Guava🎵",
+      "subject": "Food & Drink",
+      "archive_date": "2025-01-04",
+      "artists": 161,
+      "placements": 132873,
+      "minted": 155,
+      "palette_hex": [
+        "#deb741",
+        "#ffe972",
+        "#ffffa3",
+        "#a54536",
+        "#db7360",
+        "#ffa38e",
+        "#86285f",
+        "#b8588c",
+        "#ec88bc"
+      ],
+      "page": "https://basepaint.xyz/canvas/514",
+      "image_url": "https://basepaint.net/v3/0514.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "af385f4ac79765217d51accebe69e96958b1731fc922d18d3a4d09ed030a5799",
+      "local_image": "art/514.png"
+    },
+    {
+      "day": 518,
+      "title": "Coffee vs Tea",
+      "subject": "Food & Drink",
+      "archive_date": "2025-01-08",
+      "artists": 177,
+      "placements": 146750,
+      "minted": 152,
+      "palette_hex": [
+        "#35362b",
+        "#576550",
+        "#a8ad80",
+        "#efedad",
+        "#8f623d",
+        "#c19068",
+        "#f5c096",
+        "#fff3c7"
+      ],
+      "page": "https://basepaint.xyz/canvas/518",
+      "image_url": "https://basepaint.net/v3/0518.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "36cc6a80f17b80122eb2c561f26a296cfdb20beb1b66356b2293f2f98bca5643",
+      "local_image": "art/518.png"
+    },
+    {
+      "day": 520,
+      "title": "Topiary",
+      "subject": "Nature",
+      "archive_date": "2025-01-10",
+      "artists": 160,
+      "placements": 133150,
+      "minted": 143,
+      "palette_hex": [
+        "#8f503a",
+        "#c27d65",
+        "#f7ad93",
+        "#19a07c",
+        "#4ebf86",
+        "#86f0aa",
+        "#baffdc",
+        "#edffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/520",
+      "image_url": "https://basepaint.net/v3/0520.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "3c93f7dbfd031de5eea4a094301b6c30e97146794c7a317bd086afd2a1892d0a",
+      "local_image": "art/520.png"
+    },
+    {
+      "day": 523,
+      "title": "Arctic Expedition",
+      "subject": "Nature",
+      "archive_date": "2025-01-13",
+      "artists": 165,
+      "placements": 135374,
+      "minted": 152,
+      "palette_hex": [
+        "#f7f7f4",
+        "#7599a2",
+        "#a5cad3",
+        "#73b3d7",
+        "#a6e5ff",
+        "#daffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/523",
+      "image_url": "https://basepaint.net/v3/0523.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "d68c3ec61bf99e3d066cee37c3f044a7fa44fdca1f99e21fce444f7f5ea8a4e7",
+      "local_image": "art/523.png"
+    },
+    {
+      "day": 527,
+      "title": "Tiki Bar",
+      "subject": "Food & Drink",
+      "archive_date": "2025-01-17",
+      "artists": 160,
+      "placements": 139802,
+      "minted": 137,
+      "palette_hex": [
+        "#2f122c",
+        "#550542",
+        "#9a0030",
+        "#ed2a33",
+        "#fc5b35",
+        "#fea339",
+        "#fdda5f",
+        "#fdf6cf"
+      ],
+      "page": "https://basepaint.xyz/canvas/527",
+      "image_url": "https://basepaint.net/v3/0527.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "aeffa851832b8bea699447aed4bba387c3fa196eeaec53de9b80c14fff2df8ed",
+      "local_image": "art/527.png"
+    },
+    {
+      "day": 530,
+      "title": "Peach & Berry Smoothie",
+      "subject": "Food & Drink",
+      "archive_date": "2025-01-20",
+      "artists": 162,
+      "placements": 137373,
+      "minted": 130,
+      "palette_hex": [
+        "#db6c4c",
+        "#ff9c79",
+        "#ffcea8",
+        "#c72358",
+        "#ff5d84",
+        "#ff91b3"
+      ],
+      "page": "https://basepaint.xyz/canvas/530",
+      "image_url": "https://basepaint.net/v3/0530.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "e4962167db312c42cbfb1749894be06b177658e32b3ab252806b05abf9b88c35",
+      "local_image": "art/530.png"
+    },
+    {
+      "day": 532,
+      "title": "Moss! Moss! Moss!",
+      "subject": "Nature",
+      "archive_date": "2025-01-22",
+      "artists": 144,
+      "placements": 130794,
+      "minted": 124,
+      "palette_hex": [
+        "#34542b",
+        "#8fa879",
+        "#61794d",
+        "#c0daa8",
+        "#f3ffda"
+      ],
+      "page": "https://basepaint.xyz/canvas/532",
+      "image_url": "https://basepaint.net/v3/0532.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "6b0fd4e35da153c59bc6a4f4c67869863838012e30a5bc64f94640d247308973",
+      "local_image": "art/532.png"
+    },
+    {
+      "day": 537,
+      "title": "Green Tea",
+      "subject": "Food & Drink",
+      "archive_date": "2025-01-27",
+      "artists": 138,
+      "placements": 122849,
+      "minted": 130,
+      "palette_hex": [
+        "#fbb410",
+        "#a9b643",
+        "#167764",
+        "#0d2d3e"
+      ],
+      "page": "https://basepaint.xyz/canvas/537",
+      "image_url": "https://basepaint.net/v3/0537.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "9375d7e69ee71f9af916f43fa58b9c61da2ed8cbaa795c8becebd374188d464e",
+      "local_image": "art/537.png"
+    },
+    {
+      "day": 547,
+      "title": "Morning from the Flower Market",
+      "subject": "Nature",
+      "archive_date": "2025-02-06",
+      "artists": 149,
+      "placements": 151324,
+      "minted": 132,
+      "palette_hex": [
+        "#773746",
+        "#480b1f",
+        "#c03e38",
+        "#f86f62",
+        "#e05536",
+        "#ff8662",
+        "#eace82",
+        "#72b683",
+        "#438656",
+        "#a3e9b3",
+        "#d6ffe5"
+      ],
+      "page": "https://basepaint.xyz/canvas/547",
+      "image_url": "https://basepaint.net/v3/0547.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "8e58042cf2fc9fe670a56a4a98975c84c594abc5aa6f12b087e1bcfe48a34910",
+      "local_image": "art/547.png"
+    },
+    {
+      "day": 575,
+      "title": "Log Cabin",
+      "subject": "Nature",
+      "archive_date": "2025-03-06",
+      "artists": 112,
+      "placements": 134396,
+      "minted": 121,
+      "palette_hex": [
+        "#c0e020",
+        "#709818",
+        "#286000",
+        "#084000",
+        "#0d2405",
+        "#482808",
+        "#6f4d1b",
+        "#987631",
+        "#e5c558",
+        "#f8f068",
+        "#ffffff",
+        "#cbc5c0",
+        "#7a7678",
+        "#3a3940"
+      ],
+      "page": "https://basepaint.xyz/canvas/575",
+      "image_url": "https://basepaint.net/v3/0575.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "43783e1f02e1e414e5ee19426f05805f41caca3bdb21497ead023582fb6535ae",
+      "local_image": "art/575.png"
+    },
+    {
+      "day": 586,
+      "title": "Coffee Time",
+      "subject": "Food & Drink",
+      "archive_date": "2025-03-17",
+      "artists": 125,
+      "placements": 136384,
+      "minted": 143,
+      "palette_hex": [
+        "#082036",
+        "#203c56",
+        "#544e68",
+        "#8d697a",
+        "#d08159",
+        "#ffaa5e",
+        "#ffd4a3",
+        "#ffecd6"
+      ],
+      "page": "https://basepaint.xyz/canvas/586",
+      "image_url": "https://basepaint.net/v3/0586.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "a3cfff55c72f3afbbf5c65ec4f83a883117c1b5e7b2f4e5ab50d3ddae7c00bd4",
+      "local_image": "art/586.png"
+    },
+    {
+      "day": 597,
+      "title": "Cycle of the Seasons ⭕️",
+      "subject": "Nature",
+      "archive_date": "2025-03-28",
+      "artists": 112,
+      "placements": 146208,
+      "minted": 145,
+      "palette_hex": [
+        "#e8c170",
+        "#de9e41",
+        "#be772b",
+        "#884b2b",
+        "#602c2c",
+        "#df84a5",
+        "#c65197",
+        "#a23e8c",
+        "#7a367b",
+        "#2b2042"
+      ],
+      "page": "https://basepaint.xyz/canvas/597",
+      "image_url": "https://basepaint.net/v3/0597.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "70f838c623c8c4e598b8f9f1d69adb44e8bc5f1890e084c4622921f132a8567c",
+      "local_image": "art/597.png"
+    },
+    {
+      "day": 598,
+      "title": "The Stone-Born Rose",
+      "subject": "Nature",
+      "archive_date": "2025-03-29",
+      "artists": 102,
+      "placements": 119123,
+      "minted": 159,
+      "palette_hex": [
+        "#000000",
+        "#222728",
+        "#3f5546",
+        "#7e5a64",
+        "#be9585",
+        "#f3ebd4"
+      ],
+      "page": "https://basepaint.xyz/canvas/598",
+      "image_url": "https://basepaint.net/v3/0598.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "41ecd4f53695e3488c4b258e17f1a393f9b769464801de1ae28de9d0a4a33c1a",
+      "local_image": "art/598.png"
+    },
+    {
+      "day": 607,
+      "title": "Falling off a cliff",
+      "subject": "Nature",
+      "archive_date": "2025-04-07",
+      "artists": 101,
+      "placements": 130862,
+      "minted": 140,
+      "palette_hex": [
+        "#242424",
+        "#393e40",
+        "#4c5c52",
+        "#708763",
+        "#9ab06e",
+        "#b8d14a",
+        "#e5ff00"
+      ],
+      "page": "https://basepaint.xyz/canvas/607",
+      "image_url": "https://basepaint.net/v3/0607.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "e391a32674af79ce96271f4b7d970f1bbe158d981c0a4273934b362f131a3341",
+      "local_image": "art/607.png"
+    },
+    {
+      "day": 622,
+      "title": "Fossils",
+      "subject": "Nature",
+      "archive_date": "2025-04-22",
+      "artists": 101,
+      "placements": 111884,
+      "minted": 135,
+      "palette_hex": [
+        "#f5beae",
+        "#484c57",
+        "#877182",
+        "#9e9c9e",
+        "#eb8d95",
+        "#ffeaba",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/622",
+      "image_url": "https://basepaint.net/v3/0622.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "a389a682e35e01798a22687f4828c6e2387bf6f37ac3102ac8782726e0b811f2",
+      "local_image": "art/622.png"
+    },
+    {
+      "day": 645,
+      "title": "Crazy Sushi Menu",
+      "subject": "Food & Drink",
+      "archive_date": "2025-05-15",
+      "artists": 94,
+      "placements": 131938,
+      "minted": 162,
+      "palette_hex": [
+        "#f1f1f1",
+        "#131815",
+        "#303e29",
+        "#5c694a",
+        "#9aa22d",
+        "#d8d067",
+        "#eadbc8",
+        "#e1b586",
+        "#d78c5d",
+        "#d33a23",
+        "#a01848"
+      ],
+      "page": "https://basepaint.xyz/canvas/645",
+      "image_url": "https://basepaint.net/v3/0645.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "000756cd5408e05c17d87f398ec1b673630b801979cdfd70529a0de166c83282",
+      "local_image": "art/645.png"
+    },
+    {
+      "day": 668,
+      "title": "Lemonade",
+      "subject": "Food & Drink",
+      "archive_date": "2025-06-07",
+      "artists": 105,
+      "placements": 131753,
+      "minted": 143,
+      "palette_hex": [
+        "#ffd16b",
+        "#cfc420",
+        "#73a527",
+        "#36642b",
+        "#51244a"
+      ],
+      "page": "https://basepaint.xyz/canvas/668",
+      "image_url": "https://basepaint.net/v3/0668.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "27dc20f5dd7082a4d5c8f5ddcb0e7cda3e9de952867c43b3c6493ef675d8526e",
+      "local_image": "art/668.png"
+    },
+    {
+      "day": 684,
+      "title": "That Cake",
+      "subject": "Food & Drink",
+      "archive_date": "2025-06-23",
+      "artists": 89,
+      "placements": 112496,
+      "minted": 131,
+      "palette_hex": [
+        "#904d3e",
+        "#41253a",
+        "#fc4ea2",
+        "#f8b1c5",
+        "#f5d7b3",
+        "#e8eca1"
+      ],
+      "page": "https://basepaint.xyz/canvas/684",
+      "image_url": "https://basepaint.net/v3/0684.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "c79d09d52d64bd74cfc45839de36c6df9f288db3c83b9fdcf943084e488b0fe9",
+      "local_image": "art/684.png"
+    },
+    {
+      "day": 687,
+      "title": "Noodles",
+      "subject": "Food & Drink",
+      "archive_date": "2025-06-26",
+      "artists": 102,
+      "placements": 139063,
+      "minted": 148,
+      "palette_hex": [
+        "#272946",
+        "#eda031",
+        "#e7ffee"
+      ],
+      "page": "https://basepaint.xyz/canvas/687",
+      "image_url": "https://basepaint.net/v3/0687.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "1880d9cabb2c19ee3774d1c87b0855df8f8103d999074ba0e6fc8d112feee843",
+      "local_image": "art/687.png"
+    },
+    {
+      "day": 694,
+      "title": "Billboards in the Desert",
+      "subject": "Nature",
+      "archive_date": "2025-07-03",
+      "artists": 100,
+      "placements": 151115,
+      "minted": 130,
+      "palette_hex": [
+        "#fadbe6",
+        "#EDCAC5",
+        "#CC9995",
+        "#C97655",
+        "#B36A5E",
+        "#953D2D",
+        "#532E27",
+        "#3C1F19"
+      ],
+      "page": "https://basepaint.xyz/canvas/694",
+      "image_url": "https://basepaint.net/v3/0694.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "122bfbd66cf559ee9a1f9effaf081e8a34cc56c671bb4840c095c9c4169304bd",
+      "local_image": "art/694.png"
+    },
+    {
+      "day": 698,
+      "title": "Seashells",
+      "subject": "Nature",
+      "archive_date": "2025-07-07",
+      "artists": 97,
+      "placements": 128923,
+      "minted": 123,
+      "palette_hex": [
+        "#d1cb84",
+        "#c2b63a",
+        "#92a76d",
+        "#748aad",
+        "#436887"
+      ],
+      "page": "https://basepaint.xyz/canvas/698",
+      "image_url": "https://basepaint.net/v3/0698.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "024820f060d590d20e68a75177d82c4aafe5b6078d986a1bd63ce18c1120cb55",
+      "local_image": "art/698.png"
+    },
+    {
+      "day": 717,
+      "title": "Juicebox City",
+      "subject": "Food & Drink",
+      "archive_date": "2025-07-26",
+      "artists": 104,
+      "placements": 127918,
+      "minted": 118,
+      "palette_hex": [
+        "#8bc7bf",
+        "#5796a1",
+        "#524bb3",
+        "#471b6e",
+        "#702782",
+        "#b0455a",
+        "#de8b6f",
+        "#ebd694"
+      ],
+      "page": "https://basepaint.xyz/canvas/717",
+      "image_url": "https://basepaint.net/v3/0717.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "68a0e44e4978a652dfeca609c2d0825854dad6bf7b158e39b3775d42f9574bc8",
+      "local_image": "art/717.png"
+    },
+    {
+      "day": 732,
+      "title": "Local Irish Pub",
+      "subject": "Food & Drink",
+      "archive_date": "2025-08-10",
+      "artists": 108,
+      "placements": 149049,
+      "minted": 123,
+      "palette_hex": [
+        "#d6f5e4",
+        "#f7ffc5",
+        "#b4c788",
+        "#8a8969",
+        "#8b6a44",
+        "#62554c",
+        "#463c3c",
+        "#312629"
+      ],
+      "page": "https://basepaint.xyz/canvas/732",
+      "image_url": "https://basepaint.net/v3/0732.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "b4d5f8f95aaf3053444a8b021f3ce9427d7aac0865a4e6a18af3ee0a1bfd593f",
+      "local_image": "art/732.png"
+    },
+    {
+      "day": 752,
+      "title": "Carnivorous Plants",
+      "subject": "Nature",
+      "archive_date": "2025-08-30",
+      "artists": 116,
+      "placements": 127439,
+      "minted": 114,
+      "palette_hex": [
+        "#e0ffd4",
+        "#c1ee63",
+        "#f58025",
+        "#704214"
+      ],
+      "page": "https://basepaint.xyz/canvas/752",
+      "image_url": "https://basepaint.net/v3/0752.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "7b2c6da24bf2cfdad518bce385d3139b1a494b081dc82cf14f87a5601ce3f70b",
+      "local_image": "art/752.png"
+    },
+    {
+      "day": 781,
+      "title": "the sky is falling!",
+      "subject": "Nature",
+      "archive_date": "2025-09-28",
+      "artists": 113,
+      "placements": 154630,
+      "minted": 118,
+      "palette_hex": [
+        "#e3ebcf",
+        "#d6e0d0",
+        "#c3d9ca",
+        "#bbd3b7",
+        "#b2cbb3",
+        "#a6c3ad",
+        "#94ad7b",
+        "#69cdce",
+        "#4db0b1",
+        "#348a8d",
+        "#18686d",
+        "#255354"
+      ],
+      "page": "https://basepaint.xyz/canvas/781",
+      "image_url": "https://basepaint.net/v3/0781.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "28f0ff0ce270d499b7659b9028e1e7e31e2955029569f9a71d82746384e49984",
+      "local_image": "art/781.png"
+    },
+    {
+      "day": 811,
+      "title": "Pumpkin Patch",
+      "subject": "Nature",
+      "archive_date": "2025-10-28",
+      "artists": 116,
+      "placements": 164457,
+      "minted": 131,
+      "palette_hex": [
+        "#18221c",
+        "#2e3124",
+        "#444127",
+        "#304446",
+        "#2e4d52",
+        "#3f5f65",
+        "#63635f",
+        "#4f6c63",
+        "#9b5c43",
+        "#66896b",
+        "#908d5e",
+        "#b18d56",
+        "#969874",
+        "#dc8b4d",
+        "#fdb156"
+      ],
+      "page": "https://basepaint.xyz/canvas/811",
+      "image_url": "https://basepaint.net/v3/0811.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "0f85ee5a4c928da99db1e25da33971f77eaaa755b8d0617f536623fafccc831d",
+      "local_image": "art/811.png"
+    },
+    {
+      "day": 827,
+      "title": "Bonsai Collection",
+      "subject": "Nature",
+      "archive_date": "2025-11-13",
+      "artists": 103,
+      "placements": 147463,
+      "minted": 113,
+      "palette_hex": [
+        "#17111a",
+        "#3b2c4a",
+        "#6e516a",
+        "#2d4443",
+        "#4a7a47",
+        "#8dc156",
+        "#d5f66e",
+        "#aa8c94",
+        "#dfcbbf",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/827",
+      "image_url": "https://basepaint.net/v3/0827.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "2c97252e48a34b63f5a68675bd3f44307f5a344b2f3b813d460c920c907db307",
+      "local_image": "art/827.png"
+    },
+    {
+      "day": 829,
+      "title": "Rustic Succulent Frame",
+      "subject": "Nature",
+      "archive_date": "2025-11-15",
+      "artists": 102,
+      "placements": 152331,
+      "minted": 114,
+      "palette_hex": [
+        "#000000",
+        "#1e405b",
+        "#6565ab",
+        "#76a8de",
+        "#cef1ff",
+        "#409f42",
+        "#8fd345",
+        "#bdff8c"
+      ],
+      "page": "https://basepaint.xyz/canvas/829",
+      "image_url": "https://basepaint.net/v3/0829.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "8e9c3183d54a76f6f7ca14e2ce4adb8d81140a5afdbe8e4e084a6f59940d1796",
+      "local_image": "art/829.png"
+    },
+    {
+      "day": 835,
+      "title": "Stone Forest",
+      "subject": "Nature",
+      "archive_date": "2025-11-21",
+      "artists": 103,
+      "placements": 152799,
+      "minted": 97,
+      "palette_hex": [
+        "#261620",
+        "#262C42",
+        "#3C4668",
+        "#DAC076",
+        "#B28755",
+        "#854F38",
+        "#721D1D"
+      ],
+      "page": "https://basepaint.xyz/canvas/835",
+      "image_url": "https://basepaint.net/v3/0835.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "37345c72bf5f4e1d5e5c69e296bca063b706c9c508bfbd30c3230bac2191cbc7",
+      "local_image": "art/835.png"
+    },
+    {
+      "day": 842,
+      "title": "Gastronomic Festival",
+      "subject": "Food & Drink",
+      "archive_date": "2025-11-28",
+      "artists": 102,
+      "placements": 131955,
+      "minted": 110,
+      "palette_hex": [
+        "#1c1a3a",
+        "#2a2662",
+        "#355281",
+        "#408898",
+        "#57bd91",
+        "#a4d969",
+        "#f0eb88",
+        "#d9a269",
+        "#bd5757",
+        "#984092",
+        "#5a3581"
+      ],
+      "page": "https://basepaint.xyz/canvas/842",
+      "image_url": "https://basepaint.net/v3/0842.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "0bc18436191af8d231292de0a448123d299c02b3fa785485c8bd11610ece45ea",
+      "local_image": "art/842.png"
+    },
+    {
+      "day": 844,
+      "title": "A Jar Of Pickled Cucumbers",
+      "subject": "Food & Drink",
+      "archive_date": "2025-11-30",
+      "artists": 102,
+      "placements": 152405,
+      "minted": 101,
+      "palette_hex": [
+        "#153457",
+        "#183c5c",
+        "#1d4961",
+        "#45585d",
+        "#6d6e46",
+        "#7f8068",
+        "#96998e",
+        "#acb2b1",
+        "#cbd5fc"
+      ],
+      "page": "https://basepaint.xyz/canvas/844",
+      "image_url": "https://basepaint.net/v3/0844.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "f8c512c1c687b63ae88c6db512e713a4ee4a650d0cae697ef47e2b58149a725b",
+      "local_image": "art/844.png"
+    },
+    {
+      "day": 847,
+      "title": "Lost Letter in the Autumn Wind",
+      "subject": "Nature",
+      "archive_date": "2025-12-03",
+      "artists": 108,
+      "placements": 161473,
+      "minted": 105,
+      "palette_hex": [
+        "#faf5d8",
+        "#d8ae8b",
+        "#21181b",
+        "#cd5f2a",
+        "#f2ab37"
+      ],
+      "page": "https://basepaint.xyz/canvas/847",
+      "image_url": "https://basepaint.net/v3/0847.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "a918147fa8c3648257a976dcb329967def6e31bbacb6cc02ef8486336f8a4fe6",
+      "local_image": "art/847.png"
+    },
+    {
+      "day": 851,
+      "title": "The Monster Skewers",
+      "subject": "Food & Drink",
+      "archive_date": "2025-12-07",
+      "artists": 106,
+      "placements": 160568,
+      "minted": 102,
+      "palette_hex": [
+        "#121b2c",
+        "#212123",
+        "#1b341f",
+        "#383871",
+        "#4b4158",
+        "#465476",
+        "#605f56",
+        "#6f4e81",
+        "#944f3c",
+        "#bc4893",
+        "#8b7f5f",
+        "#a77b5b",
+        "#9b988b",
+        "#a6a2e1",
+        "#cba9de",
+        "#85795a"
+      ],
+      "page": "https://basepaint.xyz/canvas/851",
+      "image_url": "https://basepaint.net/v3/0851.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "aa5a6ae5d5393023f6eb067e07d55c8f7c97703754a08bd8a98e1b336349e345",
+      "local_image": "art/851.png"
+    },
+    {
+      "day": 858,
+      "title": "Mariana Trench HD",
+      "subject": "Nature",
+      "archive_date": "2025-12-14",
+      "artists": 98,
+      "placements": 147140,
+      "minted": 98,
+      "palette_hex": [
+        "#05020d",
+        "#12021a",
+        "#1d072a",
+        "#260f3f",
+        "#381e5e",
+        "#4d3981",
+        "#6660a3"
+      ],
+      "page": "https://basepaint.xyz/canvas/858",
+      "image_url": "https://basepaint.net/v3/0858.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "d3ca3d477426fd6f2eb1524ef193164bdcc694143ccacd9c41f3cc9a9e65835b",
+      "local_image": "art/858.png"
+    },
+    {
+      "day": 864,
+      "title": "Eggs",
+      "subject": "Food & Drink",
+      "archive_date": "2025-12-20",
+      "artists": 88,
+      "placements": 142961,
+      "minted": 93,
+      "palette_hex": [
+        "#e9efec",
+        "#a0a08b",
+        "#555568",
+        "#211e20"
+      ],
+      "page": "https://basepaint.xyz/canvas/864",
+      "image_url": "https://basepaint.net/v3/0864.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "470b91b1e02a9ad4c4f03a653938a920141568cb03141f5972b11d1e4aac773e",
+      "local_image": "art/864.png"
+    },
+    {
+      "day": 880,
+      "title": "café au lait ☕️",
+      "subject": "Food & Drink",
+      "archive_date": "2026-01-05",
+      "artists": 104,
+      "placements": 145489,
+      "minted": 101,
+      "palette_hex": [
+        "#20130e",
+        "#4c2c21",
+        "#78462c",
+        "#ab6c46",
+        "#d19e79",
+        "#f2e3c3"
+      ],
+      "page": "https://basepaint.xyz/canvas/880",
+      "image_url": "https://basepaint.net/v3/0880.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "3de3a5da31b076ff3d3e9dcb600e6a7f3672eca7cc60fb7fb6c4c009df54b20b",
+      "local_image": "art/880.png"
+    },
+    {
+      "day": 885,
+      "title": "Jungle",
+      "subject": "Nature",
+      "archive_date": "2026-01-10",
+      "artists": 78,
+      "placements": 126361,
+      "minted": 99,
+      "palette_hex": [
+        "#166e7a",
+        "#254d70",
+        "#252446",
+        "#201533",
+        "#ffffff",
+        "#fcf660",
+        "#b2d942",
+        "#52c33f"
+      ],
+      "page": "https://basepaint.xyz/canvas/885",
+      "image_url": "https://basepaint.net/v3/0885.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "03edc1d8a9914b3d182bd0031044399652bad1b1e7b42ef062523074b31314c2",
+      "local_image": "art/885.png"
+    },
+    {
+      "day": 890,
+      "title": "Watermeland",
+      "subject": "Food & Drink",
+      "archive_date": "2026-01-15",
+      "artists": 74,
+      "placements": 133951,
+      "minted": 96,
+      "palette_hex": [
+        "#daf2e9",
+        "#95e0cc",
+        "#39707a",
+        "#23495d",
+        "#1c2638",
+        "#9b222b",
+        "#f14e52"
+      ],
+      "page": "https://basepaint.xyz/canvas/890",
+      "image_url": "https://basepaint.net/v3/0890.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "548446f8443e7b0a89ed6bf09b0a4c295cc248b42caf975849f75b2e0923164f",
+      "local_image": "art/890.png"
+    },
+    {
+      "day": 896,
+      "title": "Fruits in Yoga",
+      "subject": "Food & Drink",
+      "archive_date": "2026-01-21",
+      "artists": 68,
+      "placements": 132427,
+      "minted": 92,
+      "palette_hex": [
+        "#f0f6e8",
+        "#f0dab1",
+        "#e39aac",
+        "#c45d9f",
+        "#634b7d",
+        "#6461c2",
+        "#2ba9b4",
+        "#93d4b5"
+      ],
+      "page": "https://basepaint.xyz/canvas/896",
+      "image_url": "https://basepaint.net/v3/0896.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "992f1420f2187913e1e64c501d048321e09b4719868bf8692cd93401dd749cef",
+      "local_image": "art/896.png"
+    },
+    {
+      "day": 899,
+      "title": "Peaceful Groenlandia",
+      "subject": "Nature",
+      "archive_date": "2026-01-24",
+      "artists": 76,
+      "placements": 136204,
+      "minted": 92,
+      "palette_hex": [
+        "#20284e",
+        "#2c4a78",
+        "#3875a1",
+        "#8bcadd",
+        "#ffffff",
+        "#d6e1e9",
+        "#a7bcc9",
+        "#738d9d"
+      ],
+      "page": "https://basepaint.xyz/canvas/899",
+      "image_url": "https://basepaint.net/v3/0899.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "4b501542119e03900f456275f26dd197674f9e324f401e718df94c0587c6daea",
+      "local_image": "art/899.png"
+    },
+    {
+      "day": 906,
+      "title": "Storm at Sea",
+      "subject": "Nature",
+      "archive_date": "2026-01-31",
+      "artists": 88,
+      "placements": 173905,
+      "minted": 92,
+      "palette_hex": [
+        "#0e0b24",
+        "#1a1440",
+        "#2a1f66",
+        "#3b2e8f",
+        "#5646c7",
+        "#8e7cff",
+        "#e2deff"
+      ],
+      "page": "https://basepaint.xyz/canvas/906",
+      "image_url": "https://basepaint.net/v3/0906.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "2f545d3b3069864a25c6301137f25eb7fa3902737a97a9d068e401927f26520f",
+      "local_image": "art/906.png"
+    },
+    {
+      "day": 910,
+      "title": "A Plate of Gelatin",
+      "subject": "Food & Drink",
+      "archive_date": "2026-02-04",
+      "artists": 84,
+      "placements": 136962,
+      "minted": 86,
+      "palette_hex": [
+        "#e3d5cc",
+        "#bad5cc",
+        "#6dd5cc",
+        "#5ac5cc",
+        "#e5d988",
+        "#e59f88",
+        "#e57d88",
+        "#e55388"
+      ],
+      "page": "https://basepaint.xyz/canvas/910",
+      "image_url": "https://basepaint.net/v3/0910.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "7ec3b5caeee619edad386dc9cc54bc25d6c6b273fabdd496f6c63eecd990c450",
+      "local_image": "art/910.png"
+    },
+    {
+      "day": 924,
+      "title": "Creamy Landscape",
+      "subject": "Food & Drink",
+      "archive_date": "2026-02-18",
+      "artists": 90,
+      "placements": 144224,
+      "minted": 86,
+      "palette_hex": [
+        "#4aedff",
+        "#ff8acd",
+        "#b03e80",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/924",
+      "image_url": "https://basepaint.net/v3/0924.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "64abf9312220ced090ab7e1e9c16de368d4fa88933f1640a109e31ec42be8045",
+      "local_image": "art/924.png"
+    },
+    {
+      "day": 940,
+      "title": "Crimson Valley",
+      "subject": "Nature",
+      "archive_date": "2026-03-06",
+      "artists": 67,
+      "placements": 119115,
+      "minted": 87,
+      "palette_hex": [
+        "#f1e0cd",
+        "#ffa49a",
+        "#da3467",
+        "#35333f"
+      ],
+      "page": "https://basepaint.xyz/canvas/940",
+      "image_url": "https://basepaint.net/v3/0940.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "b19b1068ea4d99a91e62bfaa230e0f92cf8a163be28a2764ad87acd5487b078a",
+      "local_image": "art/940.png"
+    },
+    {
+      "day": 959,
+      "title": "Cucumber Party",
+      "subject": "Food & Drink",
+      "archive_date": "2026-03-25",
+      "artists": 69,
+      "placements": 126761,
+      "minted": 92,
+      "palette_hex": [
+        "#040d04",
+        "#11260b",
+        "#1d4010",
+        "#356614",
+        "#68991f",
+        "#b4cc52",
+        "#e4f285",
+        "#f1f2e6"
+      ],
+      "page": "https://basepaint.xyz/canvas/959",
+      "image_url": "https://basepaint.net/v3/0959.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "be19e53671969b6d004ed0e854f53d048848f8b3bacc2b0c3d32ed6bcc340c69",
+      "local_image": "art/959.png"
+    },
+    {
+      "day": 971,
+      "title": "Hedge Garden",
+      "subject": "Nature",
+      "archive_date": "2026-04-06",
+      "artists": 72,
+      "placements": 131822,
+      "minted": 84,
+      "palette_hex": [
+        "#abe97c",
+        "#63d34a",
+        "#39a74c",
+        "#3a785d",
+        "#2d5253",
+        "#1c2f35",
+        "#0c1218"
+      ],
+      "page": "https://basepaint.xyz/canvas/971",
+      "image_url": "https://basepaint.net/v3/0971.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "020612bdacf8e9bac44fe51c0f974840e539f18c8da80880f5a29b2d83906689",
+      "local_image": "art/971.png"
+    },
+    {
+      "day": 981,
+      "title": "Happy Meal BP Edition",
+      "subject": "Food & Drink",
+      "archive_date": "2026-04-16",
+      "artists": 73,
+      "placements": 140963,
+      "minted": 79,
+      "palette_hex": [
+        "#574368",
+        "#8488d3",
+        "#cfd3c1",
+        "#f8c868",
+        "#8ddb34",
+        "#69cfef",
+        "#d1b3ff",
+        "#ff8e65"
+      ],
+      "page": "https://basepaint.xyz/canvas/981",
+      "image_url": "https://basepaint.net/v3/0981.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "2f05f7309a4e09cdccd1d92a73f6b6225b269c15095f79b1789b33622afb7e61",
+      "local_image": "art/981.png"
+    },
+    {
+      "day": 982,
+      "title": "Wild Pizza",
+      "subject": "Food & Drink",
+      "archive_date": "2026-04-17",
+      "artists": 79,
+      "placements": 152248,
+      "minted": 77,
+      "palette_hex": [
+        "#0d160e",
+        "#363a2c",
+        "#56665e",
+        "#d1b27c",
+        "#b69060",
+        "#8d734f",
+        "#d67b2f",
+        "#c6410a",
+        "#904c25"
+      ],
+      "page": "https://basepaint.xyz/canvas/982",
+      "image_url": "https://basepaint.net/v3/0982.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "f0756b9571e72d17c487a9be4e86093102386b06cf5bc627d528d065e3dcb878",
+      "local_image": "art/982.png"
+    },
+    {
+      "day": 991,
+      "title": "Konbini Shelf Snacks",
+      "subject": "Food & Drink",
+      "archive_date": "2026-04-26",
+      "artists": 76,
+      "placements": 129128,
+      "minted": 78,
+      "palette_hex": [
+        "#fcb08c",
+        "#ef9d7f",
+        "#d6938a",
+        "#b48d92",
+        "#a597a1",
+        "#8fa0bf",
+        "#9aabc9",
+        "#a5b7d4"
+      ],
+      "page": "https://basepaint.xyz/canvas/991",
+      "image_url": "https://basepaint.net/v3/0991.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "6f39fe0dac8faec1bdb5bfea448b97b7fd9396bf87b2000740ccd3177a2a7b11",
+      "local_image": "art/991.png"
+    },
+    {
+      "day": 997,
+      "title": "Tiny Landscapes",
+      "subject": "Nature",
+      "archive_date": "2026-05-02",
+      "artists": 79,
+      "placements": 139016,
+      "minted": 94,
+      "palette_hex": [
+        "#061217",
+        "#301c10",
+        "#222640",
+        "#22343d",
+        "#364f48",
+        "#5d7545",
+        "#4e997f",
+        "#ffec99",
+        "#d1a990",
+        "#9e7368",
+        "#a1422d",
+        "#403920"
+      ],
+      "page": "https://basepaint.xyz/canvas/997",
+      "image_url": "https://basepaint.net/v3/0997.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "dd6272c9083fb3a86c287af28ca24af3f5328422ba5475d7bc7578e33a6a473c",
+      "local_image": "art/997.png"
+    },
+    {
+      "day": 1009,
+      "title": "Perfect PB&J",
+      "subject": "Food & Drink",
+      "archive_date": "2026-05-14",
+      "artists": 72,
+      "placements": 133213,
+      "minted": 76,
+      "palette_hex": [
+        "#fff1c9",
+        "#e7b874",
+        "#d79a43",
+        "#a86a33",
+        "#8a5a22",
+        "#5a2f18",
+        "#2b160d",
+        "#3e164b",
+        "#6e2b8f",
+        "#8f45b2",
+        "#b56ad8"
+      ],
+      "page": "https://basepaint.xyz/canvas/1009",
+      "image_url": "https://basepaint.net/v3/1009.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "161ece7d8bbe38070075af4a3805d984dcc5c8db7d996417ad559350ea2a8918",
+      "local_image": "art/1009.png"
+    },
+    {
+      "day": 1023,
+      "title": "Dumpster Everest",
+      "subject": "Nature",
+      "archive_date": "2026-05-28",
+      "artists": 78,
+      "placements": 136279,
+      "minted": 72,
+      "palette_hex": [
+        "#000000",
+        "#ffffff",
+        "#588d43",
+        "#b8c76f",
+        "#9ad284",
+        "#352879",
+        "#6f3d86",
+        "#6c5eb5",
+        "#70a4b2",
+        "#68372b",
+        "#433900",
+        "#6f4f25",
+        "#9a6759",
+        "#444444",
+        "#6c6c6c",
+        "#959595"
+      ],
+      "page": "https://basepaint.xyz/canvas/1023",
+      "image_url": "https://basepaint.net/v3/1023.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "15d847fa0c972716b3becab8c5549252aba08b41ce16519218c553c31de46f42",
+      "local_image": "art/1023.png"
+    },
+    {
+      "day": 1033,
+      "title": "Banana Kingdom",
+      "subject": "Food & Drink",
+      "archive_date": "2026-06-07",
+      "artists": 78,
+      "placements": 128290,
+      "minted": 72,
+      "palette_hex": [
+        "#2b2823",
+        "#43375c",
+        "#664761",
+        "#50617a",
+        "#767869",
+        "#85625d",
+        "#518f7a",
+        "#ad9e7d",
+        "#a8c9a1",
+        "#dff788"
+      ],
+      "page": "https://basepaint.xyz/canvas/1033",
+      "image_url": "https://basepaint.net/v3/1033.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "74a1bba3b5389dd55a96fce2abb2d89310693ab4520b086c92a046cdbc8813fd",
+      "local_image": "art/1033.png"
+    },
+    {
+      "day": 1037,
+      "title": "Ripples of a Sunset",
+      "subject": "Nature",
+      "archive_date": "2026-06-11",
+      "artists": 82,
+      "placements": 135568,
+      "minted": 95,
+      "palette_hex": [
+        "#ffff78",
+        "#ffd647",
+        "#ffc247",
+        "#ffa936",
+        "#ff8b6f",
+        "#e67595",
+        "#9a6390",
+        "#464678"
+      ],
+      "page": "https://basepaint.xyz/canvas/1037",
+      "image_url": "https://basepaint.net/v3/1037.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "7f2ef3bdfd3fb6219b70daf9b5385d3d2e969d1589c51754cd62ef3aed3a0651",
+      "local_image": "art/1037.png"
+    },
+    {
+      "day": 1044,
+      "title": "Vintage Greenhouse",
+      "subject": "Nature",
+      "archive_date": "2026-06-18",
+      "artists": 74,
+      "placements": 133298,
+      "minted": 84,
+      "palette_hex": [
+        "#900c3f",
+        "#e84a5f",
+        "#ff847c",
+        "#fc9d9d",
+        "#ccafaf",
+        "#feceab",
+        "#99b898",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/1044",
+      "image_url": "https://basepaint.net/v3/1044.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "70a2a35d3a514bad0b0b2f6154fc42607c3f1e10670bcb943f4e15d68affee2a",
+      "local_image": "art/1044.png"
+    },
+    {
+      "day": 1052,
+      "title": "Pastel Landscape II",
+      "subject": "Nature",
+      "archive_date": "2026-06-26",
+      "artists": 72,
+      "placements": 134318,
+      "minted": 107,
+      "palette_hex": [
+        "#3a2b3b",
+        "#2d4a54",
+        "#0c7475",
+        "#bc4a9b",
+        "#eb8d9c",
+        "#ffd8ba"
+      ],
+      "page": "https://basepaint.xyz/canvas/1052",
+      "image_url": "https://basepaint.net/v3/1052.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "afe2dbe08b359076360316b48491a46c7d57fda94bb51e5f064f50f56f147ac9",
+      "local_image": "art/1052.png"
+    },
+    {
+      "day": 1065,
+      "title": "Rose of Jericho",
+      "subject": "Nature",
+      "archive_date": "2026-07-09",
+      "artists": 76,
+      "placements": 157054,
+      "minted": 86,
+      "palette_hex": [
+        "#1f2713",
+        "#3e3f11",
+        "#625e1e",
+        "#867e33",
+        "#9f9332",
+        "#a9a15c",
+        "#c6b96c",
+        "#adae95",
+        "#c4bc99",
+        "#d0c9ac",
+        "#dededc",
+        "#355444",
+        "#55725e",
+        "#6e876e",
+        "#4f7d82",
+        "#68908d"
+      ],
+      "page": "https://basepaint.xyz/canvas/1065",
+      "image_url": "https://basepaint.net/v3/1065.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "d34b6dc20b6eb36e6d42c5be81491754b293f4a8d796339c1077fc4a33d42474",
+      "local_image": "art/1065.png"
+    },
+    {
+      "day": 1066,
+      "title": "Midnight Harbor Signal",
+      "subject": "Nature",
+      "archive_date": "2026-07-10",
+      "artists": 74,
+      "placements": 139219,
+      "minted": 75,
+      "palette_hex": [
+        "#07171f",
+        "#2c244e",
+        "#2e4b7d",
+        "#2c678d",
+        "#2e879e",
+        "#b9a566"
+      ],
+      "page": "https://basepaint.xyz/canvas/1066",
+      "image_url": "https://basepaint.net/v3/1066.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "2d470980b08b4fb67a799bcd96677bc70d511806fc5d6db2b87b28e402f40d80",
+      "local_image": "art/1066.png"
+    },
+    {
+      "day": 1068,
+      "title": "Rainbow River Rock",
+      "subject": "Nature",
+      "archive_date": "2026-07-12",
+      "artists": 73,
+      "placements": 145188,
+      "minted": 77,
+      "palette_hex": [
+        "#212236",
+        "#73303e",
+        "#794e6b",
+        "#527a76",
+        "#6d8560",
+        "#a3866b",
+        "#c99c69",
+        "#d0c4bd"
+      ],
+      "page": "https://basepaint.xyz/canvas/1068",
+      "image_url": "https://basepaint.net/v3/1068.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "2aff75d2583abac80e10a225f060db7b1577f7b39a7177d094983329fb4cffa3",
+      "local_image": "art/1068.png"
+    },
+    {
+      "day": 1076,
+      "title": "Luminescent Aberrations",
+      "subject": "Nature",
+      "archive_date": "2026-07-20",
+      "artists": 72,
+      "placements": 129486,
+      "minted": 73,
+      "palette_hex": [
+        "#0b0c0d",
+        "#222426",
+        "#363940",
+        "#4c5359",
+        "#667480",
+        "#8598a6",
+        "#a3becc",
+        "#c3dce5"
+      ],
+      "page": "https://basepaint.xyz/canvas/1076",
+      "image_url": "https://basepaint.net/v3/1076.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "427c11f1d90de08b2cb502d1f9ad394a63b8ee51bfb8c8c44fc650e85bb44a1d",
+      "local_image": "art/1076.png"
+    },
+    {
+      "day": 1082,
+      "title": "Riverside Autumn Village",
+      "subject": "Nature",
+      "archive_date": "2026-07-26",
+      "artists": 71,
+      "placements": 133585,
+      "minted": 89,
+      "palette_hex": [
+        "#df7955",
+        "#ff9c55",
+        "#ffbe55",
+        "#be7955",
+        "#be552e",
+        "#9c5555",
+        "#9c2e00",
+        "#792e2e",
+        "#552e55",
+        "#2e0055",
+        "#000000"
+      ],
+      "page": "https://basepaint.xyz/canvas/1082",
+      "image_url": "https://basepaint.net/v3/1082.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "05d6fa89652076abe813daf30b3266f483180adca420607eefc74380061c0bfc",
+      "local_image": "art/1082.png"
+    },
+    {
+      "day": 1087,
+      "title": "Chocolate Town",
+      "subject": "Food & Drink",
+      "archive_date": "2026-07-31",
+      "artists": 66,
+      "placements": 145323,
+      "minted": 68,
+      "palette_hex": [
+        "#191d1e",
+        "#3f4550",
+        "#70787a",
+        "#c0bfc0",
+        "#eae5e2",
+        "#baaa91",
+        "#877459",
+        "#534b3a"
+      ],
+      "page": "https://basepaint.xyz/canvas/1087",
+      "image_url": "https://basepaint.net/v3/1087.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "99eb444aa0b3b0ae9aa4da25ca62cf24ee0e291ded13e0a0a863afb953962228",
+      "local_image": "art/1087.png"
+    },
+    {
+      "day": 1090,
+      "title": "Countryside Valley",
+      "subject": "Nature",
+      "archive_date": "2026-08-03",
+      "artists": 69,
+      "placements": 122729,
+      "minted": 77,
+      "palette_hex": [
+        "#320011",
+        "#5f3a60",
+        "#876672",
+        "#b7a39d",
+        "#ece8c2",
+        "#6db7c3",
+        "#5e80b2",
+        "#627057",
+        "#8da24e",
+        "#d2cb3e",
+        "#f7d554",
+        "#e8bf92",
+        "#e78c5b",
+        "#c66f5e",
+        "#c33846",
+        "#933942"
+      ],
+      "page": "https://basepaint.xyz/canvas/1090",
+      "image_url": "https://basepaint.net/v3/1090.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "a926f0b48572481933ad2c3370d8b04aac15bbd332334688083b3dbba5fcee25",
+      "local_image": "art/1090.png"
+    },
+    {
+      "day": 1098,
+      "title": "Tide Pools",
+      "subject": "Nature",
+      "archive_date": "2026-08-11",
+      "artists": 70,
+      "placements": 127207,
+      "minted": 70,
+      "palette_hex": [
+        "#f7ffd8",
+        "#eaffab",
+        "#aeeb91",
+        "#5dd69e",
+        "#26ceb3",
+        "#20afaf",
+        "#1b7b9b",
+        "#285c82",
+        "#303665",
+        "#2b1c53"
+      ],
+      "page": "https://basepaint.xyz/canvas/1098",
+      "image_url": "https://basepaint.net/v3/1098.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "f3ef5181c54af64c18a2613ef850165a4eec5eccadd0faed3b034b4996e627f3",
+      "local_image": "art/1098.png"
+    },
+    {
+      "day": 1102,
+      "title": "Monster Bakery",
+      "subject": "Food & Drink",
+      "archive_date": "2026-08-15",
+      "artists": 62,
+      "placements": 124162,
+      "minted": 57,
+      "palette_hex": [
+        "#f3ecd2",
+        "#e4dbba",
+        "#c4b2aa",
+        "#a4929a",
+        "#7c687c",
+        "#624c67",
+        "#4f3a54",
+        "#381f35",
+        "#260d1c"
+      ],
+      "page": "https://basepaint.xyz/canvas/1102",
+      "image_url": "https://basepaint.net/v3/1102.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "09e7b626c33d5befcefd09824908701ac5f8ce5be8ad3f7a0a80a66965b4f1a2",
+      "local_image": "art/1102.png"
+    },
+    {
+      "day": 1113,
+      "title": "Under the Northern Lights",
+      "subject": "Nature",
+      "archive_date": "2026-08-26",
+      "artists": 69,
+      "placements": 138731,
+      "minted": 68,
+      "palette_hex": [
+        "#8f43c6",
+        "#df4fcd",
+        "#ed9f2a",
+        "#e8ea60",
+        "#4ae3bf",
+        "#5d51d7",
+        "#f6fbd9",
+        "#1e1a20"
+      ],
+      "page": "https://basepaint.xyz/canvas/1113",
+      "image_url": "https://basepaint.net/v3/1113.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "f13a0b2160daef466ab79e68e093c01eae5e4cf47cf559f899a2951c1a084121",
+      "local_image": "art/1113.png"
+    },
+    {
+      "day": 1116,
+      "title": "Firefall, Yosemite",
+      "subject": "Nature",
+      "archive_date": "2026-08-29",
+      "artists": 67,
+      "placements": 138631,
+      "minted": 70,
+      "palette_hex": [
+        "#954f4d",
+        "#be6b50",
+        "#efb571",
+        "#d0a654",
+        "#8f853c",
+        "#5d523c",
+        "#403639",
+        "#3d515b",
+        "#719193",
+        "#9db3ac",
+        "#f7e4cd",
+        "#a68d8c",
+        "#80696b",
+        "#5c4850"
+      ],
+      "page": "https://basepaint.xyz/canvas/1116",
+      "image_url": "https://basepaint.net/v3/1116.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "0f0852b1d48e4056e69b2c2c4bd226df5d99c98ce6cc6106621a8587e2416b40",
+      "local_image": "art/1116.png"
+    },
+    {
+      "day": 1117,
+      "title": "Midnight in Greenhouse",
+      "subject": "Nature",
+      "archive_date": "2026-08-30",
+      "artists": 71,
+      "placements": 124002,
+      "minted": 62,
+      "palette_hex": [
+        "#020b2f",
+        "#051865",
+        "#0b3a74",
+        "#3b8fc9",
+        "#ade6ff",
+        "#136b3e",
+        "#23c873",
+        "#7fe0b0",
+        "#fff36b",
+        "#ffffb4"
+      ],
+      "page": "https://basepaint.xyz/canvas/1117",
+      "image_url": "https://basepaint.net/v3/1117.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "9632b6c42e2ce48147c2e3cc54a2ebc658bc1f8f2e3db7498307c31ad3e5d25e",
+      "local_image": "art/1117.png"
+    },
+    {
+      "day": 1137,
+      "title": "Silhouette",
+      "subject": "Nature",
+      "archive_date": "2026-09-19",
+      "artists": 67,
+      "placements": 148643,
+      "minted": 73,
+      "palette_hex": [
+        "#141b32",
+        "#253d78",
+        "#347cbf",
+        "#39b9b1",
+        "#b4d77a",
+        "#f3b65b",
+        "#d85d78"
+      ],
+      "page": "https://basepaint.xyz/canvas/1137",
+      "image_url": "https://basepaint.net/v3/1137.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "b8c498410e5c172602566a909bba6666346880a1edd2a072eeff20ad1bf41cf6",
+      "local_image": "art/1137.png"
+    },
+    {
+      "day": 1143,
+      "title": "Submarine",
+      "subject": "Nature",
+      "archive_date": "2026-09-25",
+      "artists": 70,
+      "placements": 143705,
+      "minted": 76,
+      "palette_hex": [
+        "#12233f",
+        "#1d4f8a",
+        "#247bc0",
+        "#29a9d7",
+        "#38d1ca",
+        "#61e68e",
+        "#a9e65c",
+        "#e2e848",
+        "#ffd83f",
+        "#ffa63d",
+        "#f77b48",
+        "#e84e66",
+        "#c63f8e",
+        "#844b9f",
+        "#493c7a"
+      ],
+      "page": "https://basepaint.xyz/canvas/1143",
+      "image_url": "https://basepaint.net/v3/1143.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "f07ee27cc5bd68fcae560a2cb561ec59bd9cc2015cecf81cf7b375765e6ccab6",
+      "local_image": "art/1143.png"
+    },
+    {
+      "day": 1144,
+      "title": "Violent Pickles",
+      "subject": "Food & Drink",
+      "archive_date": "2026-09-26",
+      "artists": 74,
+      "placements": 148670,
+      "minted": 59,
+      "palette_hex": [
+        "#17151c",
+        "#5a2a62",
+        "#d94b8e",
+        "#d7f04c",
+        "#f3e7b3"
+      ],
+      "page": "https://basepaint.xyz/canvas/1144",
+      "image_url": "https://basepaint.net/v3/1144.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "d08bc7fa09dc3efa6353320dc10f316edc611155d3b28941909119dd96930519",
+      "local_image": "art/1144.png"
+    },
+    {
+      "day": 1149,
+      "title": "Pastel Landscape III",
+      "subject": "Nature",
+      "archive_date": "2026-10-01",
+      "artists": 64,
+      "placements": 153996,
+      "minted": 69,
+      "palette_hex": [
+        "#171626",
+        "#393653",
+        "#65567d",
+        "#a76792",
+        "#d4867d",
+        "#d7ba8c",
+        "#83a69b"
+      ],
+      "page": "https://basepaint.xyz/canvas/1149",
+      "image_url": "https://basepaint.net/v3/1149.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "4f25551fb7a34b6d2cdea4b49921060713af16ba1fdff093e62bda057b002684",
+      "local_image": "art/1149.png"
+    },
+    {
+      "day": 1155,
+      "title": "Lilac",
+      "subject": "Nature",
+      "archive_date": "2026-10-07",
+      "artists": 74,
+      "placements": 148177,
+      "minted": 60,
+      "palette_hex": [
+        "#a3de7c",
+        "#a1a27f",
+        "#9e5971",
+        "#504359"
+      ],
+      "page": "https://basepaint.xyz/canvas/1155",
+      "image_url": "https://basepaint.net/v3/1155.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "0d7b4d9cfcf0aa29907efd846cd9461c0081b08df4405055d12d4f4e49a88002",
+      "local_image": "art/1155.png"
+    },
+    {
+      "day": 1156,
+      "title": "Fishing Shack",
+      "subject": "Nature",
+      "archive_date": "2026-10-08",
+      "artists": 75,
+      "placements": 147315,
+      "minted": 88,
+      "palette_hex": [
+        "#e6eeed",
+        "#aaeeea",
+        "#7fbbdc",
+        "#7396d5",
+        "#5a78b2",
+        "#495f94",
+        "#3e4c7e",
+        "#a9bcbf",
+        "#707b89",
+        "#34404f",
+        "#4a4b5b",
+        "#e39764",
+        "#c06852",
+        "#9d4343",
+        "#813645",
+        "#5b3a56",
+        "#522746",
+        "#2a152d"
+      ],
+      "page": "https://basepaint.xyz/canvas/1156",
+      "image_url": "https://basepaint.net/v3/1156.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "789a2aede648f7316b8d7d7cf1d404aaa4080f822c01167dd5a4d51201f6bf8b",
+      "local_image": "art/1156.png"
+    },
+    {
+      "day": 1159,
+      "title": "Pareidolia",
+      "subject": "Nature",
+      "archive_date": "2026-10-11",
+      "artists": 70,
+      "placements": 137413,
+      "minted": 52,
+      "palette_hex": [
+        "#195b6c",
+        "#318291",
+        "#4ea3b1",
+        "#7ec4ca",
+        "#2b4532",
+        "#5a7a58",
+        "#97b084",
+        "#e8ede0",
+        "#f2deda"
+      ],
+      "page": "https://basepaint.xyz/canvas/1159",
+      "image_url": "https://basepaint.net/v3/1159.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "f567a92a0bb99c8a18b4cb7c37c538eb73884a80e764d168459f6f603b1d7bac",
+      "local_image": "art/1159.png"
+    },
+    {
+      "day": 1165,
+      "title": "Summertime Sadness",
+      "subject": "Nature",
+      "archive_date": "2026-10-17",
+      "artists": 68,
+      "placements": 143950,
+      "minted": 44,
+      "palette_hex": [
+        "#1c161c",
+        "#34165c",
+        "#742a4c",
+        "#4c425c",
+        "#b47254",
+        "#e4ba6c"
+      ],
+      "page": "https://basepaint.xyz/canvas/1165",
+      "image_url": "https://basepaint.net/v3/1165.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "1c6d09d93fc0fc86bb558ac1c7e10a298e2eb0df45309d93dccd55419a411f4d",
+      "local_image": "art/1165.png"
+    },
+    {
+      "day": 1172,
+      "title": "purple mist over 1-bit landscape",
+      "subject": "Nature",
+      "archive_date": "2026-10-24",
+      "artists": 63,
+      "placements": 132771,
+      "minted": 45,
+      "palette_hex": [
+        "#17141c",
+        "#a692b0"
+      ],
+      "page": "https://basepaint.xyz/canvas/1172",
+      "image_url": "https://basepaint.net/v3/1172.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "643c4d6daeac2ccb681beb9978fc982c7b5d963cf0437b0c74eca2775bfa62f7",
+      "local_image": "art/1172.png"
+    },
+    {
+      "day": 1175,
+      "title": "Harvest Feast",
+      "subject": "Food & Drink",
+      "archive_date": "2026-10-27",
+      "artists": 73,
+      "placements": 142305,
+      "minted": 40,
+      "palette_hex": [
+        "#1c1712",
+        "#6b4e23",
+        "#b8862d",
+        "#eac055",
+        "#225c3b",
+        "#b52b2b",
+        "#8a3363",
+        "#e5d2b8"
+      ],
+      "page": "https://basepaint.xyz/canvas/1175",
+      "image_url": "https://basepaint.net/v3/1175.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "59e70b96f05aeda150136ce944c58d2c3d017c82254cddb3b98a173b25d9e13b",
+      "local_image": "art/1175.png"
+    },
+    {
+      "day": 1187,
+      "title": "Wildfire",
+      "subject": "Nature",
+      "archive_date": "2026-11-08",
+      "artists": 71,
+      "placements": 146052,
+      "minted": 41,
+      "palette_hex": [
+        "#495435",
+        "#8a8e48",
+        "#debf89",
+        "#a4653e",
+        "#902e29",
+        "#24171b",
+        "#5d453e",
+        "#907c68"
+      ],
+      "page": "https://basepaint.xyz/canvas/1187",
+      "image_url": "https://basepaint.net/v3/1187.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "539d94aa9f7d4d1d9caa2ff8c3ab842ba6346068a28dc8b41c7778fa54c2d55c",
+      "local_image": "art/1187.png"
+    }
+  ]
+}

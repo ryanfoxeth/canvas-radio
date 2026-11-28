@@ -1,0 +1,3755 @@
+{
+  "art_credit": "BasePaint and the contributing artists of each canvas",
+  "art_license": "CC0-1.0",
+  "license_source": "https://basepaint.xyz/about",
+  "metadata_verified_at": "2026-11-27T22:21:28+00:00",
+  "canvases": [
+    {
+      "day": 7,
+      "title": "Retro Sunset",
+      "subject": "Retro & Vintage",
+      "archive_date": "2023-08-16",
+      "artists": 261,
+      "placements": 51124,
+      "minted": 352,
+      "palette_hex": [
+        "#161C18",
+        "#BB2D46",
+        "#1D4363",
+        "#E17B63"
+      ],
+      "page": "https://basepaint.xyz/canvas/7",
+      "image_url": "https://basepaint.xyz/api/art/image?day=7&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "08f560580c79ecca64d3ecd03954daee91102acdc5e861fb7e1ce57dcc801553",
+      "local_image": "art/7.png"
+    },
+    {
+      "day": 11,
+      "title": "MacPaint",
+      "subject": "Retro & Vintage",
+      "archive_date": "2023-08-20",
+      "artists": 443,
+      "placements": 65226,
+      "minted": 584,
+      "palette_hex": [
+        "#98C7F9",
+        "#0A1A2B"
+      ],
+      "page": "https://basepaint.xyz/canvas/11",
+      "image_url": "https://basepaint.xyz/api/art/image?day=11&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "d58e3fc8f38beed7351707051f9711e3104ba882996a2ed346f7d7ab0e1eab3a",
+      "local_image": "art/11.png"
+    },
+    {
+      "day": 14,
+      "title": "Post Apocalypse",
+      "subject": "Spooky",
+      "archive_date": "2023-08-23",
+      "artists": 315,
+      "placements": 57808,
+      "minted": 1570,
+      "palette_hex": [
+        "#000000",
+        "#FFFFFF",
+        "#00FFFF",
+        "#FFFF00",
+        "#FF0000",
+        "#CD00CD",
+        "#0000FF"
+      ],
+      "page": "https://basepaint.xyz/canvas/14",
+      "image_url": "https://basepaint.xyz/api/art/image?day=14&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "0803a1861da37b74b230017aad589d8b2746becc96d5f09db716cbe6b3af4166",
+      "local_image": "art/14.png"
+    },
+    {
+      "day": 16,
+      "title": "LoFi",
+      "subject": "Retro & Vintage",
+      "archive_date": "2023-08-25",
+      "artists": 383,
+      "placements": 62973,
+      "minted": 1949,
+      "palette_hex": [
+        "#131625",
+        "#DCA4CD",
+        "#4D4D7D",
+        "#FBE7EA"
+      ],
+      "page": "https://basepaint.xyz/canvas/16",
+      "image_url": "https://basepaint.xyz/api/art/image?day=16&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "058a9d330e7044b97d387321573a41e200be50528843e0c4bbdcbb09a11fd325",
+      "local_image": "art/16.png"
+    },
+    {
+      "day": 19,
+      "title": "Windows 95",
+      "subject": "Retro & Vintage",
+      "archive_date": "2023-08-28",
+      "artists": 480,
+      "placements": 84497,
+      "minted": 1113,
+      "palette_hex": [
+        "#008080",
+        "#C0C0C0",
+        "#FFFFE7",
+        "#000080",
+        "#000000"
+      ],
+      "page": "https://basepaint.xyz/canvas/19",
+      "image_url": "https://basepaint.xyz/api/art/image?day=19&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "2960741322d962c93735844c31a56915ed90994d72f3e9c4499b5f04e34e6ca9",
+      "local_image": "art/19.png"
+    },
+    {
+      "day": 79,
+      "title": "Halloween",
+      "subject": "Spooky",
+      "archive_date": "2023-10-27",
+      "artists": 794,
+      "placements": 119811,
+      "minted": 351,
+      "palette_hex": [
+        "#210901",
+        "#5f170b",
+        "#8f1b13",
+        "#b63a14",
+        "#f1ac23"
+      ],
+      "page": "https://basepaint.xyz/canvas/79",
+      "image_url": "https://basepaint.xyz/api/art/image?day=79&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "199bcf249a3f77316b60260063dcc072295dfe3f187908f3aa644fe1c0df2723",
+      "local_image": "art/79.png"
+    },
+    {
+      "day": 83,
+      "title": "Halloween: 2-Bit Spirits",
+      "subject": "Spooky",
+      "archive_date": "2023-10-31",
+      "artists": 762,
+      "placements": 105217,
+      "minted": 516,
+      "palette_hex": [
+        "#000000",
+        "#46433f",
+        "#6c6c6c",
+        "#d6795c"
+      ],
+      "page": "https://basepaint.xyz/canvas/83",
+      "image_url": "https://basepaint.xyz/api/art/image?day=83&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "19c598e980ba2a4531dc76cc72478ecc09fd897cd763793a25ba183e3285fc73",
+      "local_image": "art/83.png"
+    },
+    {
+      "day": 84,
+      "title": "🧟‍♀️ Zombie Apocalypse 🧟‍♂️🧠",
+      "subject": "Spooky",
+      "archive_date": "2023-11-01",
+      "artists": 766,
+      "placements": 110452,
+      "minted": 324,
+      "palette_hex": [
+        "#aacb56",
+        "#6e9b4d",
+        "#3d6741",
+        "#b6474c",
+        "#ffd2d4"
+      ],
+      "page": "https://basepaint.xyz/canvas/84",
+      "image_url": "https://basepaint.xyz/api/art/image?day=84&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "663e6a4876d7c1551deb7b8010a5f3ce971a91519845d537113b68a72deb732f",
+      "local_image": "art/84.png"
+    },
+    {
+      "day": 95,
+      "title": "=<100 pixels art only.",
+      "subject": "Retro & Vintage",
+      "archive_date": "2023-11-12",
+      "artists": 648,
+      "placements": 86480,
+      "minted": 193,
+      "palette_hex": [
+        "#fbf5ef",
+        "#f2d3ab",
+        "#c69fa5",
+        "#8b6d9c",
+        "#495d7e",
+        "#272744"
+      ],
+      "page": "https://basepaint.xyz/canvas/95",
+      "image_url": "https://basepaint.xyz/api/art/image?day=95&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "df3a2414fba63606af7d96697086dc5eaafc92014b1eb587d928f1812daf6b91",
+      "local_image": "art/95.png"
+    },
+    {
+      "day": 104,
+      "title": "👁️ eyes 👁️",
+      "subject": "Spooky",
+      "archive_date": "2023-11-21",
+      "artists": 609,
+      "placements": 95041,
+      "minted": 182,
+      "palette_hex": [
+        "#161616",
+        "#ab4646",
+        "#8f9bf6",
+        "#f0f0f0"
+      ],
+      "page": "https://basepaint.xyz/canvas/104",
+      "image_url": "https://basepaint.net/v3/0104.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "8fef7dc6dfaf402275833a0b2d8ebd2a3566be3f7b58dd317249198560f5e1f5",
+      "local_image": "art/104.png"
+    },
+    {
+      "day": 116,
+      "title": "Steam Punk Soirée",
+      "subject": "Retro & Vintage",
+      "archive_date": "2023-12-03",
+      "artists": 543,
+      "placements": 74379,
+      "minted": 163,
+      "palette_hex": [
+        "#5b2333",
+        "#f7f4f3",
+        "#564d4a",
+        "#6E625E"
+      ],
+      "page": "https://basepaint.xyz/canvas/116",
+      "image_url": "https://basepaint.net/v3/0116.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "94bd3deabf4e54ccd78f418b5561cdb67723f10b7518b2f5586d84914f547aae",
+      "local_image": "art/116.png"
+    },
+    {
+      "day": 119,
+      "title": "Vaporwave Aesthetic",
+      "subject": "Retro & Vintage",
+      "archive_date": "2023-12-06",
+      "artists": 432,
+      "placements": 71668,
+      "minted": 370,
+      "palette_hex": [
+        "#f7accf",
+        "#e8f0ff",
+        "#6874e8",
+        "#392759"
+      ],
+      "page": "https://basepaint.xyz/canvas/119",
+      "image_url": "https://basepaint.net/v3/0119.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "defb81b81328bb25720db9ff3a6975cb11109314e7a830a938f83d7e04cf3af6",
+      "local_image": "art/119.png"
+    },
+    {
+      "day": 137,
+      "title": "Toy Robots",
+      "subject": "Retro & Vintage",
+      "archive_date": "2023-12-24",
+      "artists": 645,
+      "placements": 101771,
+      "minted": 316,
+      "palette_hex": [
+        "#ea337f",
+        "#ffffff",
+        "#a5faf5",
+        "#377af6",
+        "#00007b"
+      ],
+      "page": "https://basepaint.xyz/canvas/137",
+      "image_url": "https://basepaint.net/v3/0137.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "a24adb3fdb3cf70e79ece365d07c82e75a07d62134dfe0c9c9b9b92de20ad0c2",
+      "local_image": "art/137.png"
+    },
+    {
+      "day": 140,
+      "title": "Skeleton Crew",
+      "subject": "Spooky",
+      "archive_date": "2023-12-27",
+      "artists": 675,
+      "placements": 111482,
+      "minted": 365,
+      "palette_hex": [
+        "#05101e",
+        "#62738d",
+        "#c9bcdb",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/140",
+      "image_url": "https://basepaint.net/v3/0140.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "9aaebcd34b2dbf724c8cae071cb12007a902516947f6fb69f97ea0e95c3ad665",
+      "local_image": "art/140.png"
+    },
+    {
+      "day": 147,
+      "title": "Slime Time",
+      "subject": "Spooky",
+      "archive_date": "2024-01-03",
+      "artists": 409,
+      "placements": 105116,
+      "minted": 345,
+      "palette_hex": [
+        "#1D2300",
+        "#637800",
+        "#c7e814",
+        "#2a5269",
+        "#D9EFFF"
+      ],
+      "page": "https://basepaint.xyz/canvas/147",
+      "image_url": "https://basepaint.net/v3/0147.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "2e1e7d584a2db7a9cac66260c5b501b2c3cc0dd6d5459e2c11452d0e631f47b2",
+      "local_image": "art/147.png"
+    },
+    {
+      "day": 149,
+      "title": "Glow-in-the-Dark",
+      "subject": "Spooky",
+      "archive_date": "2024-01-05",
+      "artists": 484,
+      "placements": 107994,
+      "minted": 269,
+      "palette_hex": [
+        "#22303c",
+        "#07938e",
+        "#dbe788"
+      ],
+      "page": "https://basepaint.xyz/canvas/149",
+      "image_url": "https://basepaint.net/v3/0149.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "4b7a9ef049b4b62bd33f0c688ac3dce59532db25c9c330fbe70154461bd8f7b9",
+      "local_image": "art/149.png"
+    },
+    {
+      "day": 158,
+      "title": "Underworld",
+      "subject": "Spooky",
+      "archive_date": "2024-01-14",
+      "artists": 402,
+      "placements": 93590,
+      "minted": 270,
+      "palette_hex": [
+        "#1C1E26",
+        "#6cbcdc"
+      ],
+      "page": "https://basepaint.xyz/canvas/158",
+      "image_url": "https://basepaint.net/v3/0158.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "161393d467dd2db98a16956407dda440d49703e3dceb222eb260746cdc253511",
+      "local_image": "art/158.png"
+    },
+    {
+      "day": 170,
+      "title": "Swamp Things",
+      "subject": "Spooky",
+      "archive_date": "2024-01-26",
+      "artists": 431,
+      "placements": 93986,
+      "minted": 224,
+      "palette_hex": [
+        "#1D3932",
+        "#2dad92",
+        "#fd8674"
+      ],
+      "page": "https://basepaint.xyz/canvas/170",
+      "image_url": "https://basepaint.net/v3/0170.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "baf28fa286df49b33737d133e1daabfa7e56c1610188e349a9f0c11b7de1fea1",
+      "local_image": "art/170.png"
+    },
+    {
+      "day": 198,
+      "title": "Ghost Planet",
+      "subject": "Spooky",
+      "archive_date": "2024-02-23",
+      "artists": 466,
+      "placements": 102949,
+      "minted": 328,
+      "palette_hex": [
+        "#231e24",
+        "#38393b",
+        "#076e79",
+        "#85a993"
+      ],
+      "page": "https://basepaint.xyz/canvas/198",
+      "image_url": "https://basepaint.net/v3/0198.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "2bfb7a01bbf79dcba8bee5c316b8178586969573e05b39a21c1707c7a2857c7d",
+      "local_image": "art/198.png"
+    },
+    {
+      "day": 215,
+      "title": "Little Green Army Men",
+      "subject": "Retro & Vintage",
+      "archive_date": "2024-03-11",
+      "artists": 589,
+      "placements": 118551,
+      "minted": 623,
+      "palette_hex": [
+        "#575850",
+        "#9a9d6d",
+        "#f6c378",
+        "#f2c9a1",
+        "#f6f1e4"
+      ],
+      "page": "https://basepaint.xyz/canvas/215",
+      "image_url": "https://basepaint.net/v3/0215.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "d5a51b0457daa5df7f94492a05ab5cfed9ed04b25c0f0045efc3bae0931254cb",
+      "local_image": "art/215.png"
+    },
+    {
+      "day": 216,
+      "title": "Life Before Internet",
+      "subject": "Retro & Vintage",
+      "archive_date": "2024-03-12",
+      "artists": 606,
+      "placements": 124673,
+      "minted": 681,
+      "palette_hex": [
+        "#2e444a",
+        "#6d7274",
+        "#66c7a6",
+        "#fbdeb4",
+        "#e27157"
+      ],
+      "page": "https://basepaint.xyz/canvas/216",
+      "image_url": "https://basepaint.net/v3/0216.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "1aa69a927cc48d03c5eadb7f8fd664c97b2c4cff203de4d8f77a84c76a61a087",
+      "local_image": "art/216.png"
+    },
+    {
+      "day": 235,
+      "title": "Vampires!",
+      "subject": "Spooky",
+      "archive_date": "2024-03-31",
+      "artists": 493,
+      "placements": 112018,
+      "minted": 535,
+      "palette_hex": [
+        "#51535f",
+        "#98a8b0",
+        "#efe8da",
+        "#f1cab3",
+        "#f34b4a"
+      ],
+      "page": "https://basepaint.xyz/canvas/235",
+      "image_url": "https://basepaint.net/v3/0235.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "d767130280a7e34399262eeb092f600ff1b885831f4639652f17ce16c5a3b0e6",
+      "local_image": "art/235.png"
+    },
+    {
+      "day": 236,
+      "title": "History of Computers",
+      "subject": "Retro & Vintage",
+      "archive_date": "2024-04-01",
+      "artists": 512,
+      "placements": 106316,
+      "minted": 569,
+      "palette_hex": [
+        "#429a89",
+        "#ede6a6",
+        "#f6b262",
+        "#ef6452"
+      ],
+      "page": "https://basepaint.xyz/canvas/236",
+      "image_url": "https://basepaint.net/v3/0236.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "a2b4332915a578defadc5cfe311bac995c7887d0e80de7c3d500c90468d55b1b",
+      "local_image": "art/236.png"
+    },
+    {
+      "day": 243,
+      "title": "Junkyard Treasure",
+      "subject": "Retro & Vintage",
+      "archive_date": "2024-04-08",
+      "artists": 477,
+      "placements": 110434,
+      "minted": 476,
+      "palette_hex": [
+        "#222c42",
+        "#2f444b",
+        "#6e6142",
+        "#b97440",
+        "#eddc76"
+      ],
+      "page": "https://basepaint.xyz/canvas/243",
+      "image_url": "https://basepaint.net/v3/0243.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "aee25345078bd667722e08d1cb356f8dc6e16a4c33766cea6b5f1cc302f5023e",
+      "local_image": "art/243.png"
+    },
+    {
+      "day": 248,
+      "title": "Abominations",
+      "subject": "Spooky",
+      "archive_date": "2024-04-13",
+      "artists": 455,
+      "placements": 103484,
+      "minted": 450,
+      "palette_hex": [
+        "#c75356",
+        "#ddda5c",
+        "#d4b371",
+        "#361d21"
+      ],
+      "page": "https://basepaint.xyz/canvas/248",
+      "image_url": "https://basepaint.net/v3/0248.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "eef3c0c2d8dae142389a0f2d8ff9527fcec5efb4fd1a4c0846f517a1d7bcc7ae",
+      "local_image": "art/248.png"
+    },
+    {
+      "day": 253,
+      "title": "Murder Mystery Cafe",
+      "subject": "Spooky",
+      "archive_date": "2024-04-18",
+      "artists": 468,
+      "placements": 102744,
+      "minted": 436,
+      "palette_hex": [
+        "#2f0e27",
+        "#7e1722",
+        "#998076",
+        "#c9a882"
+      ],
+      "page": "https://basepaint.xyz/canvas/253",
+      "image_url": "https://basepaint.net/v3/0253.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "ce38d6e5d00859d54c1755724703d59538266764417c5a49102d4d86fdd7e9a5",
+      "local_image": "art/253.png"
+    },
+    {
+      "day": 268,
+      "title": "1970s",
+      "subject": "Retro & Vintage",
+      "archive_date": "2024-05-03",
+      "artists": 421,
+      "placements": 93838,
+      "minted": 381,
+      "palette_hex": [
+        "#957c33",
+        "#15547d",
+        "#0f3a32",
+        "#1e6541",
+        "#dd9c37"
+      ],
+      "page": "https://basepaint.xyz/canvas/268",
+      "image_url": "https://basepaint.net/v3/0268.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "aadc8931abe762a1b07e94f5835822b2b7eb14fe32371e562176ff1ebf636e66",
+      "local_image": "art/268.png"
+    },
+    {
+      "day": 272,
+      "title": "Necromancer",
+      "subject": "Spooky",
+      "archive_date": "2024-05-07",
+      "artists": 474,
+      "placements": 110142,
+      "minted": 395,
+      "palette_hex": [
+        "#2a173b",
+        "#3f2c5f",
+        "#443f7b",
+        "#4c5c87",
+        "#95c5ac",
+        "#69809e"
+      ],
+      "page": "https://basepaint.xyz/canvas/272",
+      "image_url": "https://basepaint.net/v3/0272.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "79dc906e7a2586fcaa616abcf5682d08a5a5701be85071c586d05a213848969c",
+      "local_image": "art/272.png"
+    },
+    {
+      "day": 274,
+      "title": "90s Aesthetic",
+      "subject": "Retro & Vintage",
+      "archive_date": "2024-05-09",
+      "artists": 447,
+      "placements": 101797,
+      "minted": 383,
+      "palette_hex": [
+        "#fadda2",
+        "#6b61ff",
+        "#66a1ff",
+        "#8ecde6",
+        "#f0eff4"
+      ],
+      "page": "https://basepaint.xyz/canvas/274",
+      "image_url": "https://basepaint.net/v3/0274.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "7739101fd079de27f5f5a0a0e42ba0ed44a6161a8f133d70582d6e331803409b",
+      "local_image": "art/274.png"
+    },
+    {
+      "day": 277,
+      "title": "1980s",
+      "subject": "Retro & Vintage",
+      "archive_date": "2024-05-12",
+      "artists": 437,
+      "placements": 98451,
+      "minted": 333,
+      "palette_hex": [
+        "#674577",
+        "#64b9ca",
+        "#ffa3d6",
+        "#ffebe5"
+      ],
+      "page": "https://basepaint.xyz/canvas/277",
+      "image_url": "https://basepaint.net/v3/0277.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "aa58201442c95c7043dde62766c10c2941bd7f3c6a51392841b19f627d60e82f",
+      "local_image": "art/277.png"
+    },
+    {
+      "day": 301,
+      "title": "Coding Catastrophe",
+      "subject": "Retro & Vintage",
+      "archive_date": "2024-06-05",
+      "artists": 409,
+      "placements": 99995,
+      "minted": 278,
+      "palette_hex": [
+        "#2e3136",
+        "#575a60",
+        "#878b3f",
+        "#c6be47",
+        "#f6f066"
+      ],
+      "page": "https://basepaint.xyz/canvas/301",
+      "image_url": "https://basepaint.net/v3/0301.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "a038d39303b6e79581d1f1b88f2abe3454ff7dca8cb9be3d608e647461f4d5dd",
+      "local_image": "art/301.png"
+    },
+    {
+      "day": 303,
+      "title": "Drive-In Theatre",
+      "subject": "Retro & Vintage",
+      "archive_date": "2024-06-07",
+      "artists": 413,
+      "placements": 100183,
+      "minted": 289,
+      "palette_hex": [
+        "#295354",
+        "#ad4e39",
+        "#f81246",
+        "#e79c33",
+        "#d8f5dd"
+      ],
+      "page": "https://basepaint.xyz/canvas/303",
+      "image_url": "https://basepaint.net/v3/0303.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "fd0c58465f58b35e60f7a0895733d264876453ca408edb0240370ed9703d8853",
+      "local_image": "art/303.png"
+    },
+    {
+      "day": 305,
+      "title": "Classic Car Show",
+      "subject": "Retro & Vintage",
+      "archive_date": "2024-06-09",
+      "artists": 402,
+      "placements": 92208,
+      "minted": 298,
+      "palette_hex": [
+        "#324236",
+        "#554134",
+        "#d3423c",
+        "#f37f47",
+        "#f6d462"
+      ],
+      "page": "https://basepaint.xyz/canvas/305",
+      "image_url": "https://basepaint.net/v3/0305.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "316e36879f33363a53e6b0abc3411c01b83158fd2cba68df95d5581771aa38e5",
+      "local_image": "art/305.png"
+    },
+    {
+      "day": 306,
+      "title": "Voodoo",
+      "subject": "Spooky",
+      "archive_date": "2024-06-10",
+      "artists": 403,
+      "placements": 101856,
+      "minted": 260,
+      "palette_hex": [
+        "#e5e8df",
+        "#cecf8b",
+        "#b0b080",
+        "#834c73",
+        "#3e2542"
+      ],
+      "page": "https://basepaint.xyz/canvas/306",
+      "image_url": "https://basepaint.net/v3/0306.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "5b6bc587f8ab5a50decd83ee46b8a8d1878096118a294af66383a774dd533fe9",
+      "local_image": "art/306.png"
+    },
+    {
+      "day": 324,
+      "title": "Mutants",
+      "subject": "Spooky",
+      "archive_date": "2024-06-28",
+      "artists": 371,
+      "placements": 95868,
+      "minted": 469,
+      "palette_hex": [
+        "#275433",
+        "#4e6940",
+        "#d44b22",
+        "#e48c07",
+        "#fdbc06"
+      ],
+      "page": "https://basepaint.xyz/canvas/324",
+      "image_url": "https://basepaint.net/v3/0324.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "32a1214e5aef9868cbfaf8f2644c89218dc801c2d9a11f568a06e7e9061a10fe",
+      "local_image": "art/324.png"
+    },
+    {
+      "day": 334,
+      "title": "Spelunking",
+      "subject": "Spooky",
+      "archive_date": "2024-07-08",
+      "artists": 398,
+      "placements": 97761,
+      "minted": 226,
+      "palette_hex": [
+        "#082246",
+        "#04384f",
+        "#3c5560",
+        "#c0c656",
+        "#edeeb9"
+      ],
+      "page": "https://basepaint.xyz/canvas/334",
+      "image_url": "https://basepaint.net/v3/0334.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "aa0b27284d36a709918183ec540f48a60303b719208dfb378daaa1b721205de2",
+      "local_image": "art/334.png"
+    },
+    {
+      "day": 363,
+      "title": "Mariana Trench",
+      "subject": "Spooky",
+      "archive_date": "2024-08-06",
+      "artists": 312,
+      "placements": 85388,
+      "minted": 237,
+      "palette_hex": [
+        "#40406c",
+        "#212123",
+        "#352b42",
+        "#4c5f9a",
+        "#4b80ca"
+      ],
+      "page": "https://basepaint.xyz/canvas/363",
+      "image_url": "https://basepaint.net/v3/0363.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "4eff3e008369332eccc56dc78635e8cc0d6a764a6a03f8da362aaff815be0334",
+      "local_image": "art/363.png"
+    },
+    {
+      "day": 373,
+      "title": "Witch's Hut",
+      "subject": "Spooky",
+      "archive_date": "2024-08-16",
+      "artists": 248,
+      "placements": 112609,
+      "minted": 232,
+      "palette_hex": [
+        "#927441",
+        "#4d4539",
+        "#77743b",
+        "#b3a555",
+        "#d2c9a5"
+      ],
+      "page": "https://basepaint.xyz/canvas/373",
+      "image_url": "https://basepaint.net/v3/0373.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "3f33a882f9e5bf5722dd26b4ae5142891bc122cd4f489a9aa87209d6fed395aa",
+      "local_image": "art/373.png"
+    },
+    {
+      "day": 382,
+      "title": "Stamp Collection",
+      "subject": "Retro & Vintage",
+      "archive_date": "2024-08-25",
+      "artists": 238,
+      "placements": 117729,
+      "minted": 238,
+      "palette_hex": [
+        "#221f32",
+        "#e5ebea",
+        "#78abcb",
+        "#4e88ac",
+        "#9b72ad",
+        "#804f95",
+        "#ba7b86",
+        "#a25763",
+        "#99cb78",
+        "#54a65e"
+      ],
+      "page": "https://basepaint.xyz/canvas/382",
+      "image_url": "https://basepaint.net/v3/0382.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "334d49a797e9e8db08a2dd500a1b5cab45d972ed337ed1f6ec3f0532c992d64e",
+      "local_image": "art/382.png"
+    },
+    {
+      "day": 395,
+      "title": "Night Carnival",
+      "subject": "Spooky",
+      "archive_date": "2024-09-07",
+      "artists": 217,
+      "placements": 102509,
+      "minted": 238,
+      "palette_hex": [
+        "#32021f",
+        "#4b2e39",
+        "#6c596e",
+        "#6f7d8c",
+        "#77a0a9",
+        "#ebcb6b"
+      ],
+      "page": "https://basepaint.xyz/canvas/395",
+      "image_url": "https://basepaint.net/v3/0395.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "51bb430a8e19a7a4e6d43cfe91a21b9b3e27a4387077a6c425154b64f5bf4b8b",
+      "local_image": "art/395.png"
+    },
+    {
+      "day": 403,
+      "title": "Victor Frankenstein's Laboratory",
+      "subject": "Spooky",
+      "archive_date": "2024-09-15",
+      "artists": 224,
+      "placements": 120601,
+      "minted": 236,
+      "palette_hex": [
+        "#000000",
+        "#402859",
+        "#353763",
+        "#275f77",
+        "#388771",
+        "#5a9e5c"
+      ],
+      "page": "https://basepaint.xyz/canvas/403",
+      "image_url": "https://basepaint.net/v3/0403.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "239f668e231778cfeaa0d9900ec72b797096c83a47aa3566d1145ec5c98b00a8",
+      "local_image": "art/403.png"
+    },
+    {
+      "day": 406,
+      "title": "Daguerreotype",
+      "subject": "Retro & Vintage",
+      "archive_date": "2024-09-18",
+      "artists": 232,
+      "placements": 119015,
+      "minted": 238,
+      "palette_hex": [
+        "#292525",
+        "#483b37",
+        "#7b654c",
+        "#a49854",
+        "#e0e372",
+        "#dbfad4"
+      ],
+      "page": "https://basepaint.xyz/canvas/406",
+      "image_url": "https://basepaint.net/v3/0406.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "82a673b2f8b6d1f515bd9d553908f5fd53180ac9e55b6703271f3c32266b6f63",
+      "local_image": "art/406.png"
+    },
+    {
+      "day": 408,
+      "title": "Newspaper",
+      "subject": "Retro & Vintage",
+      "archive_date": "2024-09-20",
+      "artists": 219,
+      "placements": 134253,
+      "minted": 256,
+      "palette_hex": [
+        "#ffffff",
+        "#d9d9d9",
+        "#b3b3b3",
+        "#000000"
+      ],
+      "page": "https://basepaint.xyz/canvas/408",
+      "image_url": "https://basepaint.net/v3/0408.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "1ab678d0d3f9495d6c7f25c7070b2c235f88934496efe26c97642e457964b15e",
+      "local_image": "art/408.png"
+    },
+    {
+      "day": 418,
+      "title": "Punk Rock Zombies",
+      "subject": "Spooky",
+      "archive_date": "2024-09-30",
+      "artists": 217,
+      "placements": 127325,
+      "minted": 255,
+      "palette_hex": [
+        "#210613",
+        "#f63090",
+        "#fffff5"
+      ],
+      "page": "https://basepaint.xyz/canvas/418",
+      "image_url": "https://basepaint.net/v3/0418.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "f0d58b3dbd295e3d9ae702fc2f0a44550becb707c9f308f451afc151fd3ef649",
+      "local_image": "art/418.png"
+    },
+    {
+      "day": 423,
+      "title": "Junk Drawer",
+      "subject": "Retro & Vintage",
+      "archive_date": "2024-10-05",
+      "artists": 231,
+      "placements": 128290,
+      "minted": 247,
+      "palette_hex": [
+        "#f7e5c8",
+        "#b88563",
+        "#91554a",
+        "#42282e",
+        "#6c4b5e",
+        "#6c7d8d",
+        "#90a05e"
+      ],
+      "page": "https://basepaint.xyz/canvas/423",
+      "image_url": "https://basepaint.net/v3/0423.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "7f4704add8c2d3262f36969d6585e0f3f6cfe419edfc1a9a1032f3c102a7410e",
+      "local_image": "art/423.png"
+    },
+    {
+      "day": 426,
+      "title": "Haunted House",
+      "subject": "Spooky",
+      "archive_date": "2024-10-08",
+      "artists": 239,
+      "placements": 139221,
+      "minted": 217,
+      "palette_hex": [
+        "#1f1f29",
+        "#413a42",
+        "#596070",
+        "#96a2b3",
+        "#eaf0d8"
+      ],
+      "page": "https://basepaint.xyz/canvas/426",
+      "image_url": "https://basepaint.net/v3/0426.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "99d66360434120e15cfeefe11774bb20830bc639641628a8af85b4e6c9d36e99",
+      "local_image": "art/426.png"
+    },
+    {
+      "day": 450,
+      "title": "Halloween 3 - Season of the Glitch",
+      "subject": "Spooky",
+      "archive_date": "2024-11-01",
+      "artists": 200,
+      "placements": 116546,
+      "minted": 203,
+      "palette_hex": [
+        "#000000",
+        "#ea3323",
+        "#6900BA"
+      ],
+      "page": "https://basepaint.xyz/canvas/450",
+      "image_url": "https://basepaint.net/v3/0450.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "2d3f3d252c2339477e8dd9db44f50d838e6dc74260726629d7764bbe88b30020",
+      "local_image": "art/450.png"
+    },
+    {
+      "day": 451,
+      "title": "Ghostly Forest",
+      "subject": "Spooky",
+      "archive_date": "2024-11-02",
+      "artists": 199,
+      "placements": 121978,
+      "minted": 208,
+      "palette_hex": [
+        "#796856",
+        "#91aea5",
+        "#b7dad6",
+        "#e6d6cb",
+        "#b6ad97"
+      ],
+      "page": "https://basepaint.xyz/canvas/451",
+      "image_url": "https://basepaint.net/v3/0451.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "1bf08cc823281f2d942ece8cefd5ae90b9e1f1f39967462dac2ff78ed2af3df7",
+      "local_image": "art/451.png"
+    },
+    {
+      "day": 458,
+      "title": "80s Dance Aerobics",
+      "subject": "Retro & Vintage",
+      "archive_date": "2024-11-09",
+      "artists": 173,
+      "placements": 135994,
+      "minted": 228,
+      "palette_hex": [
+        "#b1e26c",
+        "#54d4d8",
+        "#7354d8",
+        "#454591",
+        "#e26c80",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/458",
+      "image_url": "https://basepaint.net/v3/0458.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "296826bb05bbea6d4db7402faa74160646c1f02500e02cb2b0959ca367c261d3",
+      "local_image": "art/458.png"
+    },
+    {
+      "day": 461,
+      "title": "Trading Cards",
+      "subject": "Retro & Vintage",
+      "archive_date": "2024-11-12",
+      "artists": 195,
+      "placements": 142609,
+      "minted": 248,
+      "palette_hex": [
+        "#252f46",
+        "#4961c0",
+        "#5fb1a2",
+        "#fadab8",
+        "#ddab40",
+        "#d1603c",
+        "#8b363f",
+        "#622e76"
+      ],
+      "page": "https://basepaint.xyz/canvas/461",
+      "image_url": "https://basepaint.net/v3/0461.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "b2c2856c0d8f682891b670f0717981b5c1a911a40664486c41436ffcdc8ff364",
+      "local_image": "art/461.png"
+    },
+    {
+      "day": 463,
+      "title": "Moloch on Mushrooms",
+      "subject": "Spooky",
+      "archive_date": "2024-11-14",
+      "artists": 183,
+      "placements": 143735,
+      "minted": 428,
+      "palette_hex": [
+        "#fffbb4",
+        "#EC937A",
+        "#e64388",
+        "#9e114c",
+        "#2bff90",
+        "#6cf5ad",
+        "#4139dc",
+        "#282474"
+      ],
+      "page": "https://basepaint.xyz/canvas/463",
+      "image_url": "https://basepaint.net/v3/0463.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "814ee5675f842ce270c2e07d48cc79bccd57446f7474289e856af102f9567c99",
+      "local_image": "art/463.png"
+    },
+    {
+      "day": 467,
+      "title": "Television Test Card Chaos",
+      "subject": "Retro & Vintage",
+      "archive_date": "2024-11-18",
+      "artists": 190,
+      "placements": 142065,
+      "minted": 221,
+      "palette_hex": [
+        "#000000",
+        "#0000ff",
+        "#ff0000",
+        "#ff00ff",
+        "#00ff00",
+        "#00ffff",
+        "#ffff00",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/467",
+      "image_url": "https://basepaint.net/v3/0467.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "fc2fcea4f6f4be61131fad5cfbe308099a04e2c5c594df6bf329dc240f309eb6",
+      "local_image": "art/467.png"
+    },
+    {
+      "day": 479,
+      "title": "Undead Army",
+      "subject": "Spooky",
+      "archive_date": "2024-11-30",
+      "artists": 158,
+      "placements": 120251,
+      "minted": 182,
+      "palette_hex": [
+        "#333b3e",
+        "#68a788",
+        "#3a785b",
+        "#b4efcb",
+        "#e7fffe"
+      ],
+      "page": "https://basepaint.xyz/canvas/479",
+      "image_url": "https://basepaint.net/v3/0479.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "cae258e0d3011fa92b8a8984634e70aa9b87ba6c79e6e2ac28c5833ad70b67c9",
+      "local_image": "art/479.png"
+    },
+    {
+      "day": 507,
+      "title": "The Backrooms",
+      "subject": "Spooky",
+      "archive_date": "2024-12-28",
+      "artists": 161,
+      "placements": 143013,
+      "minted": 162,
+      "palette_hex": [
+        "#423842",
+        "#634551",
+        "#b77f7e",
+        "#eaafad",
+        "#ffe1df",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/507",
+      "image_url": "https://basepaint.net/v3/0507.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "e73b46c86927fa3b1b208ccf20eb43052c2533bb5798f623790135cae029174b",
+      "local_image": "art/507.png"
+    },
+    {
+      "day": 525,
+      "title": "Phantom Masquerade Ball",
+      "subject": "Spooky",
+      "archive_date": "2025-01-15",
+      "artists": 154,
+      "placements": 141087,
+      "minted": 138,
+      "palette_hex": [
+        "#251e3a",
+        "#3e1d4f",
+        "#6a467b",
+        "#c8acdf",
+        "#fbdeff",
+        "#ad94a9"
+      ],
+      "page": "https://basepaint.xyz/canvas/525",
+      "image_url": "https://basepaint.net/v3/0525.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "79aabaa875bd59f156806dda3132a26a766761b71ff122f9fad5d59b92030886",
+      "local_image": "art/525.png"
+    },
+    {
+      "day": 536,
+      "title": "Vintage Toys",
+      "subject": "Retro & Vintage",
+      "archive_date": "2025-01-26",
+      "artists": 139,
+      "placements": 130005,
+      "minted": 153,
+      "palette_hex": [
+        "#3ebba9",
+        "#acca9a",
+        "#fce48c",
+        "#f15c5c",
+        "#f88e85"
+      ],
+      "page": "https://basepaint.xyz/canvas/536",
+      "image_url": "https://basepaint.net/v3/0536.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "8481331a3b6ce90bd31955bd564d8ed8a1c9507c2284d7c9c6bca8e74c8afc8b",
+      "local_image": "art/536.png"
+    },
+    {
+      "day": 538,
+      "title": "The Potion of Death",
+      "subject": "Spooky",
+      "archive_date": "2025-01-28",
+      "artists": 134,
+      "placements": 145510,
+      "minted": 145,
+      "palette_hex": [
+        "#370f2e",
+        "#4d1e3a",
+        "#474747",
+        "#699145",
+        "#bff00e",
+        "#f5ff59"
+      ],
+      "page": "https://basepaint.xyz/canvas/538",
+      "image_url": "https://basepaint.net/v3/0538.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "ff81fdd25ba239e52a9f6f9e59e6bc1c5ce47e7b86bc6899fbc7b1f260006ec7",
+      "local_image": "art/538.png"
+    },
+    {
+      "day": 544,
+      "title": "Blood Money",
+      "subject": "Spooky",
+      "archive_date": "2025-02-03",
+      "artists": 140,
+      "placements": 137640,
+      "minted": 129,
+      "palette_hex": [
+        "#12292a",
+        "#8dac88",
+        "#f9ab8d",
+        "#b45c5a",
+        "#812f31"
+      ],
+      "page": "https://basepaint.xyz/canvas/544",
+      "image_url": "https://basepaint.net/v3/0544.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "f0c9558dd5f6ab34fef24e7528aca5521446ddfc1c786f9c9363bb5083749a83",
+      "local_image": "art/544.png"
+    },
+    {
+      "day": 545,
+      "title": "Dating Game Show",
+      "subject": "Retro & Vintage",
+      "archive_date": "2025-02-04",
+      "artists": 142,
+      "placements": 131834,
+      "minted": 118,
+      "palette_hex": [
+        "#300a4d",
+        "#2e2d75",
+        "#5e56a4",
+        "#b556a5",
+        "#e986d7",
+        "#ffb8ff",
+        "#fffeff"
+      ],
+      "page": "https://basepaint.xyz/canvas/545",
+      "image_url": "https://basepaint.net/v3/0545.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "9f64b9830a8d3b4f7439ffbd1d5be696fbc38ce05e73047d7be9f353f949f2d8",
+      "local_image": "art/545.png"
+    },
+    {
+      "day": 562,
+      "title": "paradise.exe",
+      "subject": "Retro & Vintage",
+      "archive_date": "2025-02-21",
+      "artists": 127,
+      "placements": 131969,
+      "minted": 132,
+      "palette_hex": [
+        "#017c83",
+        "#710042",
+        "#ae2850",
+        "#e5587b",
+        "#ec8da1",
+        "#fbccdc",
+        "#ffffff",
+        "#95eef4",
+        "#78d3d8",
+        "#00b5ae",
+        "#005465",
+        "#000000"
+      ],
+      "page": "https://basepaint.xyz/canvas/562",
+      "image_url": "https://basepaint.net/v3/0562.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "7c0a6c75ed34f385da97b48e814806a2bbdc318f360d61f0f578b5a1682e764f",
+      "local_image": "art/562.png"
+    },
+    {
+      "day": 568,
+      "title": "Box Of Cereal",
+      "subject": "Retro & Vintage",
+      "archive_date": "2025-02-27",
+      "artists": 125,
+      "placements": 128423,
+      "minted": 118,
+      "palette_hex": [
+        "#2176cc",
+        "#ff7d6e",
+        "#fca6ac",
+        "#e8e7cb"
+      ],
+      "page": "https://basepaint.xyz/canvas/568",
+      "image_url": "https://basepaint.net/v3/0568.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "211129df2c39fd910503a272479b4384dd704a37e948c5e9347eb5f02d9eaa49",
+      "local_image": "art/568.png"
+    },
+    {
+      "day": 581,
+      "title": "Synthwave",
+      "subject": "Retro & Vintage",
+      "archive_date": "2025-03-12",
+      "artists": 111,
+      "placements": 117162,
+      "minted": 154,
+      "palette_hex": [
+        "#54cea7",
+        "#2ba4a6",
+        "#0c6987",
+        "#054b84",
+        "#0d2147",
+        "#ffb0bf",
+        "#ff82bd",
+        "#d74ac7",
+        "#a825ba",
+        "#682b9c"
+      ],
+      "page": "https://basepaint.xyz/canvas/581",
+      "image_url": "https://basepaint.net/v3/0581.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "45c95117af93e60c49d95d9d26609b88dc1f405550c16956f11c602b32bb18e1",
+      "local_image": "art/581.png"
+    },
+    {
+      "day": 585,
+      "title": "A Dance of Skeletons",
+      "subject": "Spooky",
+      "archive_date": "2025-03-16",
+      "artists": 105,
+      "placements": 118965,
+      "minted": 140,
+      "palette_hex": [
+        "#202436",
+        "#74707c",
+        "#b1a7a2",
+        "#d4ccb4",
+        "#ece2d8"
+      ],
+      "page": "https://basepaint.xyz/canvas/585",
+      "image_url": "https://basepaint.net/v3/0585.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "f09ff8a04d4a038f3c338383552e889d9cf4b09098316deba31625c911967016",
+      "local_image": "art/585.png"
+    },
+    {
+      "day": 587,
+      "title": "BasePaint Antiques",
+      "subject": "Retro & Vintage",
+      "archive_date": "2025-03-18",
+      "artists": 120,
+      "placements": 139027,
+      "minted": 294,
+      "palette_hex": [
+        "#f3f9d2",
+        "#d8dfbd",
+        "#bdc4a7",
+        "#a8bca7",
+        "#92b4a7",
+        "#939b93",
+        "#93827f",
+        "#615957",
+        "#2f2f2f"
+      ],
+      "page": "https://basepaint.xyz/canvas/587",
+      "image_url": "https://basepaint.net/v3/0587.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "0694afcc87ff3ce83167235f9e973f930cee060e93eb35b157ddd3d93f17f9bd",
+      "local_image": "art/587.png"
+    },
+    {
+      "day": 593,
+      "title": "Screen Time",
+      "subject": "Retro & Vintage",
+      "archive_date": "2025-03-24",
+      "artists": 115,
+      "placements": 139822,
+      "minted": 235,
+      "palette_hex": [
+        "#313437",
+        "#5a6668",
+        "#7c878f",
+        "#b9cbd6",
+        "#e8e8e8",
+        "#ffffff",
+        "#7c996b",
+        "#deb22c",
+        "#547ae5",
+        "#ea6035",
+        "#44db61"
+      ],
+      "page": "https://basepaint.xyz/canvas/593",
+      "image_url": "https://basepaint.net/v3/0593.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "264a42bbe682bd5e1100460868baf5fd6da117af884df5b9f10be62dfc5ab5a6",
+      "local_image": "art/593.png"
+    },
+    {
+      "day": 603,
+      "title": "Safety Matches",
+      "subject": "Retro & Vintage",
+      "archive_date": "2025-04-03",
+      "artists": 103,
+      "placements": 144312,
+      "minted": 151,
+      "palette_hex": [
+        "#d1bfb0",
+        "#392b35",
+        "#486b7f",
+        "#7a9c96",
+        "#bb474f"
+      ],
+      "page": "https://basepaint.xyz/canvas/603",
+      "image_url": "https://basepaint.net/v3/0603.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "ba2ffd6c5929a9aaeab355effb56c36ef3c8bb471ba1a659c6ed5ba2daaa42a5",
+      "local_image": "art/603.png"
+    },
+    {
+      "day": 624,
+      "title": "Darkroom",
+      "subject": "Retro & Vintage",
+      "archive_date": "2025-04-24",
+      "artists": 107,
+      "placements": 136477,
+      "minted": 172,
+      "palette_hex": [
+        "#1c0818",
+        "#350d24",
+        "#4c1026",
+        "#681225",
+        "#810e23",
+        "#941416",
+        "#b00005"
+      ],
+      "page": "https://basepaint.xyz/canvas/624",
+      "image_url": "https://basepaint.net/v3/0624.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "f32a5ceeda343f19e8dd7c3e59989a5a67573118c7f9f2bd06cc4eb786ec8246",
+      "local_image": "art/624.png"
+    },
+    {
+      "day": 631,
+      "title": "Coin Collection",
+      "subject": "Retro & Vintage",
+      "archive_date": "2025-05-01",
+      "artists": 100,
+      "placements": 122918,
+      "minted": 161,
+      "palette_hex": [
+        "#4e2d38",
+        "#341a22",
+        "#7e5558",
+        "#ad9485",
+        "#cdbfae",
+        "#e9e7dd",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/631",
+      "image_url": "https://basepaint.net/v3/0631.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "8a1341d54791300820e0158604be8d2fb26eabfc273e3b5471cc40d1f3ffb38a",
+      "local_image": "art/631.png"
+    },
+    {
+      "day": 639,
+      "title": "Schematics of an 1800's Bicycle",
+      "subject": "Retro & Vintage",
+      "archive_date": "2025-05-09",
+      "artists": 102,
+      "placements": 114909,
+      "minted": 149,
+      "palette_hex": [
+        "#f5e9bf",
+        "#788374",
+        "#aa644d",
+        "#372a39"
+      ],
+      "page": "https://basepaint.xyz/canvas/639",
+      "image_url": "https://basepaint.net/v3/0639.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "136651e6ad8760338aac1f0b31ccf5259f9902ce8f0798bf1670eac5b62f1909",
+      "local_image": "art/639.png"
+    },
+    {
+      "day": 662,
+      "title": "Vintage Perfume Bottles",
+      "subject": "Retro & Vintage",
+      "archive_date": "2025-06-01",
+      "artists": 95,
+      "placements": 109902,
+      "minted": 128,
+      "palette_hex": [
+        "#f9c87c",
+        "#d47444",
+        "#892e33",
+        "#632263",
+        "#4f1a2e",
+        "#3c73c6",
+        "#99b0d3"
+      ],
+      "page": "https://basepaint.xyz/canvas/662",
+      "image_url": "https://basepaint.net/v3/0662.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "572fa9f5546168bb423171c6b6d33ada1bdc8d451951198cc9b37dd6b36463bd",
+      "local_image": "art/662.png"
+    },
+    {
+      "day": 666,
+      "title": "The Devil is in the Details",
+      "subject": "Spooky",
+      "archive_date": "2025-06-05",
+      "artists": 105,
+      "placements": 143477,
+      "minted": 201,
+      "palette_hex": [
+        "#0e0b38",
+        "#2b0d46",
+        "#4c1a4e",
+        "#791d46",
+        "#ad2340",
+        "#d65b49",
+        "#f28f61",
+        "#fab269"
+      ],
+      "page": "https://basepaint.xyz/canvas/666",
+      "image_url": "https://basepaint.net/v3/0666.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "42be0d11c398310cc7aba6c0367fdeb88998a83750348983fc7e1f446cd18723",
+      "local_image": "art/666.png"
+    },
+    {
+      "day": 706,
+      "title": "80s Poster",
+      "subject": "Retro & Vintage",
+      "archive_date": "2025-07-15",
+      "artists": 111,
+      "placements": 149313,
+      "minted": 125,
+      "palette_hex": [
+        "#290045",
+        "#d13374",
+        "#ffb74f"
+      ],
+      "page": "https://basepaint.xyz/canvas/706",
+      "image_url": "https://basepaint.net/v3/0706.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "8d47c55e953d2944875c6c8b627b8a728c4361f156594212acc96ffd99b851f6",
+      "local_image": "art/706.png"
+    },
+    {
+      "day": 714,
+      "title": "Dress Up Dolls",
+      "subject": "Retro & Vintage",
+      "archive_date": "2025-07-23",
+      "artists": 102,
+      "placements": 138772,
+      "minted": 119,
+      "palette_hex": [
+        "#446176",
+        "#3eaaae",
+        "#8cefb6",
+        "#c4f0c2",
+        "#fffee4",
+        "#bec0c0",
+        "#ffa7b9",
+        "#ff7a8f"
+      ],
+      "page": "https://basepaint.xyz/canvas/714",
+      "image_url": "https://basepaint.net/v3/0714.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "f924c5141702330148e533093378cb57108b4c7010e7af301469973b72c27c25",
+      "local_image": "art/714.png"
+    },
+    {
+      "day": 721,
+      "title": "Grandfather's Trunk",
+      "subject": "Retro & Vintage",
+      "archive_date": "2025-07-30",
+      "artists": 122,
+      "placements": 151922,
+      "minted": 117,
+      "palette_hex": [
+        "#0a0d11",
+        "#552804",
+        "#ab3b1e",
+        "#b1743d",
+        "#c8ac93",
+        "#646c5e",
+        "#584a17",
+        "#2d291c"
+      ],
+      "page": "https://basepaint.xyz/canvas/721",
+      "image_url": "https://basepaint.net/v3/0721.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "a7eaa06d6082123996bb942ce585dc137fe8946e86a798983f622b6c3b64e035",
+      "local_image": "art/721.png"
+    },
+    {
+      "day": 726,
+      "title": "Coven of Kittens",
+      "subject": "Spooky",
+      "archive_date": "2025-08-04",
+      "artists": 108,
+      "placements": 140247,
+      "minted": 123,
+      "palette_hex": [
+        "#000000",
+        "#1f2a5b",
+        "#2e3f5d",
+        "#456864",
+        "#e13a94"
+      ],
+      "page": "https://basepaint.xyz/canvas/726",
+      "image_url": "https://basepaint.net/v3/0726.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "e7173cc0d4f311681dfa0ce6bf26f9ca9e786a42b71a671ac13dec182c128ad2",
+      "local_image": "art/726.png"
+    },
+    {
+      "day": 728,
+      "title": "Vampires vs. Werewolves",
+      "subject": "Spooky",
+      "archive_date": "2025-08-06",
+      "artists": 108,
+      "placements": 153749,
+      "minted": 117,
+      "palette_hex": [
+        "#050002",
+        "#1f0510",
+        "#31051e",
+        "#460e2b",
+        "#7c183c",
+        "#d53c6a",
+        "#ff8274"
+      ],
+      "page": "https://basepaint.xyz/canvas/728",
+      "image_url": "https://basepaint.net/v3/0728.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "cd85f3bcb22cd863562d0cde1e82df1e5bde3411bf45a37e361297b847252c94",
+      "local_image": "art/728.png"
+    },
+    {
+      "day": 736,
+      "title": "Holographic",
+      "subject": "Retro & Vintage",
+      "archive_date": "2025-08-14",
+      "artists": 122,
+      "placements": 161127,
+      "minted": 114,
+      "palette_hex": [
+        "#1d1c2d",
+        "#615e85",
+        "#9c8dc2",
+        "#d9a3cd",
+        "#ebc3a7",
+        "#e0e0dc",
+        "#a3d1af",
+        "#90b4de",
+        "#717fb0"
+      ],
+      "page": "https://basepaint.xyz/canvas/736",
+      "image_url": "https://basepaint.net/v3/0736.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "6a3945031afa3971f8d0bd65019a95544cf6b5d6c8f87866695537188edef570",
+      "local_image": "art/736.png"
+    },
+    {
+      "day": 739,
+      "title": "Retro Merch Store",
+      "subject": "Retro & Vintage",
+      "archive_date": "2025-08-17",
+      "artists": 104,
+      "placements": 138797,
+      "minted": 109,
+      "palette_hex": [
+        "#090177",
+        "#4b29a9",
+        "#9b37ef",
+        "#9971b5",
+        "#f7f1f3",
+        "#edaf0b",
+        "#9b4d21",
+        "#e73f55",
+        "#851b6f",
+        "#015d8f",
+        "#21d5b1",
+        "#7dd327",
+        "#077523"
+      ],
+      "page": "https://basepaint.xyz/canvas/739",
+      "image_url": "https://basepaint.net/v3/0739.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "14c0af42fba03abf74e52b7cf59ba4f4a44d26fa544854bea81ac9621b79a975",
+      "local_image": "art/739.png"
+    },
+    {
+      "day": 754,
+      "title": "Tiffany Lamp",
+      "subject": "Retro & Vintage",
+      "archive_date": "2025-09-01",
+      "artists": 121,
+      "placements": 145585,
+      "minted": 119,
+      "palette_hex": [
+        "#51468c",
+        "#8a3c42",
+        "#3f63b6",
+        "#9e4d54",
+        "#706db2",
+        "#91754b",
+        "#a880a3",
+        "#5699dd",
+        "#b0a273",
+        "#dda0af",
+        "#acb0e5",
+        "#61c0ec",
+        "#e3c179",
+        "#aad8eb",
+        "#fddb97",
+        "#dff2f8"
+      ],
+      "page": "https://basepaint.xyz/canvas/754",
+      "image_url": "https://basepaint.net/v3/0754.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "591beca1519f4da8f50bc337cdf1f60ed91bbf3b3afd0f2bfd6b3f27f75220b9",
+      "local_image": "art/754.png"
+    },
+    {
+      "day": 755,
+      "title": "Death of a Rose",
+      "subject": "Spooky",
+      "archive_date": "2025-09-02",
+      "artists": 111,
+      "placements": 143135,
+      "minted": 119,
+      "palette_hex": [
+        "#804776",
+        "#c7c6c1",
+        "#dd8d9a",
+        "#c15c80",
+        "#ededde"
+      ],
+      "page": "https://basepaint.xyz/canvas/755",
+      "image_url": "https://basepaint.net/v3/0755.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "fc257db06289c86989e798b1992059a8b93ff99a1b1e22e3e88c08c024811480",
+      "local_image": "art/755.png"
+    },
+    {
+      "day": 757,
+      "title": "Reassembling Frankenstein",
+      "subject": "Spooky",
+      "archive_date": "2025-09-04",
+      "artists": 114,
+      "placements": 138305,
+      "minted": 100,
+      "palette_hex": [
+        "#000000",
+        "#555500",
+        "#abab00",
+        "#ffff55",
+        "#ffab55",
+        "#ff5555",
+        "#ab5555"
+      ],
+      "page": "https://basepaint.xyz/canvas/757",
+      "image_url": "https://basepaint.net/v3/0757.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "fb85d754d62272c47e9af48fa92cf919bdc1914ed9170afdc8f9154f0bd9f562",
+      "local_image": "art/757.png"
+    },
+    {
+      "day": 759,
+      "title": "Zombies Knock Knock",
+      "subject": "Spooky",
+      "archive_date": "2025-09-06",
+      "artists": 110,
+      "placements": 139223,
+      "minted": 117,
+      "palette_hex": [
+        "#433a60",
+        "#a0b9ba",
+        "#7c94a1",
+        "#65738c",
+        "#4f5277",
+        "#c0d1cc",
+        "#2f213b",
+        "#170e19",
+        "#3b2137",
+        "#603b3a",
+        "#775c4f",
+        "#77744f",
+        "#a19f7c",
+        "#4f7754",
+        "#3a604a",
+        "#213b25"
+      ],
+      "page": "https://basepaint.xyz/canvas/759",
+      "image_url": "https://basepaint.net/v3/0759.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "d12d33dbff7e0041ec6543b1fbf37bc49747c115ce900de002607663cb2ba109",
+      "local_image": "art/759.png"
+    },
+    {
+      "day": 765,
+      "title": "Grotesquely Cute",
+      "subject": "Spooky",
+      "archive_date": "2025-09-12",
+      "artists": 114,
+      "placements": 157851,
+      "minted": 110,
+      "palette_hex": [
+        "#0d0d0f",
+        "#1c2141",
+        "#413f78",
+        "#64639e",
+        "#9d90c8",
+        "#ccafd5",
+        "#c0dbd4",
+        "#ddd9fe"
+      ],
+      "page": "https://basepaint.xyz/canvas/765",
+      "image_url": "https://basepaint.net/v3/0765.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "5416ca792fcff86582ffe26957f1ca26840b7fc27bb2cd0c8c07a516b8783b2c",
+      "local_image": "art/765.png"
+    },
+    {
+      "day": 772,
+      "title": "Vintage Music Festival Poster",
+      "subject": "Retro & Vintage",
+      "archive_date": "2025-09-19",
+      "artists": 121,
+      "placements": 148100,
+      "minted": 113,
+      "palette_hex": [
+        "#ebf98d",
+        "#dba253",
+        "#7a0d71",
+        "#0e176e"
+      ],
+      "page": "https://basepaint.xyz/canvas/772",
+      "image_url": "https://basepaint.net/v3/0772.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "bf0f7d298edf14ca4866612ca39d55851341d38249ac45073a95c2a8f4c52aff",
+      "local_image": "art/772.png"
+    },
+    {
+      "day": 802,
+      "title": "Bizarre Inventions",
+      "subject": "Retro & Vintage",
+      "archive_date": "2025-10-19",
+      "artists": 98,
+      "placements": 140298,
+      "minted": 105,
+      "palette_hex": [
+        "#191919",
+        "#6268a6",
+        "#cf84e5",
+        "#505a65",
+        "#414141",
+        "#848aad",
+        "#3e7e9b",
+        "#104b65",
+        "#9a6b33",
+        "#8a401b",
+        "#fba64e",
+        "#f5ee7d"
+      ],
+      "page": "https://basepaint.xyz/canvas/802",
+      "image_url": "https://basepaint.net/v3/0802.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "83380fdada2d66893178c5e846f3e45fae4f696ec34e8e0561b8a2e9b17c8f09",
+      "local_image": "art/802.png"
+    },
+    {
+      "day": 814,
+      "title": "Trick or Treat!",
+      "subject": "Spooky",
+      "archive_date": "2025-10-31",
+      "artists": 108,
+      "placements": 136088,
+      "minted": 87,
+      "palette_hex": [
+        "#1f1c1f",
+        "#f4cd57",
+        "#d1a949",
+        "#9e7a0e",
+        "#825b17",
+        "#a6662e",
+        "#eb790d",
+        "#9c4b14",
+        "#723b18",
+        "#bd916b",
+        "#694b28",
+        "#42351c",
+        "#414a15",
+        "#59692d",
+        "#758249",
+        "#87a246"
+      ],
+      "page": "https://basepaint.xyz/canvas/814",
+      "image_url": "https://basepaint.net/v3/0814.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "807bc8442b3d2ac3896e27b791dee9db3a45ffeef20f3b93963fa1ba397ed1c9",
+      "local_image": "art/814.png"
+    },
+    {
+      "day": 824,
+      "title": "Weirdest Car Collection",
+      "subject": "Retro & Vintage",
+      "archive_date": "2025-11-10",
+      "artists": 103,
+      "placements": 134642,
+      "minted": 110,
+      "palette_hex": [
+        "#000000",
+        "#351d2b",
+        "#1d382f",
+        "#3e3577",
+        "#6d3841",
+        "#524b24",
+        "#31668b",
+        "#76428a",
+        "#a25c3b",
+        "#4b692f",
+        "#5b6ee1",
+        "#696a6a",
+        "#847752",
+        "#639bff",
+        "#cf6924"
+      ],
+      "page": "https://basepaint.xyz/canvas/824",
+      "image_url": "https://basepaint.net/v3/0824.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "cc8ace9dcec71baa00a466830359732144e1383115da51a3713ea4feee8b17a1",
+      "local_image": "art/824.png"
+    },
+    {
+      "day": 831,
+      "title": "Glassware",
+      "subject": "Retro & Vintage",
+      "archive_date": "2025-11-17",
+      "artists": 112,
+      "placements": 137303,
+      "minted": 101,
+      "palette_hex": [
+        "#080a10",
+        "#181e30",
+        "#28314f",
+        "#37446e",
+        "#4d5f9a",
+        "#7282b9",
+        "#9faacf",
+        "#c6cde3"
+      ],
+      "page": "https://basepaint.xyz/canvas/831",
+      "image_url": "https://basepaint.net/v3/0831.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "d80d7e4bdaf312ded37350439ff4de6ed929a3cc329f39798a0f092a4b00d087",
+      "local_image": "art/831.png"
+    },
+    {
+      "day": 836,
+      "title": "Satan’s Ice-Cream Truck",
+      "subject": "Spooky",
+      "archive_date": "2025-11-22",
+      "artists": 100,
+      "placements": 139686,
+      "minted": 101,
+      "palette_hex": [
+        "#F09D9A",
+        "#C81D87",
+        "#700B44",
+        "#D4DCF7",
+        "#718ff7",
+        "#244DE2",
+        "#152E88"
+      ],
+      "page": "https://basepaint.xyz/canvas/836",
+      "image_url": "https://basepaint.net/v3/0836.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "c1a036ef3c56b6e50524a9e6ab946bbbd6ce8e20e03c97ef4c6eb992f0e7460a",
+      "local_image": "art/836.png"
+    },
+    {
+      "day": 838,
+      "title": "Crystal Skull World Day",
+      "subject": "Spooky",
+      "archive_date": "2025-11-24",
+      "artists": 91,
+      "placements": 133769,
+      "minted": 105,
+      "palette_hex": [
+        "#4a354a",
+        "#5f5475",
+        "#7152a8",
+        "#974778",
+        "#916778",
+        "#9b60d6",
+        "#bd695e",
+        "#7187c7",
+        "#d65ca9",
+        "#88919a",
+        "#b39691",
+        "#c590cc",
+        "#74b8cf",
+        "#fd99b7",
+        "#edd7b9"
+      ],
+      "page": "https://basepaint.xyz/canvas/838",
+      "image_url": "https://basepaint.net/v3/0838.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "6613ece6c027d880c2f4e968d1f88ed99785fb9ca599095d6b284d41967fe6c3",
+      "local_image": "art/838.png"
+    },
+    {
+      "day": 840,
+      "title": "Winter stamp collection",
+      "subject": "Retro & Vintage",
+      "archive_date": "2025-11-26",
+      "artists": 108,
+      "placements": 158932,
+      "minted": 98,
+      "palette_hex": [
+        "#0d2357",
+        "#007080",
+        "#00d6ba",
+        "#fffad6",
+        "#fdaac6",
+        "#ff569c",
+        "#ad0b42"
+      ],
+      "page": "https://basepaint.xyz/canvas/840",
+      "image_url": "https://basepaint.net/v3/0840.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "f8d6aa2655922be617d8b0ce7920c9c52d8351d3e62400f93b530dcf71b35459",
+      "local_image": "art/840.png"
+    },
+    {
+      "day": 845,
+      "title": "Milk Caps",
+      "subject": "Retro & Vintage",
+      "archive_date": "2025-12-01",
+      "artists": 98,
+      "placements": 155170,
+      "minted": 103,
+      "palette_hex": [
+        "#1d2b21",
+        "#3d315d",
+        "#774126",
+        "#4a7383",
+        "#bb863c",
+        "#d2bdbd"
+      ],
+      "page": "https://basepaint.xyz/canvas/845",
+      "image_url": "https://basepaint.net/v3/0845.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "7697afd8558c53c296f929dff86a2837266db8e39536a277e567e4ae09a0eac6",
+      "local_image": "art/845.png"
+    },
+    {
+      "day": 853,
+      "title": "Doomsday",
+      "subject": "Spooky",
+      "archive_date": "2025-12-09",
+      "artists": 96,
+      "placements": 138736,
+      "minted": 103,
+      "palette_hex": [
+        "#371a47",
+        "#602547",
+        "#923a47",
+        "#ac5043",
+        "#c36d44",
+        "#e39454",
+        "#e7b06c",
+        "#f7ecae"
+      ],
+      "page": "https://basepaint.xyz/canvas/853",
+      "image_url": "https://basepaint.net/v3/0853.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "4b9c8b5eb739c8912b514327d70cb26286d59009c8b71da3651b713a177ac876",
+      "local_image": "art/853.png"
+    },
+    {
+      "day": 870,
+      "title": "Christmas Monsters",
+      "subject": "Spooky",
+      "archive_date": "2025-12-26",
+      "artists": 96,
+      "placements": 160009,
+      "minted": 94,
+      "palette_hex": [
+        "#24171b",
+        "#5d453e",
+        "#907c68",
+        "#495435",
+        "#8a8e48",
+        "#debf89",
+        "#a4653e",
+        "#902e29"
+      ],
+      "page": "https://basepaint.xyz/canvas/870",
+      "image_url": "https://basepaint.net/v3/0870.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "af3f506cd41510725f31038e624015418c5ab1136a58543969c21477207b12c9",
+      "local_image": "art/870.png"
+    },
+    {
+      "day": 873,
+      "title": "Bobbleheads",
+      "subject": "Retro & Vintage",
+      "archive_date": "2025-12-29",
+      "artists": 88,
+      "placements": 152310,
+      "minted": 94,
+      "palette_hex": [
+        "#ead7ae",
+        "#c0bb9d",
+        "#9c9178",
+        "#3c412a",
+        "#191f10",
+        "#b86a6f",
+        "#9a5126"
+      ],
+      "page": "https://basepaint.xyz/canvas/873",
+      "image_url": "https://basepaint.net/v3/0873.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "1693c2800e22075973cc4768daa948d6d4250a551ae16a94b85161bec74502ec",
+      "local_image": "art/873.png"
+    },
+    {
+      "day": 878,
+      "title": "VHS as a Living Object",
+      "subject": "Retro & Vintage",
+      "archive_date": "2026-01-03",
+      "artists": 84,
+      "placements": 132063,
+      "minted": 102,
+      "palette_hex": [
+        "#dbdbdd",
+        "#9c8e8e",
+        "#524ba3",
+        "#1f1e23",
+        "#6a9254",
+        "#dcac6c",
+        "#e55656",
+        "#73493c"
+      ],
+      "page": "https://basepaint.xyz/canvas/878",
+      "image_url": "https://basepaint.net/v3/0878.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "0b39ba7a3b9a84cdd709db1863a747bdaf8a0c669b7d6946a9bb35d7ec44db5b",
+      "local_image": "art/878.png"
+    },
+    {
+      "day": 884,
+      "title": "Don't look under the bed",
+      "subject": "Spooky",
+      "archive_date": "2026-01-09",
+      "artists": 75,
+      "placements": 126130,
+      "minted": 97,
+      "palette_hex": [
+        "#30303b",
+        "#6b6b88"
+      ],
+      "page": "https://basepaint.xyz/canvas/884",
+      "image_url": "https://basepaint.net/v3/0884.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "78f3526987dadd254e30743c5d6f5014db595fb7109d433e264a4c8ad25e9023",
+      "local_image": "art/884.png"
+    },
+    {
+      "day": 886,
+      "title": "Refrigerator Magnets",
+      "subject": "Retro & Vintage",
+      "archive_date": "2026-01-11",
+      "artists": 73,
+      "placements": 124517,
+      "minted": 96,
+      "palette_hex": [
+        "#49e7ec",
+        "#3368dc",
+        "#2b0f54",
+        "#ab1f65",
+        "#ff4f69",
+        "#ff8142",
+        "#ffda45",
+        "#fff7f8"
+      ],
+      "page": "https://basepaint.xyz/canvas/886",
+      "image_url": "https://basepaint.net/v3/0886.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "ccb7256fc4b83e693fff3c23ef126cc3802cd30aae190f1982f0a3927f7bf503",
+      "local_image": "art/886.png"
+    },
+    {
+      "day": 888,
+      "title": "Infinity",
+      "subject": "Retro & Vintage",
+      "archive_date": "2026-01-13",
+      "artists": 70,
+      "placements": 122640,
+      "minted": 117,
+      "palette_hex": [
+        "#111323",
+        "#374566",
+        "#50785d",
+        "#8497b3",
+        "#e8dcd8",
+        "#cfb463",
+        "#b35447",
+        "#692e4b"
+      ],
+      "page": "https://basepaint.xyz/canvas/888",
+      "image_url": "https://basepaint.net/v3/0888.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "9a5a1688695663f8368e6f4b02deb30f73f6974a81b33313f0dae20c15a4f8c4",
+      "local_image": "art/888.png"
+    },
+    {
+      "day": 891,
+      "title": "Milk Carton Campaign",
+      "subject": "Retro & Vintage",
+      "archive_date": "2026-01-16",
+      "artists": 77,
+      "placements": 137270,
+      "minted": 95,
+      "palette_hex": [
+        "#773344",
+        "#3a445d",
+        "#5e5768",
+        "#928779",
+        "#d4d2a5",
+        "#fcdebe"
+      ],
+      "page": "https://basepaint.xyz/canvas/891",
+      "image_url": "https://basepaint.net/v3/0891.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "5ec671f4b5e099dc66bf90bd2ccbb10114d18739ac79eefd8870a081d5477a80",
+      "local_image": "art/891.png"
+    },
+    {
+      "day": 892,
+      "title": "Paranormal Possession",
+      "subject": "Spooky",
+      "archive_date": "2026-01-17",
+      "artists": 74,
+      "placements": 125849,
+      "minted": 98,
+      "palette_hex": [
+        "#1a120b",
+        "#2e251e",
+        "#42392f",
+        "#695f4f",
+        "#8f8572",
+        "#b5ac96",
+        "#dbd3ba",
+        "#f2ebd3"
+      ],
+      "page": "https://basepaint.xyz/canvas/892",
+      "image_url": "https://basepaint.net/v3/0892.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "ed8a89b9fe04dcd768b1346c00d330a0f8900d829c0ccebbc97922290b6721a6",
+      "local_image": "art/892.png"
+    },
+    {
+      "day": 907,
+      "title": "Dark Romance",
+      "subject": "Spooky",
+      "archive_date": "2026-02-01",
+      "artists": 89,
+      "placements": 130183,
+      "minted": 101,
+      "palette_hex": [
+        "#23001f",
+        "#3d0036",
+        "#65005a",
+        "#8f2b8a",
+        "#c13ac1",
+        "#ff7af0",
+        "#ffd6fb"
+      ],
+      "page": "https://basepaint.xyz/canvas/907",
+      "image_url": "https://basepaint.net/v3/0907.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "b14c6ff7f96d7edcb5997580aeb4878b928a3c951e6e6d92d3d2244b540f7fd9",
+      "local_image": "art/907.png"
+    },
+    {
+      "day": 913,
+      "title": "Atari Cartridges",
+      "subject": "Retro & Vintage",
+      "archive_date": "2026-02-07",
+      "artists": 83,
+      "placements": 152466,
+      "minted": 101,
+      "palette_hex": [
+        "#141013",
+        "#580909",
+        "#910c5c",
+        "#7c34ad",
+        "#537cda",
+        "#27d5b2",
+        "#54f044",
+        "#eeda28"
+      ],
+      "page": "https://basepaint.xyz/canvas/913",
+      "image_url": "https://basepaint.net/v3/0913.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "2d9c237a39cc2edb60693bc368b8703ab0901dd6fe3ce01e0c332fe82ac1028f",
+      "local_image": "art/913.png"
+    },
+    {
+      "day": 919,
+      "title": "Bizarre X-rays",
+      "subject": "Spooky",
+      "archive_date": "2026-02-13",
+      "artists": 82,
+      "placements": 135742,
+      "minted": 85,
+      "palette_hex": [
+        "#001c40",
+        "#1e2a5f",
+        "#235662",
+        "#5464cf",
+        "#cb8bf0",
+        "#75d7da",
+        "#9effb8"
+      ],
+      "page": "https://basepaint.xyz/canvas/919",
+      "image_url": "https://basepaint.net/v3/0919.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "de7b8ef24ec388065c4a4407910a38ab5ad7d3b728e2cb4dc1e0d29c2731034f",
+      "local_image": "art/919.png"
+    },
+    {
+      "day": 923,
+      "title": "Bad Luck",
+      "subject": "Spooky",
+      "archive_date": "2026-02-17",
+      "artists": 89,
+      "placements": 136526,
+      "minted": 89,
+      "palette_hex": [
+        "#000000",
+        "#402e20",
+        "#815b3f",
+        "#ffb77d",
+        "#ff5900",
+        "#892d00"
+      ],
+      "page": "https://basepaint.xyz/canvas/923",
+      "image_url": "https://basepaint.net/v3/0923.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "1331c36825bb99d91ce338875a86ab316e6a64241826a9f7ddbfbab16d03061e",
+      "local_image": "art/923.png"
+    },
+    {
+      "day": 925,
+      "title": "Small screen lots of buttons PC",
+      "subject": "Retro & Vintage",
+      "archive_date": "2026-02-19",
+      "artists": 90,
+      "placements": 140240,
+      "minted": 87,
+      "palette_hex": [
+        "#37364e",
+        "#355d69",
+        "#6aae9d",
+        "#b9d4b4",
+        "#f4e9d4",
+        "#d0baa9",
+        "#9e8e91",
+        "#5b4a68"
+      ],
+      "page": "https://basepaint.xyz/canvas/925",
+      "image_url": "https://basepaint.net/v3/0925.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "133f44daf6f45aa684562ef0e28109330e2a7e7e58c0e37b76e8621db2605bbb",
+      "local_image": "art/925.png"
+    },
+    {
+      "day": 933,
+      "title": "PixelMad TV",
+      "subject": "Retro & Vintage",
+      "archive_date": "2026-02-27",
+      "artists": 84,
+      "placements": 142525,
+      "minted": 108,
+      "palette_hex": [
+        "#414141",
+        "#8d8d8d",
+        "#bfbfbf",
+        "#f6f6f6",
+        "#dd4274",
+        "#db7497",
+        "#1db37b",
+        "#70e6ae",
+        "#4c96d7",
+        "#a5d2f3",
+        "#bf2faf",
+        "#df7cd3",
+        "#cbae25",
+        "#faf8ac",
+        "#41bcbc",
+        "#5fe4e4"
+      ],
+      "page": "https://basepaint.xyz/canvas/933",
+      "image_url": "https://basepaint.net/v3/0933.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "cc989596e98256ec0c06b1f09ede4a2577ea54a89db57c5491ba4fdaa9a0146a",
+      "local_image": "art/933.png"
+    },
+    {
+      "day": 944,
+      "title": "Spiritualist Session",
+      "subject": "Spooky",
+      "archive_date": "2026-03-10",
+      "artists": 72,
+      "placements": 137478,
+      "minted": 87,
+      "palette_hex": [
+        "#1e0721",
+        "#23132d",
+        "#26203a",
+        "#30324d",
+        "#444a65",
+        "#5d687c",
+        "#7c8893",
+        "#9ba9ab"
+      ],
+      "page": "https://basepaint.xyz/canvas/944",
+      "image_url": "https://basepaint.net/v3/0944.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "76986381e2456ed2b3880a7a42e423103193c6bc4b6a3d3bf83d67fc916528fc",
+      "local_image": "art/944.png"
+    },
+    {
+      "day": 948,
+      "title": "Vintage Cell Phones",
+      "subject": "Retro & Vintage",
+      "archive_date": "2026-03-14",
+      "artists": 67,
+      "placements": 137814,
+      "minted": 83,
+      "palette_hex": [
+        "#6f4143",
+        "#a46a66",
+        "#3b392a",
+        "#655d4a",
+        "#a4825d",
+        "#d6baa5"
+      ],
+      "page": "https://basepaint.xyz/canvas/948",
+      "image_url": "https://basepaint.net/v3/0948.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "0f9bc9fb8f4dd9d812a3c91ea00111bdff2ff2b551971218301759191e813bab",
+      "local_image": "art/948.png"
+    },
+    {
+      "day": 952,
+      "title": "Japanese Gachapon",
+      "subject": "Retro & Vintage",
+      "archive_date": "2026-03-18",
+      "artists": 63,
+      "placements": 127176,
+      "minted": 105,
+      "palette_hex": [
+        "#1f1714",
+        "#343943",
+        "#4e5a6d",
+        "#5d8da2",
+        "#89baab",
+        "#b8cfb9",
+        "#839c77",
+        "#727546",
+        "#383f38",
+        "#704b63",
+        "#a66470",
+        "#b8948e",
+        "#c8bfbf",
+        "#e1e6ea",
+        "#a48db6",
+        "#785a96"
+      ],
+      "page": "https://basepaint.xyz/canvas/952",
+      "image_url": "https://basepaint.net/v3/0952.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "89c40b1857ed651e5c177ea90bd061ffa84f5d45bb45ddc6aa8a812d5c82df9d",
+      "local_image": "art/952.png"
+    },
+    {
+      "day": 953,
+      "title": "Moonlight Monster Meeting",
+      "subject": "Spooky",
+      "archive_date": "2026-03-19",
+      "artists": 63,
+      "placements": 121223,
+      "minted": 82,
+      "palette_hex": [
+        "#262536",
+        "#3a3e71",
+        "#5c5cc2",
+        "#8361ff",
+        "#b588ff",
+        "#e9c4ff",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/953",
+      "image_url": "https://basepaint.net/v3/0953.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "e07dec88fdfca4c35257f00be3ca59ee68d22c21d68a1ca79432ee68688aec67",
+      "local_image": "art/953.png"
+    },
+    {
+      "day": 970,
+      "title": "Clocks on the Wall",
+      "subject": "Retro & Vintage",
+      "archive_date": "2026-04-05",
+      "artists": 69,
+      "placements": 131022,
+      "minted": 88,
+      "palette_hex": [
+        "#1a1417",
+        "#67413a",
+        "#af4b3b",
+        "#c18549",
+        "#d9cbae",
+        "#8db35e",
+        "#7c8381",
+        "#384d64"
+      ],
+      "page": "https://basepaint.xyz/canvas/970",
+      "image_url": "https://basepaint.net/v3/0970.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "73afc41a5b619e43a45a8fbbd3b9e27fcbc643d12b805aa7a8612468da0c1c8f",
+      "local_image": "art/970.png"
+    },
+    {
+      "day": 974,
+      "title": "Apertures in the Gloom",
+      "subject": "Spooky",
+      "archive_date": "2026-04-09",
+      "artists": 71,
+      "placements": 123741,
+      "minted": 76,
+      "palette_hex": [
+        "#020408",
+        "#131934",
+        "#26265e",
+        "#4a3d85",
+        "#7557a8"
+      ],
+      "page": "https://basepaint.xyz/canvas/974",
+      "image_url": "https://basepaint.net/v3/0974.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "dbec9d0c6d1b51e5068a2a1ff21672ea8a250fb326f4678ddf2564f61ff9736c",
+      "local_image": "art/974.png"
+    },
+    {
+      "day": 978,
+      "title": "The Skull Bouquet",
+      "subject": "Spooky",
+      "archive_date": "2026-04-13",
+      "artists": 72,
+      "placements": 138443,
+      "minted": 91,
+      "palette_hex": [
+        "#000000",
+        "#000e6c",
+        "#008080",
+        "#76afdd",
+        "#c5643d",
+        "#f0cf52",
+        "#c0c0c0",
+        "#fcfeff"
+      ],
+      "page": "https://basepaint.xyz/canvas/978",
+      "image_url": "https://basepaint.net/v3/0978.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "9e5c564d5459e8ac7fa7e3a3e10db1865e2528716aff90f6fe20306b2ac76dfb",
+      "local_image": "art/978.png"
+    },
+    {
+      "day": 985,
+      "title": "Soda Poster",
+      "subject": "Retro & Vintage",
+      "archive_date": "2026-04-20",
+      "artists": 74,
+      "placements": 120499,
+      "minted": 94,
+      "palette_hex": [
+        "#fe00ae",
+        "#c1fe1a"
+      ],
+      "page": "https://basepaint.xyz/canvas/985",
+      "image_url": "https://basepaint.net/v3/0985.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "1ab48322686d3314e1d7f583585ef0c2d7a5a1e524bd6904a80e158f56240c57",
+      "local_image": "art/985.png"
+    },
+    {
+      "day": 992,
+      "title": "Error City",
+      "subject": "Retro & Vintage",
+      "archive_date": "2026-04-27",
+      "artists": 78,
+      "placements": 130357,
+      "minted": 89,
+      "palette_hex": [
+        "#5e5768",
+        "#3a445d",
+        "#773344",
+        "#928779",
+        "#d4d2a5",
+        "#fcdebe"
+      ],
+      "page": "https://basepaint.xyz/canvas/992",
+      "image_url": "https://basepaint.net/v3/0992.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "167c7071eec25a928e2d060a2c91a87dead64965fc376eb277193f2be791f95e",
+      "local_image": "art/992.png"
+    },
+    {
+      "day": 994,
+      "title": "Dante's Inferno: The Movie!",
+      "subject": "Spooky",
+      "archive_date": "2026-04-29",
+      "artists": 77,
+      "placements": 131559,
+      "minted": 86,
+      "palette_hex": [
+        "#1a1016",
+        "#f6dbba",
+        "#db604c",
+        "#b13353",
+        "#5e2052",
+        "#74c99e",
+        "#317c87",
+        "#271854"
+      ],
+      "page": "https://basepaint.xyz/canvas/994",
+      "image_url": "https://basepaint.net/v3/0994.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "71b64aadb57fde78e298c7cc441f2da6722fd52a9046b594bb4d8a53d8be7c57",
+      "local_image": "art/994.png"
+    },
+    {
+      "day": 1002,
+      "title": "Your First Screenshot",
+      "subject": "Retro & Vintage",
+      "archive_date": "2026-05-07",
+      "artists": 80,
+      "placements": 174572,
+      "minted": 79,
+      "palette_hex": [
+        "#ffe9d2",
+        "#fea25a",
+        "#815e6f",
+        "#1e344b"
+      ],
+      "page": "https://basepaint.xyz/canvas/1002",
+      "image_url": "https://basepaint.net/v3/1002.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "2487aa1cfc8bd9adca578231df02a98b7d25ef3860547fc0adbb24d448badb2f",
+      "local_image": "art/1002.png"
+    },
+    {
+      "day": 1013,
+      "title": "Heads and Pipes",
+      "subject": "Spooky",
+      "archive_date": "2026-05-18",
+      "artists": 72,
+      "placements": 129457,
+      "minted": 75,
+      "palette_hex": [
+        "#1c0f10",
+        "#331107",
+        "#462600",
+        "#29342e",
+        "#862102",
+        "#6f460e",
+        "#5e605f",
+        "#6d7e74",
+        "#ca703e",
+        "#fb8b41",
+        "#a2b2a8",
+        "#ffb766",
+        "#d2d5c6",
+        "#ffda83"
+      ],
+      "page": "https://basepaint.xyz/canvas/1013",
+      "image_url": "https://basepaint.net/v3/1013.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "ce56ec4e3e8073087f09d98ea8f53b48d15106912df5b2751a5d4c7f419049fe",
+      "local_image": "art/1013.png"
+    },
+    {
+      "day": 1016,
+      "title": "Bubblegum Trading Cards",
+      "subject": "Retro & Vintage",
+      "archive_date": "2026-05-21",
+      "artists": 77,
+      "placements": 146719,
+      "minted": 79,
+      "palette_hex": [
+        "#0a0726",
+        "#442d7d",
+        "#6642b8",
+        "#2f833f",
+        "#8d41a0",
+        "#cd407f",
+        "#3ba353",
+        "#d86db6",
+        "#c8993e",
+        "#6acce8",
+        "#d2d164",
+        "#f0c5f1"
+      ],
+      "page": "https://basepaint.xyz/canvas/1016",
+      "image_url": "https://basepaint.net/v3/1016.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "879eea74637bc528cd76d3a38e76c0e6de66ae985d0101fbb7a7184c5266c58f",
+      "local_image": "art/1016.png"
+    },
+    {
+      "day": 1034,
+      "title": "Dark Room Photo Board",
+      "subject": "Retro & Vintage",
+      "archive_date": "2026-06-08",
+      "artists": 83,
+      "placements": 126042,
+      "minted": 73,
+      "palette_hex": [
+        "#760f42",
+        "#450f42",
+        "#ad1544",
+        "#d22247",
+        "#f8414e",
+        "#ff868d",
+        "#ffb2b6",
+        "#ffdcde"
+      ],
+      "page": "https://basepaint.xyz/canvas/1034",
+      "image_url": "https://basepaint.net/v3/1034.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "80457ed01003a2d29f62f74b02cbb8dd18452a98c7b5bda9abc752d3a2bd072e",
+      "local_image": "art/1034.png"
+    },
+    {
+      "day": 1041,
+      "title": "Internet Archive",
+      "subject": "Retro & Vintage",
+      "archive_date": "2026-06-15",
+      "artists": 75,
+      "placements": 140169,
+      "minted": 81,
+      "palette_hex": [
+        "#50a292",
+        "#5fb24c",
+        "#346ab7",
+        "#163b9f",
+        "#ec6f6e",
+        "#fef98a",
+        "#feffff",
+        "#d8dad7",
+        "#a5aeb1",
+        "#24363b",
+        "#020907"
+      ],
+      "page": "https://basepaint.xyz/canvas/1041",
+      "image_url": "https://basepaint.net/v3/1041.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "cc349ba2fe896579fd447a164970c9d57ba516b9335d5d9bf61bd1d4ea3260ad",
+      "local_image": "art/1041.png"
+    },
+    {
+      "day": 1051,
+      "title": "The Bones of the Forest",
+      "subject": "Spooky",
+      "archive_date": "2026-06-25",
+      "artists": 74,
+      "placements": 131135,
+      "minted": 90,
+      "palette_hex": [
+        "#141a0d",
+        "#4b2d28",
+        "#744e65",
+        "#7f7397",
+        "#8ab0d8",
+        "#aad8f7",
+        "#daedfe",
+        "#f2f9ff"
+      ],
+      "page": "https://basepaint.xyz/canvas/1051",
+      "image_url": "https://basepaint.net/v3/1051.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "5a341ae25247a627f540b6b82202a08793ff700a51519c688f13f155f4a31160",
+      "local_image": "art/1051.png"
+    },
+    {
+      "day": 1059,
+      "title": "Kawaii Stamps",
+      "subject": "Retro & Vintage",
+      "archive_date": "2026-07-03",
+      "artists": 72,
+      "placements": 147249,
+      "minted": 76,
+      "palette_hex": [
+        "#412e6a",
+        "#c47ab4",
+        "#ebd174",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/1059",
+      "image_url": "https://basepaint.net/v3/1059.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "ed4cbfe8264ae06dc00a9c2516585da54cec92ad198a718c5dc1f0251f834abd",
+      "local_image": "art/1059.png"
+    },
+    {
+      "day": 1070,
+      "title": "Cursed Symbiosis",
+      "subject": "Spooky",
+      "archive_date": "2026-07-14",
+      "artists": 76,
+      "placements": 140971,
+      "minted": 74,
+      "palette_hex": [
+        "#040c06",
+        "#112318",
+        "#1e3a29",
+        "#305d42",
+        "#4d8061",
+        "#89a257",
+        "#bedc7f",
+        "#eeffcc"
+      ],
+      "page": "https://basepaint.xyz/canvas/1070",
+      "image_url": "https://basepaint.net/v3/1070.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "a8f2811e61d30e8afbd5024f448aadad30f53778e0b09e8bfca79fe2ebcf6525",
+      "local_image": "art/1070.png"
+    },
+    {
+      "day": 1071,
+      "title": "4 Horsemen of the Apocalypse",
+      "subject": "Spooky",
+      "archive_date": "2026-07-15",
+      "artists": 72,
+      "placements": 131958,
+      "minted": 69,
+      "palette_hex": [
+        "#0c061b",
+        "#17225c",
+        "#3a2c75",
+        "#93238b",
+        "#ca1750",
+        "#f94d15",
+        "#fe981e"
+      ],
+      "page": "https://basepaint.xyz/canvas/1071",
+      "image_url": "https://basepaint.net/v3/1071.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "b312c84d9845347b0d96d10bd4e8bd5b7fe8500b4b858427ac10ec4229f4ed8b",
+      "local_image": "art/1071.png"
+    },
+    {
+      "day": 1074,
+      "title": "Ghost Tower",
+      "subject": "Spooky",
+      "archive_date": "2026-07-18",
+      "artists": 70,
+      "placements": 136017,
+      "minted": 70,
+      "palette_hex": [
+        "#000000",
+        "#4f3676",
+        "#8660af",
+        "#c694d9",
+        "#efddee"
+      ],
+      "page": "https://basepaint.xyz/canvas/1074",
+      "image_url": "https://basepaint.net/v3/1074.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "6fd89a0e4f929b87d79b2166aa3f11c8a94ed9b7e549a00ea4f4a52c873ea89a",
+      "local_image": "art/1074.png"
+    },
+    {
+      "day": 1079,
+      "title": "Skull Riders",
+      "subject": "Spooky",
+      "archive_date": "2026-07-23",
+      "artists": 69,
+      "placements": 123849,
+      "minted": 71,
+      "palette_hex": [
+        "#e8d6c0",
+        "#92938d",
+        "#a1281c",
+        "#000000"
+      ],
+      "page": "https://basepaint.xyz/canvas/1079",
+      "image_url": "https://basepaint.net/v3/1079.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "ddfca4b07cdf36182014daf33338de066b7674a585784b91400864a78a2b6532",
+      "local_image": "art/1079.png"
+    },
+    {
+      "day": 1085,
+      "title": "Milk Poster",
+      "subject": "Retro & Vintage",
+      "archive_date": "2026-07-29",
+      "artists": 79,
+      "placements": 142935,
+      "minted": 70,
+      "palette_hex": [
+        "#09091a",
+        "#442a8c",
+        "#3274a2",
+        "#a8bf4c",
+        "#f4f5e9"
+      ],
+      "page": "https://basepaint.xyz/canvas/1085",
+      "image_url": "https://basepaint.net/v3/1085.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "2415993c9104c3d003e42d6a87191b27edbc7b41440fdea8bdcafe4312bbc016",
+      "local_image": "art/1085.png"
+    },
+    {
+      "day": 1093,
+      "title": "21C Collage",
+      "subject": "Retro & Vintage",
+      "archive_date": "2026-08-06",
+      "artists": 66,
+      "placements": 137495,
+      "minted": 62,
+      "palette_hex": [
+        "#3c42c4",
+        "#6e51c8",
+        "#a065cd",
+        "#ce79d2",
+        "#d68fb8",
+        "#dda2a3",
+        "#eac4ae",
+        "#f4dfbe"
+      ],
+      "page": "https://basepaint.xyz/canvas/1093",
+      "image_url": "https://basepaint.net/v3/1093.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "c77a9c5e3e37237c0f770cc043c846fd9dd5d4b2a0d121abfd1053cef64dc554",
+      "local_image": "art/1093.png"
+    },
+    {
+      "day": 1105,
+      "title": "Vampire Town",
+      "subject": "Spooky",
+      "archive_date": "2026-08-18",
+      "artists": 62,
+      "placements": 113622,
+      "minted": 59,
+      "palette_hex": [
+        "#000000",
+        "#550000",
+        "#a40000",
+        "#ef0000"
+      ],
+      "page": "https://basepaint.xyz/canvas/1105",
+      "image_url": "https://basepaint.net/v3/1105.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "f1d1810125e349e0829bb8c03dbda8f8d6c3575ea3034060ffccfc3a307bc7a6",
+      "local_image": "art/1105.png"
+    },
+    {
+      "day": 1108,
+      "title": "eyerise",
+      "subject": "Spooky",
+      "archive_date": "2026-08-21",
+      "artists": 74,
+      "placements": 125767,
+      "minted": 64,
+      "palette_hex": [
+        "#7900c9",
+        "#dd42f5",
+        "#8f9eff",
+        "#b5fdff",
+        "#53db8a"
+      ],
+      "page": "https://basepaint.xyz/canvas/1108",
+      "image_url": "https://basepaint.net/v3/1108.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "3c7c1538548f07ca15737dfbab8dd4cf52946ea2a7dd73293eea7aeffbce4296",
+      "local_image": "art/1108.png"
+    },
+    {
+      "day": 1122,
+      "title": "Anomalies in Triplicate",
+      "subject": "Spooky",
+      "archive_date": "2026-09-04",
+      "artists": 65,
+      "placements": 140883,
+      "minted": 62,
+      "palette_hex": [
+        "#080a0b",
+        "#2d1e22",
+        "#6d3a44",
+        "#d56128",
+        "#e59f64",
+        "#f8e277",
+        "#26827c",
+        "#0b3a46"
+      ],
+      "page": "https://basepaint.xyz/canvas/1122",
+      "image_url": "https://basepaint.net/v3/1122.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "7eb9b8fa45c61cc44fd21413b5328c507efceec973282848bcc92a3415d3ea7e",
+      "local_image": "art/1122.png"
+    },
+    {
+      "day": 1129,
+      "title": "TV Heads",
+      "subject": "Retro & Vintage",
+      "archive_date": "2026-09-11",
+      "artists": 64,
+      "placements": 141390,
+      "minted": 63,
+      "palette_hex": [
+        "#181923",
+        "#292d41",
+        "#38405d",
+        "#4c546d",
+        "#6f687a",
+        "#8b7983",
+        "#a58d89",
+        "#b59e90"
+      ],
+      "page": "https://basepaint.xyz/canvas/1129",
+      "image_url": "https://basepaint.net/v3/1129.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "8ff9ea9978e2d5dc744607a2e0fca18a18a14c103e6a0c1ce6587cb94c938efa",
+      "local_image": "art/1129.png"
+    },
+    {
+      "day": 1130,
+      "title": "The Feline Exorcism",
+      "subject": "Spooky",
+      "archive_date": "2026-09-12",
+      "artists": 69,
+      "placements": 134228,
+      "minted": 62,
+      "palette_hex": [
+        "#0d101b",
+        "#281a2d",
+        "#6b2341",
+        "#af2747",
+        "#ee243d"
+      ],
+      "page": "https://basepaint.xyz/canvas/1130",
+      "image_url": "https://basepaint.net/v3/1130.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "f10a1867255923ce40cfe5fbbe19de14416e3e07754c4d5b394a895dfcd6d664",
+      "local_image": "art/1130.png"
+    },
+    {
+      "day": 1152,
+      "title": "1980s Desktop Computer",
+      "subject": "Retro & Vintage",
+      "archive_date": "2026-10-04",
+      "artists": 76,
+      "placements": 134471,
+      "minted": 74,
+      "palette_hex": [
+        "#17191b",
+        "#292d2f",
+        "#41484a",
+        "#62696a",
+        "#888b82",
+        "#b1ad98",
+        "#d1c6a6",
+        "#e3d7b7",
+        "#b96850",
+        "#97423c",
+        "#6b3031",
+        "#456263",
+        "#31505b",
+        "#233c4a",
+        "#cdb189",
+        "#795839"
+      ],
+      "page": "https://basepaint.xyz/canvas/1152",
+      "image_url": "https://basepaint.net/v3/1152.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "187874d4807b6a4fa699a1bc3ca0577e79aa1241a84aae2fe44a2c07d446b3f6",
+      "local_image": "art/1152.png"
+    },
+    {
+      "day": 1161,
+      "title": "The Day Color Came to TV",
+      "subject": "Retro & Vintage",
+      "archive_date": "2026-10-13",
+      "artists": 74,
+      "placements": 131176,
+      "minted": 53,
+      "palette_hex": [
+        "#2e3440",
+        "#3b4252",
+        "#434c5e",
+        "#4c566a",
+        "#d8dee9",
+        "#e5e9f0",
+        "#eceff4",
+        "#8fbcbb",
+        "#88c0d0",
+        "#81a1c1",
+        "#5e81ac",
+        "#bf616a",
+        "#d08770",
+        "#ebcb8b",
+        "#a3be8c",
+        "#b48ead"
+      ],
+      "page": "https://basepaint.xyz/canvas/1161",
+      "image_url": "https://basepaint.net/v3/1161.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "50e76bd45619eb458ed8359a154ae1f89a4e0dda52fd87b0f5364b8aed2796a5",
+      "local_image": "art/1161.png"
+    },
+    {
+      "day": 1162,
+      "title": "Macabre Handcraft",
+      "subject": "Spooky",
+      "archive_date": "2026-10-14",
+      "artists": 68,
+      "placements": 150169,
+      "minted": 43,
+      "palette_hex": [
+        "#171318",
+        "#291b17",
+        "#3b1d36",
+        "#583639",
+        "#59584d",
+        "#998b74",
+        "#a2a3dc"
+      ],
+      "page": "https://basepaint.xyz/canvas/1162",
+      "image_url": "https://basepaint.net/v3/1162.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "44cb518f0a89be5fee6c082b61d3bdfe9b213b7c644a2741700ac7af5598ca3d",
+      "local_image": "art/1162.png"
+    },
+    {
+      "day": 1171,
+      "title": "Grandma's Wallpaper",
+      "subject": "Retro & Vintage",
+      "archive_date": "2026-10-23",
+      "artists": 69,
+      "placements": 150481,
+      "minted": 43,
+      "palette_hex": [
+        "#111a18",
+        "#22372d",
+        "#3f5945",
+        "#728c70",
+        "#a1b89a",
+        "#a85859",
+        "#f29b9b",
+        "#fce0cd"
+      ],
+      "page": "https://basepaint.xyz/canvas/1171",
+      "image_url": "https://basepaint.net/v3/1171.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "bd565f9b1af50d61a7c470c076ca26b867ab3c54bd9965bc8b50c9f14b88024c",
+      "local_image": "art/1171.png"
+    },
+    {
+      "day": 1173,
+      "title": "THE OSSEN",
+      "subject": "Spooky",
+      "archive_date": "2026-10-25",
+      "artists": 60,
+      "placements": 133722,
+      "minted": 40,
+      "palette_hex": [
+        "#080d12",
+        "#13212b",
+        "#203545",
+        "#355368",
+        "#598296",
+        "#92c0cb",
+        "#d6f0f2",
+        "#473228",
+        "#966e5a"
+      ],
+      "page": "https://basepaint.xyz/canvas/1173",
+      "image_url": "https://basepaint.net/v3/1173.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "f5f03d3351dc8fa8882d68bbd7cad95549b37f58259b40d9da67aa25e5858d27",
+      "local_image": "art/1173.png"
+    },
+    {
+      "day": 1179,
+      "title": "Trick or Treat II: The Sweets",
+      "subject": "Spooky",
+      "archive_date": "2026-10-31",
+      "artists": 67,
+      "placements": 141335,
+      "minted": 43,
+      "palette_hex": [
+        "#f8bc74",
+        "#ee9048",
+        "#c8622e",
+        "#6e2c1c",
+        "#2a1838",
+        "#7a5aa8",
+        "#a884d0",
+        "#f4ecff"
+      ],
+      "page": "https://basepaint.xyz/canvas/1179",
+      "image_url": "https://basepaint.net/v3/1179.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "5afbac00951d72c4fd199017ea7a97f2a34aef7df3d87525aa662b33181a8717",
+      "local_image": "art/1179.png"
+    },
+    {
+      "day": 1180,
+      "title": "Day of the Dead",
+      "subject": "Spooky",
+      "archive_date": "2026-11-01",
+      "artists": 68,
+      "placements": 154626,
+      "minted": 43,
+      "palette_hex": [
+        "#0a0726",
+        "#442d7d",
+        "#8245a9",
+        "#cd407f",
+        "#d86db6",
+        "#e89cc3",
+        "#f0c5f1",
+        "#6acce8",
+        "#d2d164",
+        "#c8993e",
+        "#3ba353",
+        "#2f833f"
+      ],
+      "page": "https://basepaint.xyz/canvas/1180",
+      "image_url": "https://basepaint.net/v3/1180.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "a88ae5252dc448bc47fd1076270c39b611130a39acfed42a78bb64af2c688666",
+      "local_image": "art/1180.png"
+    },
+    {
+      "day": 1192,
+      "title": "Cassette Collection",
+      "subject": "Retro & Vintage",
+      "archive_date": "2026-11-13",
+      "artists": 67,
+      "placements": 163310,
+      "minted": 38,
+      "palette_hex": [
+        "#f0f0f0",
+        "#8f9bf6",
+        "#ab4646",
+        "#161616"
+      ],
+      "page": "https://basepaint.xyz/canvas/1192",
+      "image_url": "https://basepaint.net/v3/1192.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "be311604f5b6fbb6642d4ca3d1da98374d44a950ab464c8a4892dfde53033337",
+      "local_image": "art/1192.png"
+    },
+    {
+      "day": 1195,
+      "title": "Evolution Gone Wrong",
+      "subject": "Spooky",
+      "archive_date": "2026-11-16",
+      "artists": 67,
+      "placements": 135380,
+      "minted": 38,
+      "palette_hex": [
+        "#5033db",
+        "#684dda",
+        "#261a5a",
+        "#1a1044",
+        "#f36688",
+        "#da3182",
+        "#9e316b",
+        "#bb3ad3"
+      ],
+      "page": "https://basepaint.xyz/canvas/1195",
+      "image_url": "https://basepaint.net/v3/1195.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "d9ddfbf2625e1ebbc9425686bb81f4b58a45dc19607faaa8ce7b122fbbfeb01b",
+      "local_image": "art/1195.png"
+    },
+    {
+      "day": 1197,
+      "title": "A Party in the Underworld",
+      "subject": "Spooky",
+      "archive_date": "2026-11-18",
+      "artists": 66,
+      "placements": 135474,
+      "minted": 36,
+      "palette_hex": [
+        "#573746",
+        "#703d57",
+        "#994551",
+        "#8f6f6a",
+        "#a38b87",
+        "#baa4a0"
+      ],
+      "page": "https://basepaint.xyz/canvas/1197",
+      "image_url": "https://basepaint.net/v3/1197.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "8343ba3c3592e1c038a76391c8794db22793367d7070557560945d9dd3224cd1",
+      "local_image": "art/1197.png"
+    }
+  ]
+}

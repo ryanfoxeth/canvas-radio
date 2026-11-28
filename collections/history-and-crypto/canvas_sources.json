@@ -1,0 +1,3792 @@
+{
+  "art_credit": "BasePaint and the contributing artists of each canvas",
+  "art_license": "CC0-1.0",
+  "license_source": "https://basepaint.xyz/about",
+  "metadata_verified_at": "2026-11-27T22:21:28+00:00",
+  "canvases": [
+    {
+      "day": 31,
+      "title": "Ancient Egypt",
+      "subject": "History",
+      "archive_date": "2023-09-09",
+      "artists": 661,
+      "placements": 101081,
+      "minted": 904,
+      "palette_hex": [
+        "#e6f5d8",
+        "#ade58b",
+        "#ebb153",
+        "#dc7636",
+        "#7d3734"
+      ],
+      "page": "https://basepaint.xyz/canvas/31",
+      "image_url": "https://basepaint.xyz/api/art/image?day=31&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "15873c2488f2275a2afb99c7b06ca28b8b82781278f7ff27ddd497c6eee57038",
+      "local_image": "art/31.png"
+    },
+    {
+      "day": 77,
+      "title": "Ancient Rome",
+      "subject": "History",
+      "archive_date": "2023-10-25",
+      "artists": 778,
+      "placements": 103524,
+      "minted": 355,
+      "palette_hex": [
+        "#e6ad8c",
+        "#df6b71",
+        "#b16577",
+        "#384f70"
+      ],
+      "page": "https://basepaint.xyz/canvas/77",
+      "image_url": "https://basepaint.xyz/api/art/image?day=77&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "2f65b599e595474a6ffb52d42307c6772baefd8dcb7d7f4eb35d9f8fc153144d",
+      "local_image": "art/77.png"
+    },
+    {
+      "day": 89,
+      "title": "1986 Chernobyl Nuclear Meltdown",
+      "subject": "History",
+      "archive_date": "2023-11-06",
+      "artists": 726,
+      "placements": 106922,
+      "minted": 240,
+      "palette_hex": [
+        "#ddfff7",
+        "#ffd2fc",
+        "#e980fc"
+      ],
+      "page": "https://basepaint.xyz/canvas/89",
+      "image_url": "https://basepaint.xyz/api/art/image?day=89&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "d07bea3029a78cf82b753a08e80e40fca1c4c01085c7a91f6e42aa4cec22487c",
+      "local_image": "art/89.png"
+    },
+    {
+      "day": 113,
+      "title": "Gold Rush",
+      "subject": "History",
+      "archive_date": "2023-11-30",
+      "artists": 568,
+      "placements": 87816,
+      "minted": 253,
+      "palette_hex": [
+        "#bfbdc1",
+        "#6d6a75",
+        "#37323e",
+        "#deb841",
+        "#de9e36"
+      ],
+      "page": "https://basepaint.xyz/canvas/113",
+      "image_url": "https://basepaint.net/v3/0113.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "d25617be9cb321b6809e5a3432c71e6206a98312b60095469f6cb92789d6c6ce",
+      "local_image": "art/113.png"
+    },
+    {
+      "day": 115,
+      "title": "Nuclear Testing",
+      "subject": "History",
+      "archive_date": "2023-12-02",
+      "artists": 547,
+      "placements": 89546,
+      "minted": 182,
+      "palette_hex": [
+        "#e9d500",
+        "#42f27d",
+        "#b3b3b3",
+        "#2c2c2c",
+        "#fea800",
+        "#fb4400"
+      ],
+      "page": "https://basepaint.xyz/canvas/115",
+      "image_url": "https://basepaint.net/v3/0115.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "b80e7f97c1bc5a4d83441c0e2bfc61ff2ef6388adcbc3b19fa9c1cdd0fdfdcd1",
+      "local_image": "art/115.png"
+    },
+    {
+      "day": 127,
+      "title": "Cavemen",
+      "subject": "History",
+      "archive_date": "2023-12-14",
+      "artists": 623,
+      "placements": 104272,
+      "minted": 578,
+      "palette_hex": [
+        "#e8e8e8",
+        "#bfbfbf",
+        "#564256",
+        "#fc814a"
+      ],
+      "page": "https://basepaint.xyz/canvas/127",
+      "image_url": "https://basepaint.net/v3/0127.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "271b0db47628e27e93e172651c68ba1321e9736188a96987d8824bd35fbaf7e5",
+      "local_image": "art/127.png"
+    },
+    {
+      "day": 159,
+      "title": "Saddle Up, Partner! Yee-haw🤠",
+      "subject": "History",
+      "archive_date": "2024-01-15",
+      "artists": 407,
+      "placements": 102729,
+      "minted": 281,
+      "palette_hex": [
+        "#2e1e3f",
+        "#54414e",
+        "#aa483e",
+        "#d97f6b",
+        "#f1d5b4"
+      ],
+      "page": "https://basepaint.xyz/canvas/159",
+      "image_url": "https://basepaint.net/v3/0159.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "8fe699a93d59de0bc8b0d1c4873da4de902b996b0d419a3662ad92fb7c1f3c62",
+      "local_image": "art/159.png"
+    },
+    {
+      "day": 161,
+      "title": "Napoleon",
+      "subject": "History",
+      "archive_date": "2024-01-17",
+      "artists": 407,
+      "placements": 101065,
+      "minted": 254,
+      "palette_hex": [
+        "#4a485d",
+        "#8ab3bf",
+        "#f3e4c7",
+        "#e55e65"
+      ],
+      "page": "https://basepaint.xyz/canvas/161",
+      "image_url": "https://basepaint.net/v3/0161.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "e568e71d3c392c75dab74a3ca9f21b229c904e6c2ced34f01065be8a28abdee9",
+      "local_image": "art/161.png"
+    },
+    {
+      "day": 182,
+      "title": "Electricity",
+      "subject": "History",
+      "archive_date": "2024-02-07",
+      "artists": 415,
+      "placements": 90897,
+      "minted": 251,
+      "palette_hex": [
+        "#feb912",
+        "#c39f5f",
+        "#5c6f6b",
+        "#256061"
+      ],
+      "page": "https://basepaint.xyz/canvas/182",
+      "image_url": "https://basepaint.net/v3/0182.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "39d26adc38aafe85a993aad16a298fb3056a9f77495295704918117df845bb6f",
+      "local_image": "art/182.png"
+    },
+    {
+      "day": 183,
+      "title": "Samurai",
+      "subject": "History",
+      "archive_date": "2024-02-08",
+      "artists": 386,
+      "placements": 89825,
+      "minted": 303,
+      "palette_hex": [
+        "#efa416",
+        "#f07e1d",
+        "#e31416",
+        "#740e13"
+      ],
+      "page": "https://basepaint.xyz/canvas/183",
+      "image_url": "https://basepaint.net/v3/0183.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "3e90013fb919c51677095e6f24592e9a1e54f703c0c088905089130c94147138",
+      "local_image": "art/183.png"
+    },
+    {
+      "day": 184,
+      "title": "Archaeology",
+      "subject": "History",
+      "archive_date": "2024-02-09",
+      "artists": 382,
+      "placements": 87531,
+      "minted": 252,
+      "palette_hex": [
+        "#483e34",
+        "#8a6848",
+        "#c0b58d",
+        "#d6d4b9"
+      ],
+      "page": "https://basepaint.xyz/canvas/184",
+      "image_url": "https://basepaint.net/v3/0184.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "fc74468ccf29b19345bfe24ae5dcd797acb0fde44f0e266db80c027a69eafde4",
+      "local_image": "art/184.png"
+    },
+    {
+      "day": 195,
+      "title": "Pirates",
+      "subject": "History",
+      "archive_date": "2024-02-20",
+      "artists": 450,
+      "placements": 100217,
+      "minted": 339,
+      "palette_hex": [
+        "#784d4c",
+        "#968569",
+        "#c9cdca",
+        "#77bfc4",
+        "#5aa3a7",
+        "#21464e"
+      ],
+      "page": "https://basepaint.xyz/canvas/195",
+      "image_url": "https://basepaint.net/v3/0195.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "bab8284ebc0768586ac483b972768701f56f54e4f1b56d4767ac91498f00607d",
+      "local_image": "art/195.png"
+    },
+    {
+      "day": 199,
+      "title": "Military Aviation",
+      "subject": "History",
+      "archive_date": "2024-02-24",
+      "artists": 433,
+      "placements": 96409,
+      "minted": 358,
+      "palette_hex": [
+        "#313840",
+        "#5d6c50",
+        "#a1af7b",
+        "#d9d7bd",
+        "#e8f3f9"
+      ],
+      "page": "https://basepaint.xyz/canvas/199",
+      "image_url": "https://basepaint.net/v3/0199.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "97e5b9be667412503484fe9b8a10844bec69d1160ca4eca886cb6cd30595f638",
+      "local_image": "art/199.png"
+    },
+    {
+      "day": 265,
+      "title": "Ancient Cave Paintings",
+      "subject": "History",
+      "archive_date": "2024-04-30",
+      "artists": 525,
+      "placements": 109720,
+      "minted": 435,
+      "palette_hex": [
+        "#543f45",
+        "#695c5c",
+        "#a74850",
+        "#c38469",
+        "#dfa676"
+      ],
+      "page": "https://basepaint.xyz/canvas/265",
+      "image_url": "https://basepaint.net/v3/0265.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "b13803dc95d30a69de3f0eb6dab95ec42b2127194264b52cdf93ca26937adad3",
+      "local_image": "art/265.png"
+    },
+    {
+      "day": 294,
+      "title": "Aztec Empire",
+      "subject": "History",
+      "archive_date": "2024-05-29",
+      "artists": 402,
+      "placements": 98290,
+      "minted": 369,
+      "palette_hex": [
+        "#8c372a",
+        "#393348",
+        "#205c62",
+        "#128993",
+        "#5fc5b7"
+      ],
+      "page": "https://basepaint.xyz/canvas/294",
+      "image_url": "https://basepaint.net/v3/0294.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "49a79766ec135f82cafd448533a3ca5377f8282d188376ee6ecd35e9bc1a9fd6",
+      "local_image": "art/294.png"
+    },
+    {
+      "day": 296,
+      "title": "Hieroglyphs",
+      "subject": "History",
+      "archive_date": "2024-05-31",
+      "artists": 421,
+      "placements": 99890,
+      "minted": 362,
+      "palette_hex": [
+        "#3e3030",
+        "#55453e",
+        "#785c46",
+        "#b49547",
+        "#f2d671"
+      ],
+      "page": "https://basepaint.xyz/canvas/296",
+      "image_url": "https://basepaint.net/v3/0296.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "5fa8904974f1ed3381d22ec2d5454397aa796472f2b185ea931addd39ae76d1a",
+      "local_image": "art/296.png"
+    },
+    {
+      "day": 299,
+      "title": "7 Wonders: Hanging Gardens",
+      "subject": "History",
+      "archive_date": "2024-06-03",
+      "artists": 428,
+      "placements": 100348,
+      "minted": 372,
+      "palette_hex": [
+        "#403740",
+        "#745b5a",
+        "#678c62",
+        "#b7ce7a",
+        "#fbf3b9"
+      ],
+      "page": "https://basepaint.xyz/canvas/299",
+      "image_url": "https://basepaint.net/v3/0299.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "382cb615586664935f6d189f9b6bb09d963084e1e67509c7786b92bdb86bea45",
+      "local_image": "art/299.png"
+    },
+    {
+      "day": 309,
+      "title": "Woodstock '69",
+      "subject": "History",
+      "archive_date": "2024-06-13",
+      "artists": 395,
+      "placements": 94333,
+      "minted": 279,
+      "palette_hex": [
+        "#545755",
+        "#b86f38",
+        "#d4d9bf",
+        "#72c8b6",
+        "#68abaa"
+      ],
+      "page": "https://basepaint.xyz/canvas/309",
+      "image_url": "https://basepaint.net/v3/0309.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "1c9f2f03c6b87d16d3e1479667b34d6929c89b1e35e7642db2a40a419a9ce0b3",
+      "local_image": "art/309.png"
+    },
+    {
+      "day": 313,
+      "title": "Old Maps",
+      "subject": "History",
+      "archive_date": "2024-06-17",
+      "artists": 385,
+      "placements": 102632,
+      "minted": 279,
+      "palette_hex": [
+        "#111e29",
+        "#0b353e",
+        "#2d865f",
+        "#b7bf50",
+        "#f8e5a0"
+      ],
+      "page": "https://basepaint.xyz/canvas/313",
+      "image_url": "https://basepaint.net/v3/0313.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "64668daf3c539751971e192e02cf55a3797a4f245794ec6d13c6eae0090ffd21",
+      "local_image": "art/313.png"
+    },
+    {
+      "day": 325,
+      "title": "Alphabets Of The World",
+      "subject": "History",
+      "archive_date": "2024-06-29",
+      "artists": 371,
+      "placements": 91276,
+      "minted": 221,
+      "palette_hex": [
+        "#f4e287",
+        "#95a17d",
+        "#707674",
+        "#3e4b55",
+        "#232d38"
+      ],
+      "page": "https://basepaint.xyz/canvas/325",
+      "image_url": "https://basepaint.net/v3/0325.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "a8a52e3d4b99fe205d791d7c8f9404ea820d33b480160146e284bdc5b67560e5",
+      "local_image": "art/325.png"
+    },
+    {
+      "day": 347,
+      "title": "Emperor Qin's Terracotta Army",
+      "subject": "History",
+      "archive_date": "2024-07-21",
+      "artists": 263,
+      "placements": 72460,
+      "minted": 222,
+      "palette_hex": [
+        "#3b2524",
+        "#735044",
+        "#b76b53",
+        "#e48362",
+        "#ff9f72",
+        "#ffffd5"
+      ],
+      "page": "https://basepaint.xyz/canvas/347",
+      "image_url": "https://basepaint.net/v3/0347.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "b3e375e72612cff284625404be224ada66ff6fb687e34039b77b36178b79edec",
+      "local_image": "art/347.png"
+    },
+    {
+      "day": 348,
+      "title": "Renaissance Faire",
+      "subject": "History",
+      "archive_date": "2024-07-22",
+      "artists": 308,
+      "placements": 87630,
+      "minted": 212,
+      "palette_hex": [
+        "#17225c",
+        "#3a2c75",
+        "#93238b",
+        "#ca1750",
+        "#f94d15",
+        "#fe981e"
+      ],
+      "page": "https://basepaint.xyz/canvas/348",
+      "image_url": "https://basepaint.net/v3/0348.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "e9805c09148bbd327a833e97adbf2a7c92635f53bc6d39bb0bfd7a771f3c359e",
+      "local_image": "art/348.png"
+    },
+    {
+      "day": 364,
+      "title": "Wanted posters",
+      "subject": "History",
+      "archive_date": "2024-08-07",
+      "artists": 315,
+      "placements": 87560,
+      "minted": 238,
+      "palette_hex": [
+        "#3c2b3b",
+        "#613a47",
+        "#80493a",
+        "#a77b5b",
+        "#e5ceb4"
+      ],
+      "page": "https://basepaint.xyz/canvas/364",
+      "image_url": "https://basepaint.net/v3/0364.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "30e913406e432dcfd51ee43fa4b336911f60f20da471d7fbe0f116374390acdd",
+      "local_image": "art/364.png"
+    },
+    {
+      "day": 369,
+      "title": "Bullfight",
+      "subject": "History",
+      "archive_date": "2024-08-12",
+      "artists": 318,
+      "placements": 118597,
+      "minted": 214,
+      "palette_hex": [
+        "#f6cd26",
+        "#ac6b26",
+        "#563226",
+        "#42201a",
+        "#393939",
+        "#202020"
+      ],
+      "page": "https://basepaint.xyz/canvas/369",
+      "image_url": "https://basepaint.net/v3/0369.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "09c5e670897ab74dceea3b92d587235ce677398199d991d7c4eb7372d6969640",
+      "local_image": "art/369.png"
+    },
+    {
+      "day": 372,
+      "title": "The life of nomads",
+      "subject": "History",
+      "archive_date": "2024-08-15",
+      "artists": 313,
+      "placements": 121256,
+      "minted": 260,
+      "palette_hex": [
+        "#d1b187",
+        "#c77b58",
+        "#ae5d40",
+        "#79444a",
+        "#4b3d44",
+        "#ba9158"
+      ],
+      "page": "https://basepaint.xyz/canvas/372",
+      "image_url": "https://basepaint.net/v3/0372.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "281b3558b01448506fb0dd11448f66a10cd7e8595e69ed24cd2e60a2f015cf9a",
+      "local_image": "art/372.png"
+    },
+    {
+      "day": 374,
+      "title": "Plato's Cave",
+      "subject": "History",
+      "archive_date": "2024-08-17",
+      "artists": 221,
+      "placements": 103771,
+      "minted": 239,
+      "palette_hex": [
+        "#0c0c0d",
+        "#3f3d47",
+        "#8b7d73",
+        "#cdb27b"
+      ],
+      "page": "https://basepaint.xyz/canvas/374",
+      "image_url": "https://basepaint.net/v3/0374.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "36f2698271aa07465dfc28658631373c8ac117133442680ffe5f8d373e040ac5",
+      "local_image": "art/374.png"
+    },
+    {
+      "day": 387,
+      "title": "The 1st Industrial Revolution",
+      "subject": "History",
+      "archive_date": "2024-08-30",
+      "artists": 220,
+      "placements": 109270,
+      "minted": 228,
+      "palette_hex": [
+        "#313628",
+        "#595358",
+        "#857f74",
+        "#a4ac96"
+      ],
+      "page": "https://basepaint.xyz/canvas/387",
+      "image_url": "https://basepaint.net/v3/0387.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "3b725f6ec845c92cef4d6465d7e5c1a430e672a925e697378d2121bda6a5729b",
+      "local_image": "art/387.png"
+    },
+    {
+      "day": 388,
+      "title": "Pompeii 79CE Mt Vesuvius",
+      "subject": "History",
+      "archive_date": "2024-08-31",
+      "artists": 230,
+      "placements": 108014,
+      "minted": 229,
+      "palette_hex": [
+        "#6e2727",
+        "#ae2334",
+        "#e83b3b",
+        "#fb6b1d",
+        "#f79617",
+        "#ffbb79"
+      ],
+      "page": "https://basepaint.xyz/canvas/388",
+      "image_url": "https://basepaint.net/v3/0388.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "e52281c6ccc5622a29411a73c18cc7da6e3021dcd3223005d1ddc167d9c90909",
+      "local_image": "art/388.png"
+    },
+    {
+      "day": 394,
+      "title": "Vikings!",
+      "subject": "History",
+      "archive_date": "2024-09-06",
+      "artists": 234,
+      "placements": 114431,
+      "minted": 210,
+      "palette_hex": [
+        "#173f54",
+        "#418068",
+        "#cdd9a8",
+        "#d8b92f",
+        "#a38900",
+        "#ffeb63"
+      ],
+      "page": "https://basepaint.xyz/canvas/394",
+      "image_url": "https://basepaint.net/v3/0394.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "eee07172bcfb7bbe9e4fe1f6e26687fb979506baca6e675941a77a9c5b7943d5",
+      "local_image": "art/394.png"
+    },
+    {
+      "day": 452,
+      "title": "Aztec Ruins",
+      "subject": "History",
+      "archive_date": "2024-11-03",
+      "artists": 193,
+      "placements": 126557,
+      "minted": 207,
+      "palette_hex": [
+        "#b2c379",
+        "#e5f6a9",
+        "#647f61",
+        "#3d5450"
+      ],
+      "page": "https://basepaint.xyz/canvas/452",
+      "image_url": "https://basepaint.net/v3/0452.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "9bbc8c7901d0cb615aa0de2478d0ff0ab37f22495062fba3aab6613330629055",
+      "local_image": "art/452.png"
+    },
+    {
+      "day": 457,
+      "title": "Resource Allocation In the Infinite Garden",
+      "subject": "Crypto Culture",
+      "archive_date": "2024-11-08",
+      "artists": 177,
+      "placements": 135070,
+      "minted": 559,
+      "palette_hex": [
+        "#d9ebf8",
+        "#81caff",
+        "#269cf2",
+        "#fcefc5",
+        "#ffdb68",
+        "#a7d9a0",
+        "#6bc53d",
+        "#1f3c1b",
+        "#7f3d3b",
+        "#8f614a",
+        "#2e1e25"
+      ],
+      "page": "https://basepaint.xyz/canvas/457",
+      "image_url": "https://basepaint.net/v3/0457.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "0f433895c74b8d39d6b94b9ef593bed4f462825c008c6d4ce87a9a08469c5244",
+      "local_image": "art/457.png"
+    },
+    {
+      "day": 460,
+      "title": "War of the Roses",
+      "subject": "History",
+      "archive_date": "2024-11-11",
+      "artists": 177,
+      "placements": 133306,
+      "minted": 223,
+      "palette_hex": [
+        "#ffeecc",
+        "#bc752e",
+        "#ffadc9",
+        "#fe5ba9",
+        "#b01450",
+        "#93d0d9",
+        "#509dc9",
+        "#0a375e",
+        "#131925"
+      ],
+      "page": "https://basepaint.xyz/canvas/460",
+      "image_url": "https://basepaint.net/v3/0460.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "d6a4c5231e3be7fcc2fd4b8068bf55a99390bfe39a5d5748e1f88e76793ad0fa",
+      "local_image": "art/460.png"
+    },
+    {
+      "day": 473,
+      "title": "El Dorado: The City of Gold",
+      "subject": "History",
+      "archive_date": "2024-11-24",
+      "artists": 169,
+      "placements": 118446,
+      "minted": 186,
+      "palette_hex": [
+        "#353145",
+        "#2d5f63",
+        "#487a5e",
+        "#a89958",
+        "#d3b054",
+        "#ebde7c",
+        "#f9f6d3"
+      ],
+      "page": "https://basepaint.xyz/canvas/473",
+      "image_url": "https://basepaint.net/v3/0473.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "6a6b4df244fdc55a22c52a26c5b6f495543d443884bee798475c4b7cb4c5ff29",
+      "local_image": "art/473.png"
+    },
+    {
+      "day": 478,
+      "title": "Memecoin Stamp Collection",
+      "subject": "Crypto Culture",
+      "archive_date": "2024-11-29",
+      "artists": 178,
+      "placements": 126652,
+      "minted": 211,
+      "palette_hex": [
+        "#1acdca",
+        "#d7ffff",
+        "#009b99",
+        "#f8f4b5",
+        "#faa92f",
+        "#f2721c",
+        "#fb4032",
+        "#c00007",
+        "#880000"
+      ],
+      "page": "https://basepaint.xyz/canvas/478",
+      "image_url": "https://basepaint.net/v3/0478.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "5b577faf13784075fde5885b3afc2f140856a8aac7f61629bdf0beda28771080",
+      "local_image": "art/478.png"
+    },
+    {
+      "day": 485,
+      "title": "Build-A-Chonk",
+      "subject": "Crypto Culture",
+      "archive_date": "2024-12-06",
+      "artists": 184,
+      "placements": 145006,
+      "minted": 1827,
+      "palette_hex": [
+        "#3498DB",
+        "#1B2B85",
+        "#87F4F3",
+        "#000000",
+        "#FFFFFF",
+        "#E2CCC9",
+        "#E9B872",
+        "#9C743C",
+        "#755536",
+        "#E63B2E",
+        "#E67E22",
+        "#F1F950",
+        "#82E850",
+        "#41E22B",
+        "#E945B0",
+        "#83135C"
+      ],
+      "page": "https://basepaint.xyz/canvas/485",
+      "image_url": "https://basepaint.net/v3/0485.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "d4ec3e723954d95da473c4ba593ee740f4552afbb81e49dae272e90d8d6036aa",
+      "local_image": "art/485.png"
+    },
+    {
+      "day": 486,
+      "title": "$100,000",
+      "subject": "Crypto Culture",
+      "archive_date": "2024-12-07",
+      "artists": 170,
+      "placements": 126583,
+      "minted": 275,
+      "palette_hex": [
+        "#21261d",
+        "#aa4636",
+        "#d67436",
+        "#ffa463",
+        "#ffd692",
+        "#c8ca72",
+        "#fcfda2"
+      ],
+      "page": "https://basepaint.xyz/canvas/486",
+      "image_url": "https://basepaint.net/v3/0486.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "ecd495e1c63575df95e943989b5183e4cdc655fc6f3e51a1af9a659376826b6d",
+      "local_image": "art/486.png"
+    },
+    {
+      "day": 500,
+      "title": "BasePaint Office Party",
+      "subject": "Crypto Culture",
+      "archive_date": "2024-12-21",
+      "artists": 175,
+      "placements": 132010,
+      "minted": 245,
+      "palette_hex": [
+        "#031741",
+        "#042a75",
+        "#0044e8",
+        "#3a78ff",
+        "#8c1919",
+        "#e95252",
+        "#ffaeae",
+        "#2e6413",
+        "#24a54d",
+        "#67ff97",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/500",
+      "image_url": "https://basepaint.net/v3/0500.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "d1657d3f6bff33e6b5d1f7edf0eff1478b856e2df43e63d927d08b1cc8a2d303",
+      "local_image": "art/500.png"
+    },
+    {
+      "day": 519,
+      "title": "AI Agents: Base Chain Takeover",
+      "subject": "Crypto Culture",
+      "archive_date": "2025-01-09",
+      "artists": 155,
+      "placements": 131354,
+      "minted": 162,
+      "palette_hex": [
+        "#03598e",
+        "#26aec5",
+        "#a1ffff",
+        "#cece78",
+        "#9c9d4a",
+        "#f2b233",
+        "#ffe466",
+        "#ffff97",
+        "#da4b37",
+        "#ff7d62",
+        "#ffae90"
+      ],
+      "page": "https://basepaint.xyz/canvas/519",
+      "image_url": "https://basepaint.net/v3/0519.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "6260f8b160cffea85731fb220f5949b5d65146608801c2b10060daa69157bc6b",
+      "local_image": "art/519.png"
+    },
+    {
+      "day": 526,
+      "title": "Fear & Greed Index",
+      "subject": "Crypto Culture",
+      "archive_date": "2025-01-16",
+      "artists": 164,
+      "placements": 148525,
+      "minted": 166,
+      "palette_hex": [
+        "#4e8865",
+        "#9bc437",
+        "#cff769",
+        "#fac17a",
+        "#fff4aa",
+        "#d55653",
+        "#690000"
+      ],
+      "page": "https://basepaint.xyz/canvas/526",
+      "image_url": "https://basepaint.net/v3/0526.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "66b74369a5796a1c11058204f90b474c5203723315c8950c452146345b787058",
+      "local_image": "art/526.png"
+    },
+    {
+      "day": 535,
+      "title": "Strategic Base Reserve",
+      "subject": "Crypto Culture",
+      "archive_date": "2025-01-25",
+      "artists": 159,
+      "placements": 130101,
+      "minted": 150,
+      "palette_hex": [
+        "#20192b",
+        "#253054",
+        "#384a85",
+        "#3b74c0",
+        "#73a2f3",
+        "#a8d3ff"
+      ],
+      "page": "https://basepaint.xyz/canvas/535",
+      "image_url": "https://basepaint.net/v3/0535.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "748449982fc83b3dbb65865cccc4db54721469f6cbe7a809894efbda05eedf4e",
+      "local_image": "art/535.png"
+    },
+    {
+      "day": 549,
+      "title": "Build On Ethereum",
+      "subject": "Crypto Culture",
+      "archive_date": "2025-02-08",
+      "artists": 141,
+      "placements": 149265,
+      "minted": 190,
+      "palette_hex": [
+        "#243162",
+        "#3356BE",
+        "#3A9EF1",
+        "#6BEDF5",
+        "#F2F2F2",
+        "#89A7B9",
+        "#4C6279",
+        "#2D354C",
+        "#191B26",
+        "#522451",
+        "#A73649",
+        "#EB7051",
+        "#FFC571",
+        "#9FEC6F",
+        "#36AD5E",
+        "#23666D"
+      ],
+      "page": "https://basepaint.xyz/canvas/549",
+      "image_url": "https://basepaint.net/v3/0549.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "2cbbae0ed645b701c88f2c620bbdfc8c492feb651e035b6df4f41a594f1eca46",
+      "local_image": "art/549.png"
+    },
+    {
+      "day": 553,
+      "title": "An Audience with the King",
+      "subject": "History",
+      "archive_date": "2025-02-12",
+      "artists": 139,
+      "placements": 138891,
+      "minted": 125,
+      "palette_hex": [
+        "#36203b",
+        "#604865",
+        "#b02737",
+        "#cf4a30",
+        "#ff7b5b",
+        "#ffeaa4",
+        "#ffffd6",
+        "#4b354f",
+        "#fbc459"
+      ],
+      "page": "https://basepaint.xyz/canvas/553",
+      "image_url": "https://basepaint.net/v3/0553.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "a9fc9093e22867aee54a6ee01da3159c909af4327a19231acf9b21eb39bd17ff",
+      "local_image": "art/553.png"
+    },
+    {
+      "day": 555,
+      "title": "Valentine's Day Cards",
+      "subject": "Crypto Culture",
+      "archive_date": "2025-02-14",
+      "artists": 147,
+      "placements": 138849,
+      "minted": 191,
+      "palette_hex": [
+        "#fdfde9",
+        "#ffe866",
+        "#ffb070",
+        "#fa8f8e",
+        "#fa607d",
+        "#ec093d",
+        "#abe69b",
+        "#6cb391",
+        "#63d0eb",
+        "#cd91f0",
+        "#8e3659",
+        "#521c16"
+      ],
+      "page": "https://basepaint.xyz/canvas/555",
+      "image_url": "https://basepaint.net/v3/0555.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "69ddad78cb5713bfba958b1dbbdd338a6caef75c604f1aeb8a6a62554b25f680",
+      "local_image": "art/555.png"
+    },
+    {
+      "day": 563,
+      "title": "Totally Rekt",
+      "subject": "Crypto Culture",
+      "archive_date": "2025-02-22",
+      "artists": 126,
+      "placements": 125368,
+      "minted": 124,
+      "palette_hex": [
+        "#efd28c",
+        "#cb9a45",
+        "#7f5115",
+        "#482319",
+        "#881b1b",
+        "#c7260b",
+        "#e75d37",
+        "#a68f58",
+        "#846f4a"
+      ],
+      "page": "https://basepaint.xyz/canvas/563",
+      "image_url": "https://basepaint.net/v3/0563.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "eb07f28bcf2c40f60b5bfafd74856efca41dca0fa175a262ff516cc65a6f7528",
+      "local_image": "art/563.png"
+    },
+    {
+      "day": 569,
+      "title": "Ship of Theseus",
+      "subject": "History",
+      "archive_date": "2025-02-28",
+      "artists": 127,
+      "placements": 156204,
+      "minted": 127,
+      "palette_hex": [
+        "#f0f6e8",
+        "#f0dab1",
+        "#e39aac",
+        "#c45d9f",
+        "#634b7d",
+        "#6461c2",
+        "#2ba9b4",
+        "#93d4b5"
+      ],
+      "page": "https://basepaint.xyz/canvas/569",
+      "image_url": "https://basepaint.net/v3/0569.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "a3ac6f8fc5f6c680841359ba2f92fa19029643d8fceba6a381e6c8d7e1a668e9",
+      "local_image": "art/569.png"
+    },
+    {
+      "day": 570,
+      "title": "ETH Denver BasePaint Meetup",
+      "subject": "Crypto Culture",
+      "archive_date": "2025-03-01",
+      "artists": 118,
+      "placements": 129952,
+      "minted": 108,
+      "palette_hex": [
+        "#041740",
+        "#052a76",
+        "#0044e8",
+        "#3a79ff",
+        "#bc5a3c",
+        "#facd18",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/570",
+      "image_url": "https://basepaint.net/v3/0570.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "93e9f063ecd6ca68c0b680e47baf63fce2f76a9a5320ae55467576d9f1769b2a",
+      "local_image": "art/570.png"
+    },
+    {
+      "day": 571,
+      "title": "Memecoin Graveyard",
+      "subject": "Crypto Culture",
+      "archive_date": "2025-03-02",
+      "artists": 117,
+      "placements": 120461,
+      "minted": 162,
+      "palette_hex": [
+        "#181923",
+        "#292d41",
+        "#38405d",
+        "#4c546d",
+        "#6f687a",
+        "#8b7983",
+        "#a58d89",
+        "#b59e90"
+      ],
+      "page": "https://basepaint.xyz/canvas/571",
+      "image_url": "https://basepaint.net/v3/0571.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "93149490e0a6e6fffb6d233f405ea345ba0c9e0a81930684e13abbb54fd1b61d",
+      "local_image": "art/571.png"
+    },
+    {
+      "day": 610,
+      "title": "Titanic",
+      "subject": "History",
+      "archive_date": "2025-04-10",
+      "artists": 97,
+      "placements": 120479,
+      "minted": 182,
+      "palette_hex": [
+        "#33a3ed",
+        "#6cbff3",
+        "#c8f2fe",
+        "#fffbfc",
+        "#a8e45e",
+        "#7ecc52",
+        "#4da342",
+        "#296728",
+        "#251812",
+        "#492f22",
+        "#7e5a3a",
+        "#ae935e",
+        "#e0d078"
+      ],
+      "page": "https://basepaint.xyz/canvas/610",
+      "image_url": "https://basepaint.net/v3/0610.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "07ff2573ca517396289cd511e10806dd1574962c848bf43adac4cce53200bd51",
+      "local_image": "art/610.png"
+    },
+    {
+      "day": 614,
+      "title": "Bitcoin Volcano",
+      "subject": "Crypto Culture",
+      "archive_date": "2025-04-14",
+      "artists": 111,
+      "placements": 123324,
+      "minted": 192,
+      "palette_hex": [
+        "#31112d",
+        "#7c183c",
+        "#de4c63",
+        "#ff9f74",
+        "#ffe18f"
+      ],
+      "page": "https://basepaint.xyz/canvas/614",
+      "image_url": "https://basepaint.net/v3/0614.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "a4895eb375f979496a9787fde04323047e54e71e9e00a62bb39f4e91df7880a1",
+      "local_image": "art/614.png"
+    },
+    {
+      "day": 632,
+      "title": "For GM Culture",
+      "subject": "Crypto Culture",
+      "archive_date": "2025-05-02",
+      "artists": 110,
+      "placements": 130748,
+      "minted": 168,
+      "palette_hex": [
+        "#93c7e3",
+        "#5672e1",
+        "#3a159c",
+        "#ffffff",
+        "#d85452",
+        "#eeb8b4"
+      ],
+      "page": "https://basepaint.xyz/canvas/632",
+      "image_url": "https://basepaint.net/v3/0632.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "84c45bd11d2ceaa612b71dc25b5d896fd9ab12b010023257a62e2b96bf1a9653",
+      "local_image": "art/632.png"
+    },
+    {
+      "day": 649,
+      "title": "Ether Waves",
+      "subject": "Crypto Culture",
+      "archive_date": "2025-05-19",
+      "artists": 100,
+      "placements": 120079,
+      "minted": 163,
+      "palette_hex": [
+        "#fbbbad",
+        "#ee8695",
+        "#4a7a96",
+        "#333f58",
+        "#292831"
+      ],
+      "page": "https://basepaint.xyz/canvas/649",
+      "image_url": "https://basepaint.net/v3/0649.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "c8875337d19e5616a17bfdfaa2ba6f1b5962a5d05a53c5044ac177b5a42c16b9",
+      "local_image": "art/649.png"
+    },
+    {
+      "day": 652,
+      "title": "Nouns ❤️ BasePaint",
+      "subject": "Crypto Culture",
+      "archive_date": "2025-05-22",
+      "artists": 111,
+      "placements": 179899,
+      "minted": 204,
+      "palette_hex": [
+        "#000000",
+        "#0000dc",
+        "#989cfc",
+        "#fcfcfc",
+        "#E01818",
+        "#fc8c0c",
+        "#fce018",
+        "#c0d074",
+        "#048400"
+      ],
+      "page": "https://basepaint.xyz/canvas/652",
+      "image_url": "https://basepaint.net/v3/0652.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "fbdcba2faf3ecbc7e03933b215ace170836a83547c6b904956bb3548c6642aef",
+      "local_image": "art/652.png"
+    },
+    {
+      "day": 655,
+      "title": "Gothic Temple",
+      "subject": "History",
+      "archive_date": "2025-05-25",
+      "artists": 103,
+      "placements": 122002,
+      "minted": 125,
+      "palette_hex": [
+        "#d88282",
+        "#dda082",
+        "#dcbf81",
+        "#eeeeb4",
+        "#ffffff",
+        "#d6cdd4",
+        "#b4a8b6",
+        "#8e8496",
+        "#676375",
+        "#494151",
+        "#000000",
+        "#500d06",
+        "#7c3b17",
+        "#c77b51"
+      ],
+      "page": "https://basepaint.xyz/canvas/655",
+      "image_url": "https://basepaint.net/v3/0655.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "342f0df42dee1a550e81e390a1e4f6bb3359444164df04f41fb62ddbabb37b54",
+      "local_image": "art/655.png"
+    },
+    {
+      "day": 667,
+      "title": "SongaDay 6000: Crypto Tax Nightmare",
+      "subject": "Crypto Culture",
+      "archive_date": "2025-06-06",
+      "artists": 106,
+      "placements": 157304,
+      "minted": 162,
+      "palette_hex": [
+        "#4c4961",
+        "#707a8a",
+        "#84a1a0",
+        "#8fbda3",
+        "#f2cf9d",
+        "#e6a47e",
+        "#d18293",
+        "#8f5d84",
+        "#587a6e",
+        "#7a9c6b",
+        "#b4b582",
+        "#dee6c1"
+      ],
+      "page": "https://basepaint.xyz/canvas/667",
+      "image_url": "https://basepaint.net/v3/0667.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "fa185a8d50577dc8a60ebf0c3a433abd1c8f0123c2f01b73c87b6c1f05bc2400",
+      "local_image": "art/667.png"
+    },
+    {
+      "day": 671,
+      "title": "The BasePaint Archives",
+      "subject": "Crypto Culture",
+      "archive_date": "2025-06-10",
+      "artists": 102,
+      "placements": 140954,
+      "minted": 174,
+      "palette_hex": [
+        "#fdf8e3",
+        "#ead8a2",
+        "#c9a862",
+        "#9a6a2c",
+        "#684221",
+        "#3e2a1b",
+        "#e2e7e9",
+        "#b4c8d1",
+        "#86a2b0",
+        "#5c6f79",
+        "#374448",
+        "#1e2425"
+      ],
+      "page": "https://basepaint.xyz/canvas/671",
+      "image_url": "https://basepaint.net/v3/0671.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "f0df76d288c292a097d7eee3df4a35e96067b73f1b10afb1fd29a692cdac307d",
+      "local_image": "art/671.png"
+    },
+    {
+      "day": 681,
+      "title": "Trait-Based Pixel Art Avatars",
+      "subject": "Crypto Culture",
+      "archive_date": "2025-06-20",
+      "artists": 88,
+      "placements": 136061,
+      "minted": 158,
+      "palette_hex": [
+        "#c9cca1",
+        "#caa05a",
+        "#ae6a47",
+        "#8b4049",
+        "#543344",
+        "#515262",
+        "#63787d",
+        "#8ea091"
+      ],
+      "page": "https://basepaint.xyz/canvas/681",
+      "image_url": "https://basepaint.net/v3/0681.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "09fa1ee0210675dd7e1082bfedebb85f35c0c9aa01d7a2f965d9b5a58062badd",
+      "local_image": "art/681.png"
+    },
+    {
+      "day": 682,
+      "title": "Stablecoin Summer",
+      "subject": "Crypto Culture",
+      "archive_date": "2025-06-21",
+      "artists": 95,
+      "placements": 134354,
+      "minted": 135,
+      "palette_hex": [
+        "#f5f5f5",
+        "#6db9d2",
+        "#4a90e2",
+        "#2878cf",
+        "#52d4ab",
+        "#26a17b",
+        "#d4a574",
+        "#a67c52",
+        "#8b4513",
+        "#1a1a1a"
+      ],
+      "page": "https://basepaint.xyz/canvas/682",
+      "image_url": "https://basepaint.net/v3/0682.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "e0fd7fd99db032375c0ef3af231c39e365ef07ae6c09948e8c7b84adc56e3ebe",
+      "local_image": "art/682.png"
+    },
+    {
+      "day": 697,
+      "title": "Samurai Battles",
+      "subject": "History",
+      "archive_date": "2025-07-06",
+      "artists": 101,
+      "placements": 112097,
+      "minted": 131,
+      "palette_hex": [
+        "#B3B1A3",
+        "#757780",
+        "#575F60",
+        "#E83151",
+        "#E7DFDE"
+      ],
+      "page": "https://basepaint.xyz/canvas/697",
+      "image_url": "https://basepaint.net/v3/0697.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "012401402b4c005702d4910730dcdff6de6096daa2644f224a69c4483c973185",
+      "local_image": "art/697.png"
+    },
+    {
+      "day": 700,
+      "title": "BasePaint Artist Studio",
+      "subject": "Crypto Culture",
+      "archive_date": "2025-07-09",
+      "artists": 106,
+      "placements": 132274,
+      "minted": 139,
+      "palette_hex": [
+        "#B0C7CC",
+        "#91ADC7",
+        "#6F99D1",
+        "#79C2DF",
+        "#6BC4F8",
+        "#A7D6F1",
+        "#B78C8A",
+        "#C78986",
+        "#B9AAA5",
+        "#E5B2AF",
+        "#3b2eb6",
+        "#90323b"
+      ],
+      "page": "https://basepaint.xyz/canvas/700",
+      "image_url": "https://basepaint.net/v3/0700.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "af8a331ded5f527e3c6141b313d8530a89a326a64f7489cbda426eb141766257",
+      "local_image": "art/700.png"
+    },
+    {
+      "day": 702,
+      "title": "Cryptoveteran Medals",
+      "subject": "Crypto Culture",
+      "archive_date": "2025-07-11",
+      "artists": 99,
+      "placements": 127970,
+      "minted": 138,
+      "palette_hex": [
+        "#1c2554",
+        "#00517f",
+        "#0081c2",
+        "#5a1211",
+        "#8f271d",
+        "#d64630",
+        "#49402b",
+        "#7a6643",
+        "#b29458",
+        "#b2c0ac",
+        "#201c1a"
+      ],
+      "page": "https://basepaint.xyz/canvas/702",
+      "image_url": "https://basepaint.net/v3/0702.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "57de5a43262f2fbb7bc1dfd66ab68ae567659d4845c1b58dea977bf472cf5949",
+      "local_image": "art/702.png"
+    },
+    {
+      "day": 704,
+      "title": "Basepaint Family tree",
+      "subject": "Crypto Culture",
+      "archive_date": "2025-07-13",
+      "artists": 109,
+      "placements": 134876,
+      "minted": 136,
+      "palette_hex": [
+        "#ffffff",
+        "#ece5d3",
+        "#2b593f",
+        "#5c7650",
+        "#a5c496",
+        "#768077",
+        "#695648",
+        "#524741",
+        "#312a27"
+      ],
+      "page": "https://basepaint.xyz/canvas/704",
+      "image_url": "https://basepaint.net/v3/0704.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "f86d0d871e0c556fc827470c0e6ae6f76ec55832a9136f36852a7735feb900a5",
+      "local_image": "art/704.png"
+    },
+    {
+      "day": 708,
+      "title": "Base: A New Day One",
+      "subject": "Crypto Culture",
+      "archive_date": "2025-07-17",
+      "artists": 115,
+      "placements": 167061,
+      "minted": 311,
+      "palette_hex": [
+        "#0a0b0d",
+        "#5b616e",
+        "#dfe1e7",
+        "#0b0b77",
+        "#0000ff",
+        "#3c8aff",
+        "#bbd6ff",
+        "#fea8cd",
+        "#fc401f",
+        "#761a0a",
+        "#2a4d05",
+        "#66c800",
+        "#b6f569",
+        "#e4ffc4"
+      ],
+      "page": "https://basepaint.xyz/canvas/708",
+      "image_url": "https://basepaint.net/v3/0708.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "da6f99ca2abfee925a2d713a663888ca782b18f1d75c47e4b4b7d88a6db00965",
+      "local_image": "art/708.png"
+    },
+    {
+      "day": 715,
+      "title": "Basepaint Sticker Pack",
+      "subject": "Crypto Culture",
+      "archive_date": "2025-07-24",
+      "artists": 94,
+      "placements": 127497,
+      "minted": 126,
+      "palette_hex": [
+        "#131726",
+        "#59608e",
+        "#61b8ae",
+        "#dde0bd"
+      ],
+      "page": "https://basepaint.xyz/canvas/715",
+      "image_url": "https://basepaint.net/v3/0715.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "f2f3181f412d3ac2b70ebc2300020d022a4b129a8588d206af2ea78a50b210b9",
+      "local_image": "art/715.png"
+    },
+    {
+      "day": 718,
+      "title": "The Salem Witch Trials",
+      "subject": "History",
+      "archive_date": "2025-07-27",
+      "artists": 112,
+      "placements": 132717,
+      "minted": 114,
+      "palette_hex": [
+        "#0c0c0d",
+        "#3f3d47",
+        "#8b7d73",
+        "#cdb27b"
+      ],
+      "page": "https://basepaint.xyz/canvas/718",
+      "image_url": "https://basepaint.net/v3/0718.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "2066c087a57003064f7b890dd7854bc2b88c324ae5a1c5b444f2b0e403e74900",
+      "local_image": "art/718.png"
+    },
+    {
+      "day": 720,
+      "title": "Creator Coins",
+      "subject": "Crypto Culture",
+      "archive_date": "2025-07-29",
+      "artists": 104,
+      "placements": 141732,
+      "minted": 131,
+      "palette_hex": [
+        "#171a16",
+        "#3b2a62",
+        "#724852",
+        "#b16642",
+        "#e88345",
+        "#e0c098",
+        "#e5e5dd",
+        "#b9c3f5",
+        "#8e90c8",
+        "#1c23ef",
+        "#f31fd4",
+        "#ba00aa",
+        "#2fe552",
+        "#0db54a"
+      ],
+      "page": "https://basepaint.xyz/canvas/720",
+      "image_url": "https://basepaint.net/v3/0720.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "294afcbbac07646d79bb37c9da1e639cc03692c85eba5ea56ae78360563ce96d",
+      "local_image": "art/720.png"
+    },
+    {
+      "day": 722,
+      "title": "10 Years of Ethereum",
+      "subject": "Crypto Culture",
+      "archive_date": "2025-07-31",
+      "artists": 108,
+      "placements": 159175,
+      "minted": 154,
+      "palette_hex": [
+        "#511e43",
+        "#b55e6e",
+        "#ffb675",
+        "#ffe6cc",
+        "#e8666f",
+        "#ff99ad",
+        "#8596c7",
+        "#c1cede"
+      ],
+      "page": "https://basepaint.xyz/canvas/722",
+      "image_url": "https://basepaint.net/v3/0722.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "eda7508db73697cba7bd655ac6bb811ec5926f00b7e89e6842daef5a89132762",
+      "local_image": "art/722.png"
+    },
+    {
+      "day": 730,
+      "title": "BasePaint Festival",
+      "subject": "Crypto Culture",
+      "archive_date": "2025-08-08",
+      "artists": 120,
+      "placements": 147573,
+      "minted": 146,
+      "palette_hex": [
+        "#ffffff",
+        "#facd18",
+        "#9f8508",
+        "#bc5a3c",
+        "#3a79ff",
+        "#0044e8",
+        "#052a76",
+        "#041740"
+      ],
+      "page": "https://basepaint.xyz/canvas/730",
+      "image_url": "https://basepaint.net/v3/0730.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "088998ce74854fb9b850b6c68e540a5f729e7983c8fe6e6c6ed6f6df597cf995",
+      "local_image": "art/730.png"
+    },
+    {
+      "day": 731,
+      "title": "On Chain Summer 3rd Edition",
+      "subject": "Crypto Culture",
+      "archive_date": "2025-08-09",
+      "artists": 114,
+      "placements": 137471,
+      "minted": 140,
+      "palette_hex": [
+        "#f7ee82",
+        "#f5872c",
+        "#55246b",
+        "#2a022a"
+      ],
+      "page": "https://basepaint.xyz/canvas/731",
+      "image_url": "https://basepaint.net/v3/0731.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "fd58f697c30cd4c3ef06762bf47989734f4807e83e64c3d2bd39f35a0af9de6e",
+      "local_image": "art/731.png"
+    },
+    {
+      "day": 737,
+      "title": "Tom Lee: The ETH Whisperer",
+      "subject": "Crypto Culture",
+      "archive_date": "2025-08-15",
+      "artists": 111,
+      "placements": 133034,
+      "minted": 153,
+      "palette_hex": [
+        "#132397",
+        "#1f36cb",
+        "#2b59ff",
+        "#407aff",
+        "#77b2ff",
+        "#96d0ff",
+        "#c0efff",
+        "#ffffff",
+        "#B03ED2"
+      ],
+      "page": "https://basepaint.xyz/canvas/737",
+      "image_url": "https://basepaint.net/v3/0737.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "e15c4855a10224f2ff9bbe66e15fe6a6fcdd103cdbd3a5df2e5c285c5cbfb5de",
+      "local_image": "art/737.png"
+    },
+    {
+      "day": 740,
+      "title": "Inside the Blockchain",
+      "subject": "Crypto Culture",
+      "archive_date": "2025-08-18",
+      "artists": 130,
+      "placements": 132712,
+      "minted": 119,
+      "palette_hex": [
+        "#040c06",
+        "#112318",
+        "#1e3a29",
+        "#305d42",
+        "#4d8061",
+        "#89a257",
+        "#bedc7f",
+        "#eeffcc"
+      ],
+      "page": "https://basepaint.xyz/canvas/740",
+      "image_url": "https://basepaint.net/v3/0740.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "e82008f9aa6cdc72a5040847c9f6656f8da7677c3538f80e56162ac22dc4e97c",
+      "local_image": "art/740.png"
+    },
+    {
+      "day": 746,
+      "title": "Gold Museum",
+      "subject": "History",
+      "archive_date": "2025-08-24",
+      "artists": 108,
+      "placements": 115760,
+      "minted": 107,
+      "palette_hex": [
+        "#4e4229",
+        "#836f3e",
+        "#b29d57",
+        "#d4bc75",
+        "#e1d08b",
+        "#72745f",
+        "#8e8e77",
+        "#aaa683",
+        "#c3c6aa",
+        "#e9eabe"
+      ],
+      "page": "https://basepaint.xyz/canvas/746",
+      "image_url": "https://basepaint.net/v3/0746.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "877d6b1e7d1a471d7c58d28bf8d858fbedf2b0ae01eea237d6806c8e0135f5c1",
+      "local_image": "art/746.png"
+    },
+    {
+      "day": 748,
+      "title": "The Ethcoaster",
+      "subject": "Crypto Culture",
+      "archive_date": "2025-08-26",
+      "artists": 117,
+      "placements": 148044,
+      "minted": 111,
+      "palette_hex": [
+        "#005478",
+        "#007799",
+        "#00a7cc",
+        "#00d1e4",
+        "#dcf8fd",
+        "#ffd6b9",
+        "#ffbcc8",
+        "#f8a07a",
+        "#ff7286",
+        "#a2739f"
+      ],
+      "page": "https://basepaint.xyz/canvas/748",
+      "image_url": "https://basepaint.net/v3/0748.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "bbb04f2877e11e793cdf11f94812308c0c26ee772bb61b7b3cd870cc8db82eff",
+      "local_image": "art/748.png"
+    },
+    {
+      "day": 751,
+      "title": "BasePaint Wplace Takeover",
+      "subject": "Crypto Culture",
+      "archive_date": "2025-08-29",
+      "artists": 108,
+      "placements": 132880,
+      "minted": 123,
+      "palette_hex": [
+        "#28509e",
+        "#4093e4",
+        "#60f7f2",
+        "#ffffff",
+        "#f9dd3b",
+        "#f6aa09",
+        "#ff7f27",
+        "#95682a",
+        "#684634",
+        "#3c3c3c",
+        "#000000"
+      ],
+      "page": "https://basepaint.xyz/canvas/751",
+      "image_url": "https://basepaint.net/v3/0751.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "547a1450b479837e8e1a1efc62da31a07cf07c6595393150fa6683dcf158d31b",
+      "local_image": "art/751.png"
+    },
+    {
+      "day": 764,
+      "title": "Samurai Showdown",
+      "subject": "History",
+      "archive_date": "2025-09-11",
+      "artists": 109,
+      "placements": 126054,
+      "minted": 114,
+      "palette_hex": [
+        "#411d31",
+        "#631b34",
+        "#32535f",
+        "#0b8a8f",
+        "#0eaf9b",
+        "#30e1b9"
+      ],
+      "page": "https://basepaint.xyz/canvas/764",
+      "image_url": "https://basepaint.net/v3/0764.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "f986be75f6ca7c18b10aebcd1500fd379a116fc29e6fc29a0be04b00f205dfdc",
+      "local_image": "art/764.png"
+    },
+    {
+      "day": 769,
+      "title": "Why 2K?",
+      "subject": "Crypto Culture",
+      "archive_date": "2025-09-16",
+      "artists": 117,
+      "placements": 160479,
+      "minted": 129,
+      "palette_hex": [
+        "#6b64ff",
+        "#9a99ff",
+        "#ffffff",
+        "#000000",
+        "#ffc645",
+        "#c3a83e",
+        "#e46920",
+        "#a64716",
+        "#712272",
+        "#fd6161",
+        "#ff9090",
+        "#ffacae"
+      ],
+      "page": "https://basepaint.xyz/canvas/769",
+      "image_url": "https://basepaint.net/v3/0769.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "49bc4d236c8d84d646c15c65673a8992ac9911ee79172e982a3c2e84e3544418",
+      "local_image": "art/769.png"
+    },
+    {
+      "day": 773,
+      "title": "PunkStrategy",
+      "subject": "Crypto Culture",
+      "archive_date": "2025-09-20",
+      "artists": 115,
+      "placements": 153941,
+      "minted": 158,
+      "palette_hex": [
+        "#ffffff",
+        "#000000",
+        "#FD4ABF",
+        "#A77F5A",
+        "#7E4D22",
+        "#69371E",
+        "#C51B19"
+      ],
+      "page": "https://basepaint.xyz/canvas/773",
+      "image_url": "https://basepaint.net/v3/0773.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "ad84c6183dd1c2343adbc2c3b3219f0ebfecda7886a46146fa4a261089add1fd",
+      "local_image": "art/773.png"
+    },
+    {
+      "day": 778,
+      "title": "National Comic Book Day",
+      "subject": "Crypto Culture",
+      "archive_date": "2025-09-25",
+      "artists": 113,
+      "placements": 128867,
+      "minted": 133,
+      "palette_hex": [
+        "#ffffff",
+        "#b0b0b0",
+        "#000000",
+        "#ffe372",
+        "#fbb6a1",
+        "#f47968",
+        "#cc7f48",
+        "#b6d43d",
+        "#137cc6",
+        "#00aff0",
+        "#9dddf7",
+        "#b21385",
+        "#ac7eb6"
+      ],
+      "page": "https://basepaint.xyz/canvas/778",
+      "image_url": "https://basepaint.net/v3/0778.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "8d6bb8589e6048e071264a5cd59eefc8fae71b9ee3ba86015dc2848eb92e7838",
+      "local_image": "art/778.png"
+    },
+    {
+      "day": 788,
+      "title": "Uptober",
+      "subject": "Crypto Culture",
+      "archive_date": "2025-10-05",
+      "artists": 112,
+      "placements": 140288,
+      "minted": 123,
+      "palette_hex": [
+        "#bfec88",
+        "#89da6d",
+        "#53c752",
+        "#3d8a5b",
+        "#368392",
+        "#2e687b",
+        "#264d65",
+        "#213356",
+        "#1b1947",
+        "#0c0b1f"
+      ],
+      "page": "https://basepaint.xyz/canvas/788",
+      "image_url": "https://basepaint.net/v3/0788.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "0fbfc9c0f4dc935933efdc623ba4f81fb8fa82b8a7a59ae21e7e2cdc17f682e8",
+      "local_image": "art/788.png"
+    },
+    {
+      "day": 790,
+      "title": "Duel of Noble Knights",
+      "subject": "History",
+      "archive_date": "2025-10-07",
+      "artists": 122,
+      "placements": 142598,
+      "minted": 111,
+      "palette_hex": [
+        "#1d193c",
+        "#3a586e",
+        "#4e88aa",
+        "#46bdbd",
+        "#c3e9bc",
+        "#e2a06f",
+        "#9c445a",
+        "#5f304b"
+      ],
+      "page": "https://basepaint.xyz/canvas/790",
+      "image_url": "https://basepaint.net/v3/0790.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "5dd441d83f63c4c0d144ac2dc66c2a154daa2cd207ad43f9d8ceab6c67408f1c",
+      "local_image": "art/790.png"
+    },
+    {
+      "day": 792,
+      "title": "Iron Masks",
+      "subject": "History",
+      "archive_date": "2025-10-09",
+      "artists": 108,
+      "placements": 149887,
+      "minted": 110,
+      "palette_hex": [
+        "#181111",
+        "#2e3036",
+        "#573e2e",
+        "#494c58",
+        "#41579b",
+        "#705e56",
+        "#5b7271",
+        "#6c7e9d",
+        "#778f92",
+        "#8cb2b0",
+        "#b6d0be",
+        "#fdaf67",
+        "#c1854e",
+        "#ba6522"
+      ],
+      "page": "https://basepaint.xyz/canvas/792",
+      "image_url": "https://basepaint.net/v3/0792.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "5c433326ce9dc7c3ef1cc8a2b89466328b41e1fb9dedaf186e8f02556368e879",
+      "local_image": "art/792.png"
+    },
+    {
+      "day": 800,
+      "title": "1-800-BASEPAINT",
+      "subject": "Crypto Culture",
+      "archive_date": "2025-10-17",
+      "artists": 110,
+      "placements": 161515,
+      "minted": 119,
+      "palette_hex": [
+        "#041740",
+        "#052a76",
+        "#0044e8",
+        "#3a79ff",
+        "#9f8508",
+        "#facd18",
+        "#ffffff",
+        "#000000"
+      ],
+      "page": "https://basepaint.xyz/canvas/800",
+      "image_url": "https://basepaint.net/v3/0800.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "e303688bb94eeb43b99c9514858cd4a3daf610f876fdbba64b9f1dfa5fad2ff0",
+      "local_image": "art/800.png"
+    },
+    {
+      "day": 803,
+      "title": "TANKS PUNKS",
+      "subject": "Crypto Culture",
+      "archive_date": "2025-10-20",
+      "artists": 106,
+      "placements": 154711,
+      "minted": 125,
+      "palette_hex": [
+        "#000000",
+        "#005200",
+        "#777009",
+        "#5a007b",
+        "#00424a",
+        "#737573",
+        "#a50000",
+        "#ce4d08",
+        "#008c31",
+        "#e79c21",
+        "#8cd600",
+        "#4242ff",
+        "#adadad",
+        "#ffe7a5",
+        "#b5f7ce",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/803",
+      "image_url": "https://basepaint.net/v3/0803.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "1f16641c6622185b996fa17a05ef45ccf0ee18efee56e52bf787af3c1bacbc0c",
+      "local_image": "art/803.png"
+    },
+    {
+      "day": 828,
+      "title": "Basepaint Merch",
+      "subject": "Crypto Culture",
+      "archive_date": "2025-11-14",
+      "artists": 104,
+      "placements": 144290,
+      "minted": 105,
+      "palette_hex": [
+        "#933a63",
+        "#ff95b1",
+        "#ffc4cf",
+        "#ffecf0",
+        "#d4d5f6",
+        "#96b3fd",
+        "#7679db",
+        "#44387a"
+      ],
+      "page": "https://basepaint.xyz/canvas/828",
+      "image_url": "https://basepaint.net/v3/0828.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "3dc622b639225616c94124e1916cd72b9c1953a457917b0e14e52071a6ef2386",
+      "local_image": "art/828.png"
+    },
+    {
+      "day": 833,
+      "title": "Flags of the Base Chain",
+      "subject": "Crypto Culture",
+      "archive_date": "2025-11-19",
+      "artists": 107,
+      "placements": 153660,
+      "minted": 105,
+      "palette_hex": [
+        "#372e4d",
+        "#5f699c",
+        "#65aed6",
+        "#a4ebcc",
+        "#effae6",
+        "#f0b38d",
+        "#b56d7f",
+        "#614363"
+      ],
+      "page": "https://basepaint.xyz/canvas/833",
+      "image_url": "https://basepaint.net/v3/0833.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "a22bc429b7e6ba0cdb43aad35661e267800606bf76ae50e9dce72215adfebcc2",
+      "local_image": "art/833.png"
+    },
+    {
+      "day": 841,
+      "title": "Cryptodungeon",
+      "subject": "Crypto Culture",
+      "archive_date": "2025-11-27",
+      "artists": 102,
+      "placements": 121057,
+      "minted": 104,
+      "palette_hex": [
+        "#263b28",
+        "#2d452f",
+        "#525236",
+        "#8a6800",
+        "#c48931",
+        "#ccb4af"
+      ],
+      "page": "https://basepaint.xyz/canvas/841",
+      "image_url": "https://basepaint.net/v3/0841.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "35bcaff87684782095b6d6a465e84b865f6b9377f691ad254819e7bdbf8ee796",
+      "local_image": "art/841.png"
+    },
+    {
+      "day": 843,
+      "title": "Kings & Queens",
+      "subject": "History",
+      "archive_date": "2025-11-29",
+      "artists": 96,
+      "placements": 124951,
+      "minted": 100,
+      "palette_hex": [
+        "#2c2851",
+        "#585783",
+        "#6a6997",
+        "#ac9098",
+        "#cebdb0",
+        "#ece6df"
+      ],
+      "page": "https://basepaint.xyz/canvas/843",
+      "image_url": "https://basepaint.net/v3/0843.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "4e71d5813ba23844a25a788de9f2dca0703ccbf98f6fdaa60a442cb290be1512",
+      "local_image": "art/843.png"
+    },
+    {
+      "day": 848,
+      "title": "Treasure Chest",
+      "subject": "History",
+      "archive_date": "2025-12-04",
+      "artists": 100,
+      "placements": 133232,
+      "minted": 105,
+      "palette_hex": [
+        "#1c1314",
+        "#4d4835",
+        "#6d6c5a",
+        "#725a70",
+        "#382c40",
+        "#5b1f1e",
+        "#cc5f24",
+        "#faac6e",
+        "#fff578",
+        "#ceab47",
+        "#9b7d37",
+        "#a6a549",
+        "#dae597",
+        "#fffee0"
+      ],
+      "page": "https://basepaint.xyz/canvas/848",
+      "image_url": "https://basepaint.net/v3/0848.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "f03bbae71a1278ccbcde3c27e277577aab1f563e1a01f7af87ff4aa0e970b677",
+      "local_image": "art/848.png"
+    },
+    {
+      "day": 855,
+      "title": "The ABCs of Basepaint",
+      "subject": "Crypto Culture",
+      "archive_date": "2025-12-11",
+      "artists": 98,
+      "placements": 145290,
+      "minted": 90,
+      "palette_hex": [
+        "#f2f6ec",
+        "#ce3329",
+        "#e28841",
+        "#f6de59",
+        "#aace00",
+        "#4d8c38",
+        "#1361ce",
+        "#2d31e7",
+        "#133508",
+        "#1c112e"
+      ],
+      "page": "https://basepaint.xyz/canvas/855",
+      "image_url": "https://basepaint.net/v3/0855.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "8b3036a45aa3efe7bdcf008fb02fc2a71127f9be17e347eddf318befb21e6d6a",
+      "local_image": "art/855.png"
+    },
+    {
+      "day": 860,
+      "title": "Secret Island",
+      "subject": "History",
+      "archive_date": "2025-12-16",
+      "artists": 99,
+      "placements": 149756,
+      "minted": 98,
+      "palette_hex": [
+        "#d0c4bd",
+        "#73303e",
+        "#794e6b",
+        "#527a76",
+        "#6d8560",
+        "#a3866b",
+        "#c99c69",
+        "#212236"
+      ],
+      "page": "https://basepaint.xyz/canvas/860",
+      "image_url": "https://basepaint.net/v3/0860.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "5a1b02d101fdedaa47c2165311fdc06b0a39e916a679a88c1dea5906c57fdedb",
+      "local_image": "art/860.png"
+    },
+    {
+      "day": 872,
+      "title": "Deconstructed BP Edition",
+      "subject": "Crypto Culture",
+      "archive_date": "2025-12-28",
+      "artists": 86,
+      "placements": 134185,
+      "minted": 119,
+      "palette_hex": [
+        "#371a47",
+        "#602547",
+        "#923a47",
+        "#ac5043",
+        "#c36d44",
+        "#e39454",
+        "#e7b06c",
+        "#f7ecae"
+      ],
+      "page": "https://basepaint.xyz/canvas/872",
+      "image_url": "https://basepaint.net/v3/0872.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "71d7b4affadc87059439a124c228d79a82f3768e3bb9d86659fe2abbf21c43f4",
+      "local_image": "art/872.png"
+    },
+    {
+      "day": 876,
+      "title": "2026 New Year BP Celebration",
+      "subject": "Crypto Culture",
+      "archive_date": "2026-01-01",
+      "artists": 95,
+      "placements": 129022,
+      "minted": 104,
+      "palette_hex": [
+        "#564756",
+        "#507dba",
+        "#5acca0",
+        "#e5f7d2",
+        "#C0392B",
+        "#F1C40F",
+        "#8E44AD"
+      ],
+      "page": "https://basepaint.xyz/canvas/876",
+      "image_url": "https://basepaint.net/v3/0876.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "128586c6eee79081cbba8c5e3151e3fccd6d5c60b269148883547eebae3d613c",
+      "local_image": "art/876.png"
+    },
+    {
+      "day": 883,
+      "title": "Boardwalk Caricatures",
+      "subject": "Crypto Culture",
+      "archive_date": "2026-01-08",
+      "artists": 89,
+      "placements": 122671,
+      "minted": 99,
+      "palette_hex": [
+        "#011113",
+        "#04454f",
+        "#0b76bd",
+        "#0aa5bd",
+        "#0bbc81"
+      ],
+      "page": "https://basepaint.xyz/canvas/883",
+      "image_url": "https://basepaint.net/v3/0883.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "6562c16f7478f1e2f1b196b7b7c4bae51bc74568c8baf838575e196dacedbe2b",
+      "local_image": "art/883.png"
+    },
+    {
+      "day": 900,
+      "title": "(900) Days of Onchain Summer",
+      "subject": "Crypto Culture",
+      "archive_date": "2026-01-25",
+      "artists": 75,
+      "placements": 135013,
+      "minted": 98,
+      "palette_hex": [
+        "#5675C6",
+        "#3A56B8",
+        "#1f244b",
+        "#654053",
+        "#a8605d",
+        "#d1a67e",
+        "#f6e79c",
+        "#b6cf8e",
+        "#60ae7b",
+        "#3c6b64"
+      ],
+      "page": "https://basepaint.xyz/canvas/900",
+      "image_url": "https://basepaint.net/v3/0900.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "232cfa481b7fabe61b56ddcdff6f541bad9791371eda49742c5237615a49478c",
+      "local_image": "art/900.png"
+    },
+    {
+      "day": 903,
+      "title": "Basepaint Trophies",
+      "subject": "Crypto Culture",
+      "archive_date": "2026-01-28",
+      "artists": 83,
+      "placements": 130602,
+      "minted": 89,
+      "palette_hex": [
+        "#2a2300",
+        "#4a3e00",
+        "#7a6500",
+        "#b89400",
+        "#f2c200",
+        "#ffe45a",
+        "#fff6c9"
+      ],
+      "page": "https://basepaint.xyz/canvas/903",
+      "image_url": "https://basepaint.net/v3/0903.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "dd2cbd13a19208aa1340ae60477cab5e2df25caf76f7bd57641e06ee0812bbbe",
+      "local_image": "art/903.png"
+    },
+    {
+      "day": 908,
+      "title": "Bear Market",
+      "subject": "Crypto Culture",
+      "archive_date": "2026-02-02",
+      "artists": 83,
+      "placements": 145603,
+      "minted": 88,
+      "palette_hex": [
+        "#d1b187",
+        "#c77b58",
+        "#ae5d40",
+        "#79444a",
+        "#4b3d44",
+        "#ba9158",
+        "#927441",
+        "#4d4539",
+        "#77743b",
+        "#b3a555",
+        "#d2c9a5",
+        "#8caba1",
+        "#4b726e",
+        "#574852",
+        "#847875",
+        "#ab9b8e"
+      ],
+      "page": "https://basepaint.xyz/canvas/908",
+      "image_url": "https://basepaint.net/v3/0908.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "54bc305fd8a260aa90489d3a1a1b298e352bf84fa51781a7c19cd6745a4802a6",
+      "local_image": "art/908.png"
+    },
+    {
+      "day": 914,
+      "title": "Great Pyramid of Giza",
+      "subject": "History",
+      "archive_date": "2026-02-08",
+      "artists": 87,
+      "placements": 135351,
+      "minted": 94,
+      "palette_hex": [
+        "#e6d69c",
+        "#b4a56a",
+        "#7b7162",
+        "#393829"
+      ],
+      "page": "https://basepaint.xyz/canvas/914",
+      "image_url": "https://basepaint.net/v3/0914.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "11666b73a83a9958f06f8faeabbfe1ec2d780ff7bc2023f89d36909c111a85e7",
+      "local_image": "art/914.png"
+    },
+    {
+      "day": 921,
+      "title": "PartyDAO HD",
+      "subject": "Crypto Culture",
+      "archive_date": "2026-02-15",
+      "artists": 94,
+      "placements": 152219,
+      "minted": 98,
+      "palette_hex": [
+        "#d9d9d9",
+        "#29313e",
+        "#7f8b9d",
+        "#b2ebff",
+        "#13bbf6",
+        "#5f42fe",
+        "#2c1f84",
+        "#FF92CF",
+        "#ff5cb5",
+        "#ffe2b9",
+        "#ffbf66",
+        "#fd9301",
+        "#5f1d00",
+        "#ff8a93",
+        "#e70012",
+        "#5a0b11"
+      ],
+      "page": "https://basepaint.xyz/canvas/921",
+      "image_url": "https://basepaint.net/v3/0921.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "cc328df1ee6834545ff431b81c8173e16a711792360b18a9dc6e42c504f3e67f",
+      "local_image": "art/921.png"
+    },
+    {
+      "day": 928,
+      "title": "Basepaint Cosmetics 💅🏻",
+      "subject": "Crypto Culture",
+      "archive_date": "2026-02-22",
+      "artists": 89,
+      "placements": 133417,
+      "minted": 90,
+      "palette_hex": [
+        "#e6d3b9",
+        "#ebbd8c",
+        "#ea9971",
+        "#d67782",
+        "#9d5d7a",
+        "#7b4255"
+      ],
+      "page": "https://basepaint.xyz/canvas/928",
+      "image_url": "https://basepaint.net/v3/0928.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "6bd9a75081075a438b01e4e47dbc6de8df52dabcec4df4b0014e772b621d9865",
+      "local_image": "art/928.png"
+    },
+    {
+      "day": 936,
+      "title": "Lost in stratigraphy",
+      "subject": "History",
+      "archive_date": "2026-03-02",
+      "artists": 60,
+      "placements": 103383,
+      "minted": 87,
+      "palette_hex": [
+        "#2a333c",
+        "#3a4143",
+        "#5b6262",
+        "#3a3c3c",
+        "#1a2425",
+        "#252b32",
+        "#453b29",
+        "#525249",
+        "#7b6640",
+        "#8c7e6a",
+        "#b28a62",
+        "#c8af86",
+        "#e3d4bd",
+        "#efede2"
+      ],
+      "page": "https://basepaint.xyz/canvas/936",
+      "image_url": "https://basepaint.net/v3/0936.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "c52024e7e62fb0975a3ed476f231a254383942318309fb6071ddb14630f6b752",
+      "local_image": "art/936.png"
+    },
+    {
+      "day": 943,
+      "title": "Pirate Ship",
+      "subject": "History",
+      "archive_date": "2026-03-09",
+      "artists": 71,
+      "placements": 130396,
+      "minted": 81,
+      "palette_hex": [
+        "#10182e",
+        "#182634",
+        "#5e1a20",
+        "#8d402f",
+        "#be794f",
+        "#e3b47a"
+      ],
+      "page": "https://basepaint.xyz/canvas/943",
+      "image_url": "https://basepaint.net/v3/0943.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "4a486e654f482e08d9db042c0bd1d3205d42216018bcb1661fc4a64e86513ffc",
+      "local_image": "art/943.png"
+    },
+    {
+      "day": 950,
+      "title": "A Trillion-Dollar Bill",
+      "subject": "Crypto Culture",
+      "archive_date": "2026-03-16",
+      "artists": 64,
+      "placements": 120979,
+      "minted": 99,
+      "palette_hex": [
+        "#202020",
+        "#5e6745",
+        "#aeba89",
+        "#e3eec0"
+      ],
+      "page": "https://basepaint.xyz/canvas/950",
+      "image_url": "https://basepaint.net/v3/0950.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "b40691945778f719eeaea4de328fb10a509f5dbacb00d426bdcaf77ad695f84f",
+      "local_image": "art/950.png"
+    },
+    {
+      "day": 951,
+      "title": "Bitcoin Brick Road",
+      "subject": "Crypto Culture",
+      "archive_date": "2026-03-17",
+      "artists": 67,
+      "placements": 126557,
+      "minted": 85,
+      "palette_hex": [
+        "#1a080e",
+        "#3d203b",
+        "#543246",
+        "#773a4d",
+        "#a75252",
+        "#cf7862",
+        "#ffce9c"
+      ],
+      "page": "https://basepaint.xyz/canvas/951",
+      "image_url": "https://basepaint.net/v3/0951.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "796f78a967f03f44838bbafb05e5ca82a6958cf01598f999c6cb178d540d7d6d",
+      "local_image": "art/951.png"
+    },
+    {
+      "day": 965,
+      "title": "Ghost Town",
+      "subject": "History",
+      "archive_date": "2026-03-31",
+      "artists": 76,
+      "placements": 136235,
+      "minted": 85,
+      "palette_hex": [
+        "#bdb5a8",
+        "#a0938e",
+        "#201d1f",
+        "#fff2e6",
+        "#5a5353",
+        "#7d7071"
+      ],
+      "page": "https://basepaint.xyz/canvas/965",
+      "image_url": "https://basepaint.net/v3/0965.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "1bfe345c47feeffda631ce420b68015dfc8d21a10e7187637f654fa784deae07",
+      "local_image": "art/965.png"
+    },
+    {
+      "day": 967,
+      "title": "BP Family Crests",
+      "subject": "Crypto Culture",
+      "archive_date": "2026-04-02",
+      "artists": 72,
+      "placements": 130245,
+      "minted": 87,
+      "palette_hex": [
+        "#2f2230",
+        "#5a3058",
+        "#7f2d3f",
+        "#b6453a",
+        "#c98a3a",
+        "#d9be68",
+        "#6f5338",
+        "#9a7650",
+        "#4f7a3a",
+        "#2f5f56",
+        "#44679a",
+        "#ddd4c2"
+      ],
+      "page": "https://basepaint.xyz/canvas/967",
+      "image_url": "https://basepaint.net/v3/0967.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "b6ca4abdf967527b7fe029644ff555d10137f5c5ffd31bea94824a9d92523429",
+      "local_image": "art/967.png"
+    },
+    {
+      "day": 977,
+      "title": "Bitcoin Sunrise",
+      "subject": "Crypto Culture",
+      "archive_date": "2026-04-12",
+      "artists": 74,
+      "placements": 133113,
+      "minted": 90,
+      "palette_hex": [
+        "#3e1548",
+        "#fe8e63",
+        "#d23b36",
+        "#ac1242",
+        "#77123d",
+        "#ffdd69",
+        "#210743",
+        "#000323"
+      ],
+      "page": "https://basepaint.xyz/canvas/977",
+      "image_url": "https://basepaint.net/v3/0977.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "c9ecaef8f0901a52468a2171b4f28e24b32518b7aca54c76dd16d2c6a33cb371",
+      "local_image": "art/977.png"
+    },
+    {
+      "day": 988,
+      "title": "Plain of the Fallen",
+      "subject": "History",
+      "archive_date": "2026-04-23",
+      "artists": 74,
+      "placements": 131620,
+      "minted": 87,
+      "palette_hex": [
+        "#353238",
+        "#8f5e38",
+        "#be7c4d",
+        "#d9a77a",
+        "#92140c"
+      ],
+      "page": "https://basepaint.xyz/canvas/988",
+      "image_url": "https://basepaint.net/v3/0988.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "c6c8ef7a7db9bb3c343858ffb6d184ec502ff7aded6128a87b2244a3fda9ce61",
+      "local_image": "art/988.png"
+    },
+    {
+      "day": 989,
+      "title": "Ethereum Ascension",
+      "subject": "Crypto Culture",
+      "archive_date": "2026-04-24",
+      "artists": 72,
+      "placements": 119106,
+      "minted": 91,
+      "palette_hex": [
+        "#d3d858",
+        "#ce75a1",
+        "#f8ffed"
+      ],
+      "page": "https://basepaint.xyz/canvas/989",
+      "image_url": "https://basepaint.net/v3/0989.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "b63d9da2216730123e23a1d0e0315125c1ce2a235c530f57f141e1a9eb18c7ed",
+      "local_image": "art/989.png"
+    },
+    {
+      "day": 990,
+      "title": "Base Book Covers",
+      "subject": "Crypto Culture",
+      "archive_date": "2026-04-25",
+      "artists": 76,
+      "placements": 141375,
+      "minted": 85,
+      "palette_hex": [
+        "#191d19",
+        "#575753",
+        "#7d7f7d",
+        "#a3a7a7",
+        "#cfc9c5",
+        "#a397ff",
+        "#4f44d8",
+        "#7f5307",
+        "#a36d79",
+        "#c98dcf",
+        "#ef839f",
+        "#f5bf95",
+        "#fbfb8b",
+        "#b2e57d",
+        "#6acf6f",
+        "#609361"
+      ],
+      "page": "https://basepaint.xyz/canvas/990",
+      "image_url": "https://basepaint.net/v3/0990.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "715659c69fb14eafe8867d2dd04b75980f4621b3cbdd43497ac9ed29e7dacaef",
+      "local_image": "art/990.png"
+    },
+    {
+      "day": 999,
+      "title": "BasePaint Logos",
+      "subject": "Crypto Culture",
+      "archive_date": "2026-05-04",
+      "artists": 82,
+      "placements": 128350,
+      "minted": 132,
+      "palette_hex": [
+        "#041740",
+        "#052a76",
+        "#0044e8",
+        "#3a79ff",
+        "#9f8508",
+        "#facd18",
+        "#ffffff",
+        "#000000"
+      ],
+      "page": "https://basepaint.xyz/canvas/999",
+      "image_url": "https://basepaint.net/v3/0999.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "9eb6a3609f73a8be6c864be6a728c5752cc01738e0e640d82e4cc9a8506d1737",
+      "local_image": "art/999.png"
+    },
+    {
+      "day": 1000,
+      "title": "BasePaint Hall of Fame",
+      "subject": "Crypto Culture",
+      "archive_date": "2026-05-05",
+      "artists": 94,
+      "placements": 146866,
+      "minted": 304,
+      "palette_hex": [
+        "#1a2140",
+        "#3f4c8c",
+        "#52a3cc",
+        "#73e6e6",
+        "#c5d2d9",
+        "#a69f9d",
+        "#5c5766",
+        "#80774d",
+        "#2e6653",
+        "#77b359",
+        "#d1f26d",
+        "#ffdc73",
+        "#ff9e59",
+        "#cc493d",
+        "#802644",
+        "#604080",
+        "#bf69bf",
+        "#ff94a6",
+        "#ffccb3",
+        "#bf7956",
+        "#733e34",
+        "#331a23",
+        "#030305",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/1000",
+      "image_url": "https://basepaint.net/v3/1000.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "52f7ed6374ce40bccee8f4c752cc840fccb1de61c2e08bc8f7a652b21ab03701",
+      "local_image": "art/1000.png"
+    },
+    {
+      "day": 1001,
+      "title": "Off the Chain Summer",
+      "subject": "Crypto Culture",
+      "archive_date": "2026-05-06",
+      "artists": 88,
+      "placements": 151115,
+      "minted": 113,
+      "palette_hex": [
+        "#f7ee82",
+        "#f5872c",
+        "#55246b",
+        "#2a022a"
+      ],
+      "page": "https://basepaint.xyz/canvas/1001",
+      "image_url": "https://basepaint.net/v3/1001.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "597d1d6a25b5d86dd1c0a9099b2768d8e0c642518e2ada757b76a34bd280af11",
+      "local_image": "art/1001.png"
+    },
+    {
+      "day": 1003,
+      "title": "CryptoSkunks",
+      "subject": "Crypto Culture",
+      "archive_date": "2026-05-08",
+      "artists": 82,
+      "placements": 145165,
+      "minted": 87,
+      "palette_hex": [
+        "#eaffab",
+        "#26ceb3",
+        "#1b7b9b",
+        "#2b1c53"
+      ],
+      "page": "https://basepaint.xyz/canvas/1003",
+      "image_url": "https://basepaint.net/v3/1003.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "2986d47ab9ef5368f589f45678197407bff51d5571888d07d945e08ed2939717",
+      "local_image": "art/1003.png"
+    },
+    {
+      "day": 1010,
+      "title": "Never Forget 10/10",
+      "subject": "Crypto Culture",
+      "archive_date": "2026-05-15",
+      "artists": 77,
+      "placements": 137373,
+      "minted": 77,
+      "palette_hex": [
+        "#0e0b38",
+        "#2b0d46",
+        "#4c1a4e",
+        "#791d46",
+        "#ad2340",
+        "#d65b49",
+        "#f28f61",
+        "#fab269"
+      ],
+      "page": "https://basepaint.xyz/canvas/1010",
+      "image_url": "https://basepaint.net/v3/1010.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "37d66f27ba59cd5fb7b71b4c1c0af8986a7b072b8c5a10f7abe3d9463e026a87",
+      "local_image": "art/1010.png"
+    },
+    {
+      "day": 1018,
+      "title": "Bitcoin Pizza Day",
+      "subject": "Crypto Culture",
+      "archive_date": "2026-05-23",
+      "artists": 76,
+      "placements": 144397,
+      "minted": 83,
+      "palette_hex": [
+        "#0f060e",
+        "#1d131c",
+        "#381a23",
+        "#582736",
+        "#7e312a",
+        "#934840",
+        "#b66650",
+        "#d18979",
+        "#fab86b",
+        "#ffe35d",
+        "#ffebde",
+        "#aa3330",
+        "#cc5b45",
+        "#fa8a6e"
+      ],
+      "page": "https://basepaint.xyz/canvas/1018",
+      "image_url": "https://basepaint.net/v3/1018.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "a6ed9e08f12bd15ffab5b4189e442f16dc1195ee6cdb0a9217b292de7c4084c7",
+      "local_image": "art/1018.png"
+    },
+    {
+      "day": 1038,
+      "title": "BP (BasePropaganda) Poster",
+      "subject": "Crypto Culture",
+      "archive_date": "2026-06-12",
+      "artists": 68,
+      "placements": 106752,
+      "minted": 81,
+      "palette_hex": [
+        "#004c3d",
+        "#ffeaf9"
+      ],
+      "page": "https://basepaint.xyz/canvas/1038",
+      "image_url": "https://basepaint.net/v3/1038.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "14eee606e2171eff1f13fd570a2105304fdbc6a2528b822b2d658955d5650b91",
+      "local_image": "art/1038.png"
+    },
+    {
+      "day": 1053,
+      "title": "BasePaused",
+      "subject": "Crypto Culture",
+      "archive_date": "2026-06-27",
+      "artists": 66,
+      "placements": 138643,
+      "minted": 81,
+      "palette_hex": [
+        "#000000",
+        "#ff1010",
+        "#0039ce",
+        "#008431",
+        "#ffe700",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/1053",
+      "image_url": "https://basepaint.net/v3/1053.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "301826f097a42a367be142c8572c39100eaa63b2604e6f205026d8f1476c568a",
+      "local_image": "art/1053.png"
+    },
+    {
+      "day": 1054,
+      "title": "Taste the Chain, Bro!",
+      "subject": "Crypto Culture",
+      "archive_date": "2026-06-28",
+      "artists": 69,
+      "placements": 132759,
+      "minted": 139,
+      "palette_hex": [
+        "#381631",
+        "#e21c61",
+        "#e26159",
+        "#fea85f",
+        "#d8dcb4",
+        "#5eb6ad",
+        "#1b958d",
+        "#105390"
+      ],
+      "page": "https://basepaint.xyz/canvas/1054",
+      "image_url": "https://basepaint.net/v3/1054.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "6b99c744266d87657ac941dcd617d6861ed410704713bc83c63973e1aa4fd627",
+      "local_image": "art/1054.png"
+    },
+    {
+      "day": 1056,
+      "title": "Ancient Cave Paintings II",
+      "subject": "History",
+      "archive_date": "2026-06-30",
+      "artists": 73,
+      "placements": 138465,
+      "minted": 90,
+      "palette_hex": [
+        "#8f6f6a",
+        "#703d57",
+        "#994551",
+        "#573746",
+        "#a38b87",
+        "#baa4a0"
+      ],
+      "page": "https://basepaint.xyz/canvas/1056",
+      "image_url": "https://basepaint.net/v3/1056.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "7077d7d7d9ae75f6e498f79f855cb6f278c7088d8245d8336fa53d799c6b68ea",
+      "local_image": "art/1056.png"
+    },
+    {
+      "day": 1072,
+      "title": "Pillow Talk",
+      "subject": "Crypto Culture",
+      "archive_date": "2026-07-16",
+      "artists": 75,
+      "placements": 147993,
+      "minted": 75,
+      "palette_hex": [
+        "#fae6cd",
+        "#f3c0ce",
+        "#979bc7"
+      ],
+      "page": "https://basepaint.xyz/canvas/1072",
+      "image_url": "https://basepaint.net/v3/1072.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "50661de20229232ad1ab82e57050854dc0c768222ffb35bef5905d2263ca0bec",
+      "local_image": "art/1072.png"
+    },
+    {
+      "day": 1081,
+      "title": "Colossus of Rhodes",
+      "subject": "History",
+      "archive_date": "2026-07-25",
+      "artists": 63,
+      "placements": 131312,
+      "minted": 65,
+      "palette_hex": [
+        "#5292a7",
+        "#6bc5c1",
+        "#ffffff",
+        "#faf4e4",
+        "#e1d8c4",
+        "#c6b9a8",
+        "#b69a8f",
+        "#9c7768"
+      ],
+      "page": "https://basepaint.xyz/canvas/1081",
+      "image_url": "https://basepaint.net/v3/1081.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "cf7df48d1d65dbd5f22599bddea8ed472a1e43a6fe886b73f385b2ee074e54bb",
+      "local_image": "art/1081.png"
+    },
+    {
+      "day": 1084,
+      "title": "Keep the streak alive",
+      "subject": "Crypto Culture",
+      "archive_date": "2026-07-28",
+      "artists": 71,
+      "placements": 134101,
+      "minted": 66,
+      "palette_hex": [
+        "#000000",
+        "#392939",
+        "#bd3910",
+        "#2973ff",
+        "#9c4abd",
+        "#6b6b94",
+        "#ff394a",
+        "#c66308",
+        "#ef7b4a",
+        "#ffa56b",
+        "#adc6f7",
+        "#ffef08",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/1084",
+      "image_url": "https://basepaint.net/v3/1084.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "ac2684471fa0083afeb8d7e43ae99bc1d515efab3d74a3b3063e41bf4d6a3e32",
+      "local_image": "art/1084.png"
+    },
+    {
+      "day": 1095,
+      "title": "Basepaint Through the Ages",
+      "subject": "Crypto Culture",
+      "archive_date": "2026-08-08",
+      "artists": 67,
+      "placements": 128831,
+      "minted": 105,
+      "palette_hex": [
+        "#041740",
+        "#052a76",
+        "#063a9e",
+        "#0044e8",
+        "#3a79ff",
+        "#65b7ff",
+        "#5c4905",
+        "#9f8508",
+        "#facd18",
+        "#ffe878",
+        "#f2d9a0",
+        "#c69b5c",
+        "#633e2c",
+        "#a95a36",
+        "#e58a3a",
+        "#c5b8a4",
+        "#737985",
+        "#c9d2df",
+        "#17483b",
+        "#3c8a62",
+        "#b6353d",
+        "#743e8f",
+        "#ffffff",
+        "#000000"
+      ],
+      "page": "https://basepaint.xyz/canvas/1095",
+      "image_url": "https://basepaint.net/v3/1095.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "668ef113100380c3d7ed020bc59c55ffea3c967f43eaf2e02bae0c9a80c4d1e4",
+      "local_image": "art/1095.png"
+    },
+    {
+      "day": 1096,
+      "title": "On chain Summer Trading Cards",
+      "subject": "Crypto Culture",
+      "archive_date": "2026-08-09",
+      "artists": 67,
+      "placements": 139048,
+      "minted": 70,
+      "palette_hex": [
+        "#fff8c2",
+        "#f7ee82",
+        "#f5c24b",
+        "#f5872c",
+        "#d9533f",
+        "#9a3c68",
+        "#74408a",
+        "#55246b",
+        "#35103f",
+        "#2a022a"
+      ],
+      "page": "https://basepaint.xyz/canvas/1096",
+      "image_url": "https://basepaint.net/v3/1096.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "b44d56afbb4562567943a47119f26c611c9c8d0f5e3c0ac5f96f8366d78ed040",
+      "local_image": "art/1096.png"
+    },
+    {
+      "day": 1097,
+      "title": "The Carved temple",
+      "subject": "History",
+      "archive_date": "2026-08-10",
+      "artists": 68,
+      "placements": 132406,
+      "minted": 61,
+      "palette_hex": [
+        "#fff7ee",
+        "#ffe9d2",
+        "#ffd0a8",
+        "#fea25a",
+        "#d77d68",
+        "#a66a70",
+        "#815e6f",
+        "#5d4b66",
+        "#39445a",
+        "#1e344b"
+      ],
+      "page": "https://basepaint.xyz/canvas/1097",
+      "image_url": "https://basepaint.net/v3/1097.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "debfdf306327b854fa4bfd967633da9eadecb2d66e8311bdd931c53122dc6532",
+      "local_image": "art/1097.png"
+    },
+    {
+      "day": 1099,
+      "title": "Stippling Brian Armstrong",
+      "subject": "Crypto Culture",
+      "archive_date": "2026-08-12",
+      "artists": 64,
+      "placements": 128089,
+      "minted": 87,
+      "palette_hex": [
+        "#000000",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/1099",
+      "image_url": "https://basepaint.net/v3/1099.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "11661d7ff332a4aa943593aeb114f142b45d55f65c6361f69205cd370d79f3d8",
+      "local_image": "art/1099.png"
+    },
+    {
+      "day": 1110,
+      "title": "Fiat Money System",
+      "subject": "Crypto Culture",
+      "archive_date": "2026-08-23",
+      "artists": 65,
+      "placements": 108214,
+      "minted": 72,
+      "palette_hex": [
+        "#b8ffc0",
+        "#013109"
+      ],
+      "page": "https://basepaint.xyz/canvas/1110",
+      "image_url": "https://basepaint.net/v3/1110.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "46291d9140bbab64ad2555bf646f0eb440e17814662c3b952e48aa6ba547965c",
+      "local_image": "art/1110.png"
+    },
+    {
+      "day": 1114,
+      "title": "ETH & SONS",
+      "subject": "Crypto Culture",
+      "archive_date": "2026-08-27",
+      "artists": 70,
+      "placements": 147267,
+      "minted": 67,
+      "palette_hex": [
+        "#280b0b",
+        "#43172b",
+        "#6c2e53",
+        "#884b87",
+        "#aa73e0",
+        "#c09aec",
+        "#b0ecf9",
+        "#d9f8ff"
+      ],
+      "page": "https://basepaint.xyz/canvas/1114",
+      "image_url": "https://basepaint.net/v3/1114.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "a165072a5bf52629676089f26b61bf5f4c27e86832ce209e454cb83da68fad19",
+      "local_image": "art/1114.png"
+    },
+    {
+      "day": 1139,
+      "title": "Base Chain Bootleg Graphic",
+      "subject": "Crypto Culture",
+      "archive_date": "2026-09-21",
+      "artists": 59,
+      "placements": 116906,
+      "minted": 1093,
+      "palette_hex": [
+        "#000000",
+        "#ffffff",
+        "#c7d0dd",
+        "#4b5563",
+        "#0000ff",
+        "#3c8aff",
+        "#00e5ff",
+        "#b8a581",
+        "#ffd12f",
+        "#ff7900",
+        "#fc401f",
+        "#66c800",
+        "#b6f569",
+        "#fea8cd",
+        "#ff2d9a",
+        "#7a2cff",
+        "#101052"
+      ],
+      "page": "https://basepaint.xyz/canvas/1139",
+      "image_url": "https://basepaint.net/v3/1139.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "39197ed99f9f36584ef1495ac6bf60a49c503bb43b8b851fec89e9f3a1b81bc1",
+      "local_image": "art/1139.png"
+    },
+    {
+      "day": 1141,
+      "title": "The Magnificent Duo",
+      "subject": "History",
+      "archive_date": "2026-09-23",
+      "artists": 75,
+      "placements": 146457,
+      "minted": 74,
+      "palette_hex": [
+        "#29232a",
+        "#60434c",
+        "#a35e4d",
+        "#d78a55",
+        "#e9c97d",
+        "#789b79",
+        "#486877"
+      ],
+      "page": "https://basepaint.xyz/canvas/1141",
+      "image_url": "https://basepaint.net/v3/1141.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "c60585d8c449ebf2c2773db909d1138f08648b941087f5eb81d012083307223d",
+      "local_image": "art/1141.png"
+    },
+    {
+      "day": 1146,
+      "title": "ETH Gem",
+      "subject": "Crypto Culture",
+      "archive_date": "2026-09-28",
+      "artists": 74,
+      "placements": 146174,
+      "minted": 62,
+      "palette_hex": [
+        "#615e85",
+        "#9c8dc2",
+        "#d9a3cd",
+        "#ebc3a7",
+        "#e0e0dc",
+        "#a3d1af",
+        "#90b4de",
+        "#717fb0"
+      ],
+      "page": "https://basepaint.xyz/canvas/1146",
+      "image_url": "https://basepaint.net/v3/1146.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "6ec79b5e0c789930c550a239a76eea384496af896e73f2392695323dba8157c8",
+      "local_image": "art/1146.png"
+    },
+    {
+      "day": 1150,
+      "title": "BasePaint’s Phone Wallpapers",
+      "subject": "Crypto Culture",
+      "archive_date": "2026-10-02",
+      "artists": 68,
+      "placements": 160368,
+      "minted": 58,
+      "palette_hex": [
+        "#2a1b44",
+        "#5d3591",
+        "#8a59bc",
+        "#c86eb7",
+        "#f38dbc",
+        "#ffbed5",
+        "#6aa8e0",
+        "#89d8f0",
+        "#8ed870",
+        "#ffe86f",
+        "#fff7d9"
+      ],
+      "page": "https://basepaint.xyz/canvas/1150",
+      "image_url": "https://basepaint.net/v3/1150.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "2d6890d2f1a2adc44e9e566ccb7c7e8ca295fb7f4c179558010dc79e8c387faf",
+      "local_image": "art/1150.png"
+    },
+    {
+      "day": 1153,
+      "title": "Up Up",
+      "subject": "Crypto Culture",
+      "archive_date": "2026-10-05",
+      "artists": 76,
+      "placements": 137894,
+      "minted": 62,
+      "palette_hex": [
+        "#1c2522",
+        "#34483a",
+        "#4f6847",
+        "#718755",
+        "#9eaa69",
+        "#53686b",
+        "#789093",
+        "#aab8ae",
+        "#e5dec3",
+        "#d6b85f",
+        "#c9a44e",
+        "#c65f4d",
+        "#8f3f3b"
+      ],
+      "page": "https://basepaint.xyz/canvas/1153",
+      "image_url": "https://basepaint.net/v3/1153.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "3749aba7bb25cc7be0ce8a50e06934f2f22563ec85b32f4ca265ac4e1290aa0d",
+      "local_image": "art/1153.png"
+    },
+    {
+      "day": 1158,
+      "title": "The BTC Observatory",
+      "subject": "Crypto Culture",
+      "archive_date": "2026-10-10",
+      "artists": 72,
+      "placements": 138606,
+      "minted": 53,
+      "palette_hex": [
+        "#1a100c",
+        "#4a2d18",
+        "#9c6837",
+        "#d4a753",
+        "#7a9cb5",
+        "#cfd8d8"
+      ],
+      "page": "https://basepaint.xyz/canvas/1158",
+      "image_url": "https://basepaint.net/v3/1158.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "1e8c293bdd05b8ae2b5cf98d1ab8f5eb452e5a240a7b10171058727d4c7e1696",
+      "local_image": "art/1158.png"
+    },
+    {
+      "day": 1166,
+      "title": "The Living Archive",
+      "subject": "History",
+      "archive_date": "2026-10-18",
+      "artists": 73,
+      "placements": 137712,
+      "minted": 41,
+      "palette_hex": [
+        "#000000",
+        "#00472d",
+        "#ad4800",
+        "#e6c105",
+        "#e0ff9e"
+      ],
+      "page": "https://basepaint.xyz/canvas/1166",
+      "image_url": "https://basepaint.net/v3/1166.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "61f36c272bf0927655705a8401d4cd140c6ba1e9924350af3765ebcd333f7be9",
+      "local_image": "art/1166.png"
+    },
+    {
+      "day": 1168,
+      "title": "Food Chain",
+      "subject": "Crypto Culture",
+      "archive_date": "2026-10-20",
+      "artists": 67,
+      "placements": 134438,
+      "minted": 47,
+      "palette_hex": [
+        "#0a0726",
+        "#442d7d",
+        "#8245a9",
+        "#6a50de",
+        "#9270db",
+        "#e47aff",
+        "#cd407f",
+        "#d86db6",
+        "#e89cc3",
+        "#f0c5f1",
+        "#d2d164",
+        "#c8993e",
+        "#3ba353",
+        "#2f833f"
+      ],
+      "page": "https://basepaint.xyz/canvas/1168",
+      "image_url": "https://basepaint.net/v3/1168.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "1615891f106f62adff468c8fc40d926b51614bb4611fc5055c1a22fd441c6717",
+      "local_image": "art/1168.png"
+    },
+    {
+      "day": 1169,
+      "title": "One Drawing Four Styles",
+      "subject": "Crypto Culture",
+      "archive_date": "2026-10-21",
+      "artists": 76,
+      "placements": 173521,
+      "minted": 60,
+      "palette_hex": [
+        "#ffffff",
+        "#cccccc",
+        "#888888",
+        "#000000",
+        "#ccff00",
+        "#ff3fac",
+        "#31d6ff",
+        "#2f7f6f"
+      ],
+      "page": "https://basepaint.xyz/canvas/1169",
+      "image_url": "https://basepaint.net/v3/1169.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "44a0d1d166a5a1de6f7652b0ea96be4449316ba7fa9263dab001b4cdf3b22b9b",
+      "local_image": "art/1169.png"
+    },
+    {
+      "day": 1174,
+      "title": "Meme Coins Forever!!",
+      "subject": "Crypto Culture",
+      "archive_date": "2026-10-26",
+      "artists": 64,
+      "placements": 147672,
+      "minted": 45,
+      "palette_hex": [
+        "#101923",
+        "#293848",
+        "#586d7c",
+        "#91a5b2",
+        "#c8d6db",
+        "#f5faf8",
+        "#71e9dc",
+        "#2dbfcf",
+        "#5999eb",
+        "#a4b6ff",
+        "#977ce4",
+        "#ca83db",
+        "#f2a2d8",
+        "#f28faf",
+        "#f5aa98",
+        "#f4d18e",
+        "#d5e9a1",
+        "#8fdeb8"
+      ],
+      "page": "https://basepaint.xyz/canvas/1174",
+      "image_url": "https://basepaint.net/v3/1174.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "0fb4e996141c1d181cb677f8630c10cb6a08a542a036fd3ec4a5c1f1b4c06a41",
+      "local_image": "art/1174.png"
+    },
+    {
+      "day": 1189,
+      "title": "Karaoke at 3AM",
+      "subject": "Crypto Culture",
+      "archive_date": "2026-11-10",
+      "artists": 64,
+      "placements": 141516,
+      "minted": 40,
+      "palette_hex": [
+        "#f4c4d4",
+        "#ea92ab",
+        "#af7fc2",
+        "#9085d0",
+        "#8c76be",
+        "#61567d"
+      ],
+      "page": "https://basepaint.xyz/canvas/1189",
+      "image_url": "https://basepaint.net/v3/1189.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "13d0689e05b9dd3221d3f373898bc6008283e3da0aa6c90683f7d228ea703844",
+      "local_image": "art/1189.png"
+    },
+    {
+      "day": 1201,
+      "title": "Nothing new under the sun",
+      "subject": "History",
+      "archive_date": "2026-11-22",
+      "artists": 63,
+      "placements": 120788,
+      "minted": 37,
+      "palette_hex": [
+        "#edcd6e",
+        "#de923d",
+        "#d25b1a",
+        "#c03716",
+        "#a52017",
+        "#7b0e10",
+        "#4e0c16"
+      ],
+      "page": "https://basepaint.xyz/canvas/1201",
+      "image_url": "https://basepaint.net/v3/1201.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "fdf1323b61913591234acd972ccbd4ca4a151d9072a13aa28ff181c878a22819",
+      "local_image": "art/1201.png"
+    }
+  ]
+}

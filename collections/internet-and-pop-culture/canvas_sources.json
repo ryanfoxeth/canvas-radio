@@ -1,0 +1,4553 @@
+{
+  "art_credit": "BasePaint and the contributing artists of each canvas",
+  "art_license": "CC0-1.0",
+  "license_source": "https://basepaint.xyz/about",
+  "metadata_verified_at": "2026-11-27T22:21:28+00:00",
+  "canvases": [
+    {
+      "day": 1,
+      "title": "On chain summer",
+      "subject": "Crypto Culture",
+      "archive_date": "2023-08-10",
+      "artists": 101,
+      "placements": 27595,
+      "minted": 5658,
+      "palette_hex": [
+        "#F7EE82",
+        "#F5872C",
+        "#55246B",
+        "#2A022A"
+      ],
+      "page": "https://basepaint.xyz/canvas/1",
+      "image_url": "https://basepaint.xyz/api/art/image?day=1&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "d5e92b13ad2982efc0ae9cd977f6de7d977bc08013d0c308ef36d95e6c1ea3a7",
+      "local_image": "art/1.png"
+    },
+    {
+      "day": 2,
+      "title": "Your first NFT",
+      "subject": "Crypto Culture",
+      "archive_date": "2023-08-11",
+      "artists": 161,
+      "placements": 46961,
+      "minted": 654,
+      "palette_hex": [
+        "#FFE9D2",
+        "#FEA25A",
+        "#815E6F",
+        "#1E344B"
+      ],
+      "page": "https://basepaint.xyz/canvas/2",
+      "image_url": "https://basepaint.xyz/api/art/image?day=2&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "caf1ea6481327b2ab6b4944ab81bb3c6b1fe1b47d1319c2e7092480626e3e473",
+      "local_image": "art/2.png"
+    },
+    {
+      "day": 3,
+      "title": "CryptoPunks",
+      "subject": "Crypto Culture",
+      "archive_date": "2023-08-12",
+      "artists": 149,
+      "placements": 47874,
+      "minted": 461,
+      "palette_hex": [
+        "#EAFFAB",
+        "#26CEB3",
+        "#1B7B9B",
+        "#2B1C53"
+      ],
+      "page": "https://basepaint.xyz/canvas/3",
+      "image_url": "https://basepaint.xyz/api/art/image?day=3&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "3ebb07ac750b930d17ff589eced303ad6f896d3f91904991cc2a3fd5fdd9e896",
+      "local_image": "art/3.png"
+    },
+    {
+      "day": 8,
+      "title": "Whales",
+      "subject": "Crypto Culture",
+      "archive_date": "2023-08-17",
+      "artists": 312,
+      "placements": 64720,
+      "minted": 349,
+      "palette_hex": [
+        "#6972A5",
+        "#000000",
+        "#393273",
+        "#FFFFFF"
+      ],
+      "page": "https://basepaint.xyz/canvas/8",
+      "image_url": "https://basepaint.xyz/api/art/image?day=8&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "f478644cef900ec2a78f90f5fe5ca2708272293db7d7b9b05c5cdbbfe77559cf",
+      "local_image": "art/8.png"
+    },
+    {
+      "day": 9,
+      "title": "Pixelmon Kevin",
+      "subject": "Crypto Culture",
+      "archive_date": "2023-08-18",
+      "artists": 350,
+      "placements": 63860,
+      "minted": 768,
+      "palette_hex": [
+        "#FFFFB4",
+        "#051865",
+        "#ADE6FF",
+        "#23C873",
+        "#136B3E"
+      ],
+      "page": "https://basepaint.xyz/canvas/9",
+      "image_url": "https://basepaint.xyz/api/art/image?day=9&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "6b13e2ff44b0beee8e6cd62866472e7d6058037cc093d586123e31cf185b946b",
+      "local_image": "art/9.png"
+    },
+    {
+      "day": 17,
+      "title": "CryptoWinter",
+      "subject": "Crypto Culture",
+      "archive_date": "2023-08-26",
+      "artists": 429,
+      "placements": 73463,
+      "minted": 1494,
+      "palette_hex": [
+        "#21285A",
+        "#A6D6B4",
+        "#598398",
+        "#EDF2CF"
+      ],
+      "page": "https://basepaint.xyz/canvas/17",
+      "image_url": "https://basepaint.xyz/api/art/image?day=17&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "840b69da973709c5eb9c96cd727c95bda7ed839f1beaaadc32191119c7465cf5",
+      "local_image": "art/17.png"
+    },
+    {
+      "day": 22,
+      "title": "xcopy",
+      "subject": "Crypto Culture",
+      "archive_date": "2023-08-31",
+      "artists": 501,
+      "placements": 92387,
+      "minted": 2323,
+      "palette_hex": [
+        "#000103",
+        "#055451",
+        "#81FEC9",
+        "#F6036F"
+      ],
+      "page": "https://basepaint.xyz/canvas/22",
+      "image_url": "https://basepaint.xyz/api/art/image?day=22&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "b500256f642081eac08082e7936b962f9fb5b1d10bd67c43db05e924f9486270",
+      "local_image": "art/22.png"
+    },
+    {
+      "day": 23,
+      "title": "Miyazaki",
+      "subject": "Pop Culture",
+      "archive_date": "2023-09-01",
+      "artists": 523,
+      "placements": 90143,
+      "minted": 1189,
+      "palette_hex": [
+        "#41BBE5",
+        "#9ED73C",
+        "#B94048",
+        "#FFFDB3",
+        "#FFFFFF"
+      ],
+      "page": "https://basepaint.xyz/canvas/23",
+      "image_url": "https://basepaint.xyz/api/art/image?day=23&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "8888ee557e3cb1966d448bea5341d7ee30e0217085f504d3883bdd3e3d13989d",
+      "local_image": "art/23.png"
+    },
+    {
+      "day": 24,
+      "title": "Pepe",
+      "subject": "Memes & Pepe",
+      "archive_date": "2023-09-02",
+      "artists": 540,
+      "placements": 102663,
+      "minted": 1893,
+      "palette_hex": [
+        "#E1EDED",
+        "#F7DF4C",
+        "#4B8D32",
+        "#D03121",
+        "#2A22EB",
+        "#170E24"
+      ],
+      "page": "https://basepaint.xyz/canvas/24",
+      "image_url": "https://basepaint.xyz/api/art/image?day=24&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "33b5dfc280e87237f935e3ebdea883a1dad29225fa439371135c8592461da225",
+      "local_image": "art/24.png"
+    },
+    {
+      "day": 27,
+      "title": "Conspiracy",
+      "subject": "Pop Culture",
+      "archive_date": "2023-09-05",
+      "artists": 636,
+      "placements": 112977,
+      "minted": 1303,
+      "palette_hex": [
+        "#292c39",
+        "#f68d94",
+        "#5a4852",
+        "#10141c"
+      ],
+      "page": "https://basepaint.xyz/canvas/27",
+      "image_url": "https://basepaint.xyz/api/art/image?day=27&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "bf83adc76603f49669ef80b6454fa69636b4daec0d7cc3f8ff93c53dbde7e9bd",
+      "local_image": "art/27.png"
+    },
+    {
+      "day": 29,
+      "title": "Daft Punk",
+      "subject": "Pop Culture",
+      "archive_date": "2023-09-07",
+      "artists": 632,
+      "placements": 110578,
+      "minted": 1039,
+      "palette_hex": [
+        "#000000",
+        "#473a3d",
+        "#f4db90",
+        "#edd7e1",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/29",
+      "image_url": "https://basepaint.xyz/api/art/image?day=29&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "52ca5e020203c4e5ed8d14b40f448fe45e33bddb503160457d52699870da66e3",
+      "local_image": "art/29.png"
+    },
+    {
+      "day": 30,
+      "title": "Anime Classics",
+      "subject": "Pop Culture",
+      "archive_date": "2023-09-08",
+      "artists": 642,
+      "placements": 106285,
+      "minted": 957,
+      "palette_hex": [
+        "#e8e7ce",
+        "#f0aaad",
+        "#ee8474",
+        "#3c74c6"
+      ],
+      "page": "https://basepaint.xyz/canvas/30",
+      "image_url": "https://basepaint.xyz/api/art/image?day=30&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "7f23efaad957f57c283198b56834eab7735f5ec0da93b77b9f3d5f6378ae498b",
+      "local_image": "art/30.png"
+    },
+    {
+      "day": 34,
+      "title": "Queen",
+      "subject": "Pop Culture",
+      "archive_date": "2023-09-12",
+      "artists": 705,
+      "placements": 94718,
+      "minted": 520,
+      "palette_hex": [
+        "#f7dfe9",
+        "#ec5b70",
+        "#335838",
+        "#0d2724"
+      ],
+      "page": "https://basepaint.xyz/canvas/34",
+      "image_url": "https://basepaint.xyz/api/art/image?day=34&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "44a127ff58e3a129b50cfce449097b2bcc423020ef6ef73feecda7de54a68308",
+      "local_image": "art/34.png"
+    },
+    {
+      "day": 37,
+      "title": "Rick & Morty",
+      "subject": "Pop Culture",
+      "archive_date": "2023-09-15",
+      "artists": 561,
+      "placements": 85493,
+      "minted": 619,
+      "palette_hex": [
+        "#1c1e45",
+        "#54acb5",
+        "#8dc664",
+        "#4a9643",
+        "#faf074"
+      ],
+      "page": "https://basepaint.xyz/canvas/37",
+      "image_url": "https://basepaint.xyz/api/art/image?day=37&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "018b40b09801cafa031b0f8f312258a801054c1142c0a92807d859625eb48093",
+      "local_image": "art/37.png"
+    },
+    {
+      "day": 39,
+      "title": "Jack Butcher",
+      "subject": "Crypto Culture",
+      "archive_date": "2023-09-17",
+      "artists": 568,
+      "placements": 84679,
+      "minted": 929,
+      "palette_hex": [
+        "#000000",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/39",
+      "image_url": "https://basepaint.xyz/api/art/image?day=39&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "37c7ba82f5ab97eadbeee18381bc43ec00f036bb1501a4ba9f6efdda833ed8c1",
+      "local_image": "art/39.png"
+    },
+    {
+      "day": 45,
+      "title": "infinite neon sadness",
+      "subject": "Memes & Pepe",
+      "archive_date": "2023-09-23",
+      "artists": 679,
+      "placements": 112493,
+      "minted": 854,
+      "palette_hex": [
+        "#222323",
+        "#eb59d6",
+        "#80fba1",
+        "#f1f6f0"
+      ],
+      "page": "https://basepaint.xyz/canvas/45",
+      "image_url": "https://basepaint.xyz/api/art/image?day=45&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "e29ab3824ecadf971303b6ed0e4ba527b8e80cbc1bb196f9c089d8c0a30b7a16",
+      "local_image": "art/45.png"
+    },
+    {
+      "day": 46,
+      "title": "Yellow Submarine",
+      "subject": "Pop Culture",
+      "archive_date": "2023-09-24",
+      "artists": 676,
+      "placements": 101479,
+      "minted": 733,
+      "palette_hex": [
+        "#070b28",
+        "#064546",
+        "#946b02",
+        "#fcd60e"
+      ],
+      "page": "https://basepaint.xyz/canvas/46",
+      "image_url": "https://basepaint.xyz/api/art/image?day=46&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "c63593e97801dfb1b9d1b2fbf9d5afab4b44cf15201b3fd54e8ca90611089f60",
+      "local_image": "art/46.png"
+    },
+    {
+      "day": 48,
+      "title": "Comic Book Day (Sep 25)",
+      "subject": "Pop Culture",
+      "archive_date": "2023-09-26",
+      "artists": 754,
+      "placements": 123839,
+      "minted": 705,
+      "palette_hex": [
+        "#742727",
+        "#b42e29",
+        "#110a18",
+        "#5a4166"
+      ],
+      "page": "https://basepaint.xyz/canvas/48",
+      "image_url": "https://basepaint.xyz/api/art/image?day=48&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "7a15d6d0c031a746082ea28d57e9c77c87b0dd86a79a388d4c25388fac679ea8",
+      "local_image": "art/48.png"
+    },
+    {
+      "day": 53,
+      "title": "@songadaymann",
+      "subject": "Pop Culture",
+      "archive_date": "2023-10-01",
+      "artists": 520,
+      "placements": 87046,
+      "minted": 724,
+      "palette_hex": [
+        "#2b0f54",
+        "#3368dc",
+        "#ab1f65",
+        "#ff8142",
+        "#ffda45",
+        "#fff7f8"
+      ],
+      "page": "https://basepaint.xyz/canvas/53",
+      "image_url": "https://basepaint.xyz/api/art/image?day=53&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "8040cbf8ae1254a4a7d46a98016aedd74495fba5ba94460702830147f456a5d1",
+      "local_image": "art/53.png"
+    },
+    {
+      "day": 56,
+      "title": "Quentin Tarantino",
+      "subject": "Pop Culture",
+      "archive_date": "2023-10-04",
+      "artists": 582,
+      "placements": 97484,
+      "minted": 640,
+      "palette_hex": [
+        "#241b00",
+        "#ea9029",
+        "#d7ab2c",
+        "#d13232",
+        "#68090f"
+      ],
+      "page": "https://basepaint.xyz/canvas/56",
+      "image_url": "https://basepaint.xyz/api/art/image?day=56&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "9f737e4048cca18ca27086b3a9e969238168526df416f6507cc442449283038e",
+      "local_image": "art/56.png"
+    },
+    {
+      "day": 58,
+      "title": "PartyDAO Launch Party",
+      "subject": "Crypto Culture",
+      "archive_date": "2023-10-06",
+      "artists": 647,
+      "placements": 113754,
+      "minted": 958,
+      "palette_hex": [
+        "#a7b8cf",
+        "#2e3847",
+        "#00c1fa",
+        "#ec0000",
+        "#ff8946",
+        "#ff6bf3"
+      ],
+      "page": "https://basepaint.xyz/canvas/58",
+      "image_url": "https://basepaint.xyz/api/art/image?day=58&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "51c94d52eedb728056558412f10f098c01bf2cde0852867abdd6fa7a799b2ff5",
+      "local_image": "art/58.png"
+    },
+    {
+      "day": 59,
+      "title": "Vitalik",
+      "subject": "Crypto Culture",
+      "archive_date": "2023-10-07",
+      "artists": 654,
+      "placements": 104594,
+      "minted": 802,
+      "palette_hex": [
+        "#ffffff",
+        "#ebd174",
+        "#c47ab4",
+        "#412e6a"
+      ],
+      "page": "https://basepaint.xyz/canvas/59",
+      "image_url": "https://basepaint.xyz/api/art/image?day=59&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "afecd0dd23d8933f94080af8c60b447117737c67de6926a2111fd0f9853055af",
+      "local_image": "art/59.png"
+    },
+    {
+      "day": 60,
+      "title": "Elon Musk",
+      "subject": "Pop Culture",
+      "archive_date": "2023-10-08",
+      "artists": 665,
+      "placements": 103832,
+      "minted": 748,
+      "palette_hex": [
+        "#ecfeef",
+        "#e2a34a",
+        "#272944"
+      ],
+      "page": "https://basepaint.xyz/canvas/60",
+      "image_url": "https://basepaint.xyz/api/art/image?day=60&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "a415e136cda9b54493f9a9d0761fd741e9460f1fc9647b38715422e8b769f056",
+      "local_image": "art/60.png"
+    },
+    {
+      "day": 63,
+      "title": "PRINCE (PURPLE RAIN)",
+      "subject": "Pop Culture",
+      "archive_date": "2023-10-11",
+      "artists": 777,
+      "placements": 122956,
+      "minted": 496,
+      "palette_hex": [
+        "#131625",
+        "#DCA4CD",
+        "#4D4D7D",
+        "#FBE7EA"
+      ],
+      "page": "https://basepaint.xyz/canvas/63",
+      "image_url": "https://basepaint.xyz/api/art/image?day=63&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "af10bf1ca90719ede1686769841e14c75375cd17e09064315918119c14b1ecde",
+      "local_image": "art/63.png"
+    },
+    {
+      "day": 65,
+      "title": "The Matrix",
+      "subject": "Pop Culture",
+      "archive_date": "2023-10-13",
+      "artists": 770,
+      "placements": 120479,
+      "minted": 512,
+      "palette_hex": [
+        "#5faa96",
+        "#4a6074",
+        "#2a2136",
+        "#b2ed97"
+      ],
+      "page": "https://basepaint.xyz/canvas/65",
+      "image_url": "https://basepaint.xyz/api/art/image?day=65&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "6d8e5ae1d81d12c8a1f1c093b62dab6e85e701e65fee972f47eb26452c180899",
+      "local_image": "art/65.png"
+    },
+    {
+      "day": 73,
+      "title": "Harry Potter",
+      "subject": "Pop Culture",
+      "archive_date": "2023-10-21",
+      "artists": 802,
+      "placements": 118055,
+      "minted": 412,
+      "palette_hex": [
+        "#26283b",
+        "#853e81",
+        "#a8dde8",
+        "#56bbb7"
+      ],
+      "page": "https://basepaint.xyz/canvas/73",
+      "image_url": "https://basepaint.xyz/api/art/image?day=73&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "1851cf26cbad49e969411b45afbf0cad9f07692a690fff47555f4b0ea2283c3d",
+      "local_image": "art/73.png"
+    },
+    {
+      "day": 86,
+      "title": "US Federal Reserve",
+      "subject": "Crypto Culture",
+      "archive_date": "2023-11-03",
+      "artists": 776,
+      "placements": 115378,
+      "minted": 314,
+      "palette_hex": [
+        "#fcf1d5",
+        "#ba1126",
+        "#740006",
+        "#6c9abc",
+        "#092f49"
+      ],
+      "page": "https://basepaint.xyz/canvas/86",
+      "image_url": "https://basepaint.xyz/api/art/image?day=86&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "6b4b39e4d2b369a499ff40693e5b390221d2ac247595f3b7d7f9fb23b510c059",
+      "local_image": "art/86.png"
+    },
+    {
+      "day": 98,
+      "title": "Noun #913",
+      "subject": "Crypto Culture",
+      "archive_date": "2023-11-15",
+      "artists": 651,
+      "placements": 116643,
+      "minted": 974,
+      "palette_hex": [
+        "#D5D7E1",
+        "#fac318",
+        "#d68528",
+        "#909d0c",
+        "#1f1d29",
+        "#000000"
+      ],
+      "page": "https://basepaint.xyz/canvas/98",
+      "image_url": "https://basepaint.xyz/api/art/image?day=98&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "a6a4009dab9e7192324b07bbd70bff5f6e6e6a84b04d176e9b0729fa90197520",
+      "local_image": "art/98.png"
+    },
+    {
+      "day": 99,
+      "title": "Noun #914",
+      "subject": "Crypto Culture",
+      "archive_date": "2023-11-16",
+      "artists": 609,
+      "placements": 112104,
+      "minted": 1017,
+      "palette_hex": [
+        "#cfd1dc",
+        "#ffffff",
+        "#622d10",
+        "#a32f17",
+        "#fd3822",
+        "#000000"
+      ],
+      "page": "https://basepaint.xyz/canvas/99",
+      "image_url": "https://basepaint.xyz/api/art/image?day=99&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "42cc924863943a3e761dd94dd6226b87d849dc05410b5556533ef5f57f8777bf",
+      "local_image": "art/99.png"
+    },
+    {
+      "day": 100,
+      "title": "Nouns #915",
+      "subject": "Crypto Culture",
+      "archive_date": "2023-11-17",
+      "artists": 596,
+      "placements": 108714,
+      "minted": 1312,
+      "palette_hex": [
+        "#C3ECF7",
+        "#4d3de6",
+        "#72493c",
+        "#cdaea9",
+        "#ffed31",
+        "#000000"
+      ],
+      "page": "https://basepaint.xyz/canvas/100",
+      "image_url": "https://basepaint.xyz/api/art/image?day=100&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "b7729eb2b384d6557f8a2932c3f22dacde95d250eec5a26164f4009625ce5713",
+      "local_image": "art/100.png"
+    },
+    {
+      "day": 103,
+      "title": "Periodic Table Of The Elements",
+      "subject": "Pop Culture",
+      "archive_date": "2023-11-20",
+      "artists": 624,
+      "placements": 98490,
+      "minted": 192,
+      "palette_hex": [
+        "#392b35",
+        "#7a9c96",
+        "#486b7f",
+        "#d1bfb0",
+        "#bb474f"
+      ],
+      "page": "https://basepaint.xyz/canvas/103",
+      "image_url": "https://basepaint.net/v3/0103.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "a9c3c0ad84454edd8b4ac1c25ab9b63d3eb0c0964172398663d5507498f55d9b",
+      "local_image": "art/103.png"
+    },
+    {
+      "day": 114,
+      "title": "Amphibians",
+      "subject": "Memes & Pepe",
+      "archive_date": "2023-12-01",
+      "artists": 529,
+      "placements": 86393,
+      "minted": 199,
+      "palette_hex": [
+        "#1c3144",
+        "#596f62",
+        "#7ea16b",
+        "#c3d898"
+      ],
+      "page": "https://basepaint.xyz/canvas/114",
+      "image_url": "https://basepaint.net/v3/0114.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "7bf358518eaf0a346fdaa07d79777082f5ec8ddfdbbb56b0bdd71067c4acd0d8",
+      "local_image": "art/114.png"
+    },
+    {
+      "day": 117,
+      "title": "Kawaii かわいい",
+      "subject": "Pop Culture",
+      "archive_date": "2023-12-04",
+      "artists": 438,
+      "placements": 69784,
+      "minted": 221,
+      "palette_hex": [
+        "#084b83",
+        "#42bfdd",
+        "#bbe6e4",
+        "#f0f6f6",
+        "#ff66b3"
+      ],
+      "page": "https://basepaint.xyz/canvas/117",
+      "image_url": "https://basepaint.net/v3/0117.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "9d5bef0226f2290da258be1d9797e151c636277d5cf83178f0f9abf23f1719a6",
+      "local_image": "art/117.png"
+    },
+    {
+      "day": 118,
+      "title": "Money",
+      "subject": "Crypto Culture",
+      "archive_date": "2023-12-05",
+      "artists": 526,
+      "placements": 81099,
+      "minted": 273,
+      "palette_hex": [
+        "#8d5a97",
+        "#907f9f",
+        "#a4a5ae",
+        "#b0c7bd",
+        "#b8ebd0"
+      ],
+      "page": "https://basepaint.xyz/canvas/118",
+      "image_url": "https://basepaint.net/v3/0118.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "ad8797458061211fa4d19e0c98d0e350f39c0712e5ba6add9e3bdfc99f81ce7d",
+      "local_image": "art/118.png"
+    },
+    {
+      "day": 120,
+      "title": "Shadows",
+      "subject": "Pop Culture",
+      "archive_date": "2023-12-07",
+      "artists": 502,
+      "placements": 83333,
+      "minted": 333,
+      "palette_hex": [
+        "#28262c",
+        "#998fc7",
+        "#d4c2fc",
+        "#f9f5ff"
+      ],
+      "page": "https://basepaint.xyz/canvas/120",
+      "image_url": "https://basepaint.net/v3/0120.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "cfc88405dff88dbb3776a020a731dd399ea84d9e0074f29b9ab6d79fddd662b4",
+      "local_image": "art/120.png"
+    },
+    {
+      "day": 121,
+      "title": "Ninjas",
+      "subject": "Pop Culture",
+      "archive_date": "2023-12-08",
+      "artists": 588,
+      "placements": 97148,
+      "minted": 289,
+      "palette_hex": [
+        "#ea638c",
+        "#b33c86",
+        "#2B1E67",
+        "#03012c"
+      ],
+      "page": "https://basepaint.xyz/canvas/121",
+      "image_url": "https://basepaint.net/v3/0121.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "56b92bd7e60cc3cad10829af41b95cc12eb909e92f5ddf7558ac05859933427c",
+      "local_image": "art/121.png"
+    },
+    {
+      "day": 129,
+      "title": "Hackers",
+      "subject": "Crypto Culture",
+      "archive_date": "2023-12-16",
+      "artists": 627,
+      "placements": 97202,
+      "minted": 472,
+      "palette_hex": [
+        "#000000",
+        "#66666e",
+        "#9999a1",
+        "#e6e6e9",
+        "#f4f4f6"
+      ],
+      "page": "https://basepaint.xyz/canvas/129",
+      "image_url": "https://basepaint.net/v3/0129.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "2f456bd997a292a57c60082d91bf74592d3105bcbe0f479279be9f1cc50d9b72",
+      "local_image": "art/129.png"
+    },
+    {
+      "day": 131,
+      "title": "Fire & Flames",
+      "subject": "Memes & Pepe",
+      "archive_date": "2023-12-18",
+      "artists": 620,
+      "placements": 105098,
+      "minted": 419,
+      "palette_hex": [
+        "#d7cf07",
+        "#d98324",
+        "#a40606",
+        "#5a0002"
+      ],
+      "page": "https://basepaint.xyz/canvas/131",
+      "image_url": "https://basepaint.net/v3/0131.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "939e73611e033e8d9cd684ea37203335d9a403577486c0441875b9fdcdbe8e89",
+      "local_image": "art/131.png"
+    },
+    {
+      "day": 145,
+      "title": "2023 Year in Review",
+      "subject": "Crypto Culture",
+      "archive_date": "2024-01-01",
+      "artists": 471,
+      "placements": 100455,
+      "minted": 418,
+      "palette_hex": [
+        "#1a011b",
+        "#ffffe6",
+        "#d17288",
+        "#d68f7e"
+      ],
+      "page": "https://basepaint.xyz/canvas/145",
+      "image_url": "https://basepaint.net/v3/0145.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "7aa12492719cfe9b5d3649811ca80048d9ae2e5cdc0df6501bada9072683c316",
+      "local_image": "art/145.png"
+    },
+    {
+      "day": 146,
+      "title": "Steamboat Willie",
+      "subject": "Pop Culture",
+      "archive_date": "2024-01-02",
+      "artists": 436,
+      "placements": 113379,
+      "minted": 555,
+      "palette_hex": [
+        "#e9f2f6",
+        "#c1b08f",
+        "#917164",
+        "#262329"
+      ],
+      "page": "https://basepaint.xyz/canvas/146",
+      "image_url": "https://basepaint.net/v3/0146.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "a8394ea7499f1cae77357f24c204d3b27ca87826b2b1309aa6913630ab5af536",
+      "local_image": "art/146.png"
+    },
+    {
+      "day": 156,
+      "title": "Happy BTC ETF day",
+      "subject": "Crypto Culture",
+      "archive_date": "2024-01-12",
+      "artists": 404,
+      "placements": 103548,
+      "minted": 411,
+      "palette_hex": [
+        "#b9d59c",
+        "#fbd8d2",
+        "#994b62"
+      ],
+      "page": "https://basepaint.xyz/canvas/156",
+      "image_url": "https://basepaint.net/v3/0156.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "8e529e67cfa9e90f2c378743967904db41d1f8f6bc3a1b15ce0b810dc3d00abd",
+      "local_image": "art/156.png"
+    },
+    {
+      "day": 162,
+      "title": "Infinitely Based Yellow Nouniverse",
+      "subject": "Crypto Culture",
+      "archive_date": "2024-01-18",
+      "artists": 501,
+      "placements": 124210,
+      "minted": 990,
+      "palette_hex": [
+        "#f8ce13",
+        "#F5E2A2",
+        "#e47f28",
+        "#4b3846"
+      ],
+      "page": "https://basepaint.xyz/canvas/162",
+      "image_url": "https://basepaint.net/v3/0162.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "000bdc896cd6d012e56ef46d68d518e6937292c74145d26efb74381ac4edb422",
+      "local_image": "art/162.png"
+    },
+    {
+      "day": 167,
+      "title": "I Like Turtles",
+      "subject": "Memes & Pepe",
+      "archive_date": "2024-01-23",
+      "artists": 414,
+      "placements": 97223,
+      "minted": 214,
+      "palette_hex": [
+        "#2e2f35",
+        "#4a6e5d",
+        "#e7f299"
+      ],
+      "page": "https://basepaint.xyz/canvas/167",
+      "image_url": "https://basepaint.net/v3/0167.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "8a3484b7b4a1800a1f320c3846c25bb4e72e129d43017ceeb05f8b561af694c5",
+      "local_image": "art/167.png"
+    },
+    {
+      "day": 169,
+      "title": "Degen",
+      "subject": "Memes & Pepe",
+      "archive_date": "2024-01-25",
+      "artists": 451,
+      "placements": 100873,
+      "minted": 713,
+      "palette_hex": [
+        "#50313b",
+        "#5e9071",
+        "#69b16c",
+        "#cfaf61",
+        "#de694f"
+      ],
+      "page": "https://basepaint.xyz/canvas/169",
+      "image_url": "https://basepaint.net/v3/0169.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "90651aaecb0b82f956f7b504223f83742d794217893614030c089a48cedd51c9",
+      "local_image": "art/169.png"
+    },
+    {
+      "day": 186,
+      "title": "Yoga",
+      "subject": "Memes & Pepe",
+      "archive_date": "2024-02-11",
+      "artists": 445,
+      "placements": 98066,
+      "minted": 250,
+      "palette_hex": [
+        "#404335",
+        "#76b983",
+        "#7bbdab",
+        "#b8c382",
+        "#527C55",
+        "#568677"
+      ],
+      "page": "https://basepaint.xyz/canvas/186",
+      "image_url": "https://basepaint.net/v3/0186.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "a7bfb891abbe1fa6f82b5087dd542f4a588db4da0c342641703059bd4b835904",
+      "local_image": "art/186.png"
+    },
+    {
+      "day": 187,
+      "title": "Manga",
+      "subject": "Pop Culture",
+      "archive_date": "2024-02-12",
+      "artists": 420,
+      "placements": 98305,
+      "minted": 430,
+      "palette_hex": [
+        "#EEEEEE",
+        "#000000"
+      ],
+      "page": "https://basepaint.xyz/canvas/187",
+      "image_url": "https://basepaint.net/v3/0187.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "20718d53c3dfe407870603501d8787b516ac2f93e34fca95a951bfd3e44c2316",
+      "local_image": "art/187.png"
+    },
+    {
+      "day": 194,
+      "title": "Bullish 💸",
+      "subject": "Crypto Culture",
+      "archive_date": "2024-02-19",
+      "artists": 473,
+      "placements": 105299,
+      "minted": 490,
+      "palette_hex": [
+        "#242129",
+        "#2e574f",
+        "#428462",
+        "#98c181",
+        "#d4cd7d"
+      ],
+      "page": "https://basepaint.xyz/canvas/194",
+      "image_url": "https://basepaint.net/v3/0194.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "94dbbb226f87954479f105db871e434dba61a7f2d48cbf248bad4a9401694a92",
+      "local_image": "art/194.png"
+    },
+    {
+      "day": 197,
+      "title": "gm gm",
+      "subject": "Crypto Culture",
+      "archive_date": "2024-02-22",
+      "artists": 517,
+      "placements": 113233,
+      "minted": 921,
+      "palette_hex": [
+        "#f76735",
+        "#fb8c32",
+        "#f9c533",
+        "#ffe7a4",
+        "#58527a",
+        "#292247"
+      ],
+      "page": "https://basepaint.xyz/canvas/197",
+      "image_url": "https://basepaint.net/v3/0197.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "ce5a4c64669a241991360694d40dd50ce1184f53fa4fd761e4a308296189aa25",
+      "local_image": "art/197.png"
+    },
+    {
+      "day": 200,
+      "title": "PFP Class Photos",
+      "subject": "Crypto Culture",
+      "archive_date": "2024-02-25",
+      "artists": 636,
+      "placements": 120555,
+      "minted": 1434,
+      "palette_hex": [
+        "#041740",
+        "#052a76",
+        "#0044e8",
+        "#3a79ff",
+        "#facd18",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/200",
+      "image_url": "https://basepaint.net/v3/0200.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "e3f52d8613d8800f6d08d592506e8caed42d9702656aec76f0489b6120e9a326",
+      "local_image": "art/200.png"
+    },
+    {
+      "day": 202,
+      "title": "Emojis",
+      "subject": "Pop Culture",
+      "archive_date": "2024-02-27",
+      "artists": 588,
+      "placements": 123259,
+      "minted": 1297,
+      "palette_hex": [
+        "#f7b40d",
+        "#de7e34",
+        "#9c562b",
+        "#6e213e",
+        "#3b2e40"
+      ],
+      "page": "https://basepaint.xyz/canvas/202",
+      "image_url": "https://basepaint.net/v3/0202.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "8352930b40a6d8a3fcf43974a5374a4a1d97ca973a9f70d7c5ba90cc0192cfba",
+      "local_image": "art/202.png"
+    },
+    {
+      "day": 204,
+      "title": "Hot Spring (温泉)",
+      "subject": "Memes & Pepe",
+      "archive_date": "2024-02-29",
+      "artists": 524,
+      "placements": 106631,
+      "minted": 386,
+      "palette_hex": [
+        "#a7e0b5",
+        "#83d09d",
+        "#9e9062",
+        "#816f5d"
+      ],
+      "page": "https://basepaint.xyz/canvas/204",
+      "image_url": "https://basepaint.net/v3/0204.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "ced24a19a3f69a923fdfbbb92aa245489c9dcbdfdabfa4304a79902a40a62830",
+      "local_image": "art/204.png"
+    },
+    {
+      "day": 208,
+      "title": "DUNE TWO",
+      "subject": "Pop Culture",
+      "archive_date": "2024-03-04",
+      "artists": 603,
+      "placements": 120749,
+      "minted": 622,
+      "palette_hex": [
+        "#2b0d0d",
+        "#d27436",
+        "#831e0c",
+        "#fbe5df"
+      ],
+      "page": "https://basepaint.xyz/canvas/208",
+      "image_url": "https://basepaint.net/v3/0208.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "f068859a94e70921d89a1bdbe699287b38e87b121fa6c8eec69fb34e67f4861c",
+      "local_image": "art/208.png"
+    },
+    {
+      "day": 210,
+      "title": "Diamond Heist",
+      "subject": "Pop Culture",
+      "archive_date": "2024-03-06",
+      "artists": 560,
+      "placements": 113353,
+      "minted": 618,
+      "palette_hex": [
+        "#396067",
+        "#a6c3b7",
+        "#fefae4",
+        "#8fccbf",
+        "#50474d"
+      ],
+      "page": "https://basepaint.xyz/canvas/210",
+      "image_url": "https://basepaint.net/v3/0210.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "f1d1bd5a6f648f256b238a46b1afae60b1eb4b45ace49f3f9bd7a1c615df643e",
+      "local_image": "art/210.png"
+    },
+    {
+      "day": 211,
+      "title": "Based Builders Building DAOs",
+      "subject": "Crypto Culture",
+      "archive_date": "2024-03-07",
+      "artists": 593,
+      "placements": 122865,
+      "minted": 1035,
+      "palette_hex": [
+        "#ffffff",
+        "#d9ffea",
+        "#4af398",
+        "#2151f5",
+        "#2e1682",
+        "#1c083d"
+      ],
+      "page": "https://basepaint.xyz/canvas/211",
+      "image_url": "https://basepaint.net/v3/0211.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "eba289a9c3697fd1423dff62a0150894c2ceed52414823e98a59f7b8055373c3",
+      "local_image": "art/211.png"
+    },
+    {
+      "day": 213,
+      "title": "In Memory of Akira Toriyama",
+      "subject": "Pop Culture",
+      "archive_date": "2024-03-09",
+      "artists": 598,
+      "placements": 124375,
+      "minted": 924,
+      "palette_hex": [
+        "#6b3c39",
+        "#d48f5b",
+        "#cbac78",
+        "#ead19a",
+        "#321c1b"
+      ],
+      "page": "https://basepaint.xyz/canvas/213",
+      "image_url": "https://basepaint.net/v3/0213.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "fab0a021fac594c21d94e321adacd209025718af01750ef962353d229b4abe5e",
+      "local_image": "art/213.png"
+    },
+    {
+      "day": 217,
+      "title": "The Tunnel",
+      "subject": "Pop Culture",
+      "archive_date": "2024-03-13",
+      "artists": 596,
+      "placements": 119213,
+      "minted": 626,
+      "palette_hex": [
+        "#fae581",
+        "#b4b96f",
+        "#635f46",
+        "#3a3526",
+        "#1a2222"
+      ],
+      "page": "https://basepaint.xyz/canvas/217",
+      "image_url": "https://basepaint.net/v3/0217.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "17e9461a9c69d5ffa0ba93b940b6103892cd653c3b9366ff80232c28730883c8",
+      "local_image": "art/217.png"
+    },
+    {
+      "day": 218,
+      "title": "4844: The Dencun Upgrade",
+      "subject": "Crypto Culture",
+      "archive_date": "2024-03-14",
+      "artists": 590,
+      "placements": 124633,
+      "minted": 1279,
+      "palette_hex": [
+        "#F6B7DC",
+        "#ac68a6",
+        "#632c9f",
+        "#81a6f9",
+        "#2451d6",
+        "#090e39"
+      ],
+      "page": "https://basepaint.xyz/canvas/218",
+      "image_url": "https://basepaint.net/v3/0218.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "e35124ec56f2ff149f28c96fe44587fe06def3d5a6a2d45b2afb130a87f83384",
+      "local_image": "art/218.png"
+    },
+    {
+      "day": 219,
+      "title": "Goats 🐐 Being GOATs 👑",
+      "subject": "Pop Culture",
+      "archive_date": "2024-03-15",
+      "artists": 493,
+      "placements": 109281,
+      "minted": 642,
+      "palette_hex": [
+        "#302a25",
+        "#366485",
+        "#7d8791",
+        "#9caba0",
+        "#fbfaf7"
+      ],
+      "page": "https://basepaint.xyz/canvas/219",
+      "image_url": "https://basepaint.net/v3/0219.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "b952f3569942c109df580375122e1cd3063ada56136c85a44a97bc4649d15145",
+      "local_image": "art/219.png"
+    },
+    {
+      "day": 225,
+      "title": "7 Deadly Sins: Lu$t",
+      "subject": "Pop Culture",
+      "archive_date": "2024-03-21",
+      "artists": 515,
+      "placements": 110292,
+      "minted": 646,
+      "palette_hex": [
+        "#4d3a38",
+        "#806979",
+        "#bb8683",
+        "#e1b3a8",
+        "#bf4525"
+      ],
+      "page": "https://basepaint.xyz/canvas/225",
+      "image_url": "https://basepaint.net/v3/0225.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "59944b9c0c75c28b350ede7ca89d03496452123746b94ca24f036d8a213dfd03",
+      "local_image": "art/225.png"
+    },
+    {
+      "day": 227,
+      "title": "7 Deadly Sins: Pride",
+      "subject": "Pop Culture",
+      "archive_date": "2024-03-23",
+      "artists": 538,
+      "placements": 110578,
+      "minted": 656,
+      "palette_hex": [
+        "#5e5516",
+        "#aa8117",
+        "#ef8838",
+        "#b5c4aa",
+        "#418989"
+      ],
+      "page": "https://basepaint.xyz/canvas/227",
+      "image_url": "https://basepaint.net/v3/0227.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "10f26980047121d6fb4ecd67a0dd239f7881a791c5452eaa13ffc3f649818e48",
+      "local_image": "art/227.png"
+    },
+    {
+      "day": 228,
+      "title": "7 Deadly Sins: Sloth",
+      "subject": "Memes & Pepe",
+      "archive_date": "2024-03-24",
+      "artists": 540,
+      "placements": 111660,
+      "minted": 656,
+      "palette_hex": [
+        "#2c1e61",
+        "#6f3e8c",
+        "#b381d0",
+        "#ecd8c1",
+        "#554a3e",
+        "#9A8A79"
+      ],
+      "page": "https://basepaint.xyz/canvas/228",
+      "image_url": "https://basepaint.net/v3/0228.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "f4db8b438e8d11c74f839627c10bf7d29e146da22ebdff75789a482d163e7508",
+      "local_image": "art/228.png"
+    },
+    {
+      "day": 229,
+      "title": "7 Deadly Sins: Wrath",
+      "subject": "Pop Culture",
+      "archive_date": "2024-03-25",
+      "artists": 538,
+      "placements": 115507,
+      "minted": 725,
+      "palette_hex": [
+        "#ffb672",
+        "#ff8601",
+        "#ff2d00",
+        "#aa002a",
+        "#4a003c"
+      ],
+      "page": "https://basepaint.xyz/canvas/229",
+      "image_url": "https://basepaint.net/v3/0229.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "d4a3e18cb363545300536ac4062abfd7fa5121fb50579fd423936d64a0bfebfa",
+      "local_image": "art/229.png"
+    },
+    {
+      "day": 230,
+      "title": "Superchain",
+      "subject": "Crypto Culture",
+      "archive_date": "2024-03-26",
+      "artists": 532,
+      "placements": 118899,
+      "minted": 1014,
+      "palette_hex": [
+        "#8deeff",
+        "#6198ff",
+        "#6155ff",
+        "#ff0648",
+        "#660f32",
+        "#280022"
+      ],
+      "page": "https://basepaint.xyz/canvas/230",
+      "image_url": "https://basepaint.net/v3/0230.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "ca5769f457da952eb07f5e4532559f97b61d556393990c4ef34db854e9bf8ec0",
+      "local_image": "art/230.png"
+    },
+    {
+      "day": 232,
+      "title": "7 Deadly Sins: Greed",
+      "subject": "Pop Culture",
+      "archive_date": "2024-03-28",
+      "artists": 512,
+      "placements": 112531,
+      "minted": 572,
+      "palette_hex": [
+        "#162235",
+        "#34414e",
+        "#838a5e",
+        "#c2dba1",
+        "#e3f2d8"
+      ],
+      "page": "https://basepaint.xyz/canvas/232",
+      "image_url": "https://basepaint.net/v3/0232.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "7181c2a796920c28acc2991996bf6349d0d17c8189f938921ea7dfd11944d626",
+      "local_image": "art/232.png"
+    },
+    {
+      "day": 239,
+      "title": "Battle of the Memes: Dogs v Cats",
+      "subject": "Memes & Pepe",
+      "archive_date": "2024-04-04",
+      "artists": 540,
+      "placements": 118942,
+      "minted": 523,
+      "palette_hex": [
+        "#6a4c53",
+        "#b6737a",
+        "#dabcb1",
+        "#eec8c8",
+        "#aeb8aa"
+      ],
+      "page": "https://basepaint.xyz/canvas/239",
+      "image_url": "https://basepaint.net/v3/0239.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "ab18537f0531940d940ac4f576b5b2e0271b1170ba62607fabb4f7b997675e05",
+      "local_image": "art/239.png"
+    },
+    {
+      "day": 246,
+      "title": "LFGotchi: Aavegotchis on Base!",
+      "subject": "Crypto Culture",
+      "archive_date": "2024-04-11",
+      "artists": 466,
+      "placements": 112765,
+      "minted": 1271,
+      "palette_hex": [
+        "#9874b7",
+        "#eacdfc",
+        "#461b73",
+        "#7ba0ff",
+        "#0d38e1",
+        "#091637"
+      ],
+      "page": "https://basepaint.xyz/canvas/246",
+      "image_url": "https://basepaint.net/v3/0246.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "480d9a0b2500876d71e1d37af4f67b7eda8d9084116e3d23df05a91a332788e3",
+      "local_image": "art/246.png"
+    },
+    {
+      "day": 247,
+      "title": "NFT Graveyard",
+      "subject": "Crypto Culture",
+      "archive_date": "2024-04-12",
+      "artists": 476,
+      "placements": 114251,
+      "minted": 503,
+      "palette_hex": [
+        "#06215a",
+        "#335a85",
+        "#c2cdd9",
+        "#efece3"
+      ],
+      "page": "https://basepaint.xyz/canvas/247",
+      "image_url": "https://basepaint.net/v3/0247.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "b66aec5693d529397dca1b296e6a2e0f0e5d9c2d7334fa71fe17f7f6284913aa",
+      "local_image": "art/247.png"
+    },
+    {
+      "day": 255,
+      "title": "The Bitcoin Halving",
+      "subject": "Crypto Culture",
+      "archive_date": "2024-04-20",
+      "artists": 495,
+      "placements": 108868,
+      "minted": 748,
+      "palette_hex": [
+        "#12151e",
+        "#45381d",
+        "#ffcc3e",
+        "#ba8512",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/255",
+      "image_url": "https://basepaint.net/v3/0255.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "083452fef2022efa5fa51b7d43ef4e8fef4aebae35fe0862336ffddcdad0bff6",
+      "local_image": "art/255.png"
+    },
+    {
+      "day": 260,
+      "title": "Higher, Together",
+      "subject": "Crypto Culture",
+      "archive_date": "2024-04-25",
+      "artists": 501,
+      "placements": 120432,
+      "minted": 905,
+      "palette_hex": [
+        "#fffeff",
+        "#fcf660",
+        "#b1d940",
+        "#51c23e",
+        "#176d7b",
+        "#234d6f",
+        "#232445",
+        "#1f1431"
+      ],
+      "page": "https://basepaint.xyz/canvas/260",
+      "image_url": "https://basepaint.net/v3/0260.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "ba64b045c19d6b00a75020dbe11e6413ea1b2a9d213a9a9abbb42e7e570018d4",
+      "local_image": "art/260.png"
+    },
+    {
+      "day": 276,
+      "title": "Spoderman & His Bootleg Friends",
+      "subject": "Memes & Pepe",
+      "archive_date": "2024-05-11",
+      "artists": 471,
+      "placements": 102009,
+      "minted": 408,
+      "palette_hex": [
+        "#46425e",
+        "#15788c",
+        "#00b9be",
+        "#ffeecc",
+        "#ffb0a3",
+        "#ff6973"
+      ],
+      "page": "https://basepaint.xyz/canvas/276",
+      "image_url": "https://basepaint.net/v3/0276.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "086d792919f195f0aa02f35e9df6593bcf23c52ffe482e337f5a1eaa2e9b4e25",
+      "local_image": "art/276.png"
+    },
+    {
+      "day": 290,
+      "title": "In Memory of Kabosu",
+      "subject": "Memes & Pepe",
+      "archive_date": "2024-05-25",
+      "artists": 402,
+      "placements": 107230,
+      "minted": 702,
+      "palette_hex": [
+        "#c6f1f4",
+        "#95d6f1",
+        "#2798b6",
+        "#fff2d0",
+        "#ffe49b",
+        "#ffbb3c",
+        "#b3752a"
+      ],
+      "page": "https://basepaint.xyz/canvas/290",
+      "image_url": "https://basepaint.net/v3/0290.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "f3424051b91c3ddf1e913b5eb9a275e2b78ead855d34438d7226b7fd21773037",
+      "local_image": "art/290.png"
+    },
+    {
+      "day": 291,
+      "title": "Happy ETH ETF Day",
+      "subject": "Crypto Culture",
+      "archive_date": "2024-05-26",
+      "artists": 405,
+      "placements": 100786,
+      "minted": 375,
+      "palette_hex": [
+        "#241633",
+        "#2e3844",
+        "#4e6971",
+        "#99a593"
+      ],
+      "page": "https://basepaint.xyz/canvas/291",
+      "image_url": "https://basepaint.net/v3/0291.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "b7ee88de66f363f6735587b52ef8e389f08c0c0ba44cf6a2a0fbc3a4a1e0999a",
+      "local_image": "art/291.png"
+    },
+    {
+      "day": 295,
+      "title": "Cowabunga, Dude!",
+      "subject": "Pop Culture",
+      "archive_date": "2024-05-30",
+      "artists": 414,
+      "placements": 100768,
+      "minted": 316,
+      "palette_hex": [
+        "#c7d4bd",
+        "#4ed3e5",
+        "#539fa6",
+        "#f3a03f"
+      ],
+      "page": "https://basepaint.xyz/canvas/295",
+      "image_url": "https://basepaint.net/v3/0295.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "1ab003d63b1bb1b86903f1e485de937ec102597a67086142bffc46eb11d401ea",
+      "local_image": "art/295.png"
+    },
+    {
+      "day": 300,
+      "title": "BasePaintCon 2024",
+      "subject": "Crypto Culture",
+      "archive_date": "2024-06-04",
+      "artists": 432,
+      "placements": 113754,
+      "minted": 820,
+      "palette_hex": [
+        "#041740",
+        "#052a76",
+        "#0044e8",
+        "#3a79ff",
+        "#615208",
+        "#facd18",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/300",
+      "image_url": "https://basepaint.net/v3/0300.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "f4f631c1e510a3bac755cdd0083e42d4330a73c4cdf15f8163870fabff7ece83",
+      "local_image": "art/300.png"
+    },
+    {
+      "day": 307,
+      "title": "Where's Pepe?",
+      "subject": "Memes & Pepe",
+      "archive_date": "2024-06-11",
+      "artists": 440,
+      "placements": 115946,
+      "minted": 282,
+      "palette_hex": [
+        "#f697e3",
+        "#c267b1",
+        "#ffc9ff",
+        "#596e61",
+        "#869c8e",
+        "#b6cdbe"
+      ],
+      "page": "https://basepaint.xyz/canvas/307",
+      "image_url": "https://basepaint.net/v3/0307.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "46a42ff7069c9c8b123fe907e1e192f9c64d68a7d5a4f09ce5039261d1b7c008",
+      "local_image": "art/307.png"
+    },
+    {
+      "day": 314,
+      "title": "Meme Picnic",
+      "subject": "Memes & Pepe",
+      "archive_date": "2024-06-18",
+      "artists": 435,
+      "placements": 100162,
+      "minted": 231,
+      "palette_hex": [
+        "#2d2e34",
+        "#644e3e",
+        "#cdca3c",
+        "#f9f6eb",
+        "#1d1e23",
+        "#988b44"
+      ],
+      "page": "https://basepaint.xyz/canvas/314",
+      "image_url": "https://basepaint.net/v3/0314.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "03e49cbff60cc010379550bc2a8b1f6a019aaf9f1f2222c8cf1cc49b26a84a77",
+      "local_image": "art/314.png"
+    },
+    {
+      "day": 315,
+      "title": "Greetings from Onchain Summer",
+      "subject": "Crypto Culture",
+      "archive_date": "2024-06-19",
+      "artists": 420,
+      "placements": 110999,
+      "minted": 418,
+      "palette_hex": [
+        "#315874",
+        "#002f48",
+        "#519579",
+        "#c5cd87",
+        "#fdd994",
+        "#fb8780",
+        "#ffb8af"
+      ],
+      "page": "https://basepaint.xyz/canvas/315",
+      "image_url": "https://basepaint.net/v3/0315.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "bd94749c186e9e7ae4752231a20553527b96ad76b78d81f9a15824b1559eb82a",
+      "local_image": "art/315.png"
+    },
+    {
+      "day": 316,
+      "title": "Portal",
+      "subject": "Pop Culture",
+      "archive_date": "2024-06-20",
+      "artists": 384,
+      "placements": 97407,
+      "minted": 265,
+      "palette_hex": [
+        "#2d243c",
+        "#564c67",
+        "#776789",
+        "#a695b9",
+        "#d8c6eb",
+        "#e39037",
+        "#e1bb69",
+        "#ffed99"
+      ],
+      "page": "https://basepaint.xyz/canvas/316",
+      "image_url": "https://basepaint.net/v3/0316.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "3196c7f8b4125354df14fa77de774857758c1ec8b7b88fb5a6a0a3918d8d302f",
+      "local_image": "art/316.png"
+    },
+    {
+      "day": 317,
+      "title": "Pepe goes on Vacation",
+      "subject": "Memes & Pepe",
+      "archive_date": "2024-06-21",
+      "artists": 421,
+      "placements": 103086,
+      "minted": 263,
+      "palette_hex": [
+        "#53404c",
+        "#806b78",
+        "#fbc3ed",
+        "#71b55a",
+        "#a2e889",
+        "#398d48"
+      ],
+      "page": "https://basepaint.xyz/canvas/317",
+      "image_url": "https://basepaint.net/v3/0317.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "35d669a867519a69f7cbf03e215d4904a6b93eb49ae7620dc51e7b8755b00da4",
+      "local_image": "art/317.png"
+    },
+    {
+      "day": 319,
+      "title": "24-Karat Canvas",
+      "subject": "Memes & Pepe",
+      "archive_date": "2024-06-23",
+      "artists": 320,
+      "placements": 79434,
+      "minted": 308,
+      "palette_hex": [
+        "#464021",
+        "#7a6c2b",
+        "#d8b43b",
+        "#e0e0c3"
+      ],
+      "page": "https://basepaint.xyz/canvas/319",
+      "image_url": "https://basepaint.net/v3/0319.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "2a1d23b312c23401ea081afb5ff21d52e12ffeb81e2c7b1860c5052a6d6f739b",
+      "local_image": "art/319.png"
+    },
+    {
+      "day": 323,
+      "title": "Dollar Store Mint",
+      "subject": "Memes & Pepe",
+      "archive_date": "2024-06-27",
+      "artists": 359,
+      "placements": 92413,
+      "minted": 3360,
+      "palette_hex": [
+        "#FFFFFF",
+        "#231f20",
+        "#21552A",
+        "#0faa4c",
+        "#6bc856"
+      ],
+      "page": "https://basepaint.xyz/canvas/323",
+      "image_url": "https://basepaint.net/v3/0323.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "9eedd30402e09ef1b7907e9d4018d5738e802998bd50f84065a40916061f34f4",
+      "local_image": "art/323.png"
+    },
+    {
+      "day": 329,
+      "title": "Sybil Attack",
+      "subject": "Crypto Culture",
+      "archive_date": "2024-07-03",
+      "artists": 336,
+      "placements": 81774,
+      "minted": 230,
+      "palette_hex": [
+        "#aaf75d",
+        "#7b9e0b",
+        "#512a34",
+        "#8d3d1f",
+        "#c26a48"
+      ],
+      "page": "https://basepaint.xyz/canvas/329",
+      "image_url": "https://basepaint.net/v3/0329.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "9e3da34f2a7cffd5ec87f705248c618d788fedfdb3801251950d944a7bea4241",
+      "local_image": "art/329.png"
+    },
+    {
+      "day": 333,
+      "title": "Trinity",
+      "subject": "Pop Culture",
+      "archive_date": "2024-07-07",
+      "artists": 310,
+      "placements": 85269,
+      "minted": 239,
+      "palette_hex": [
+        "#ffffff",
+        "#808080",
+        "#000000"
+      ],
+      "page": "https://basepaint.xyz/canvas/333",
+      "image_url": "https://basepaint.net/v3/0333.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "b4be8466a3f6b75f80024210d322d95b832b30f450b1399104be36972b5ff885",
+      "local_image": "art/333.png"
+    },
+    {
+      "day": 336,
+      "title": "The Adventures of Cammy & Mike",
+      "subject": "Pop Culture",
+      "archive_date": "2024-07-10",
+      "artists": 297,
+      "placements": 91799,
+      "minted": 589,
+      "palette_hex": [
+        "#0c357c",
+        "#0c0c0c",
+        "#bbd9e8",
+        "#460018",
+        "#ed0052",
+        "#982e00",
+        "#ffb800",
+        "#fff1af"
+      ],
+      "page": "https://basepaint.xyz/canvas/336",
+      "image_url": "https://basepaint.net/v3/0336.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "d1225373955c39e0b91872842c45b2954b8c42250b51e0a2c528abaea3711302",
+      "local_image": "art/336.png"
+    },
+    {
+      "day": 340,
+      "title": "Courtroom Drama",
+      "subject": "Pop Culture",
+      "archive_date": "2024-07-14",
+      "artists": 290,
+      "placements": 79407,
+      "minted": 212,
+      "palette_hex": [
+        "#1a1c22",
+        "#3f272b",
+        "#942626",
+        "#a62e36",
+        "#701f17",
+        "#ffe257"
+      ],
+      "page": "https://basepaint.xyz/canvas/340",
+      "image_url": "https://basepaint.net/v3/0340.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "7c97e6f369ec43dba3dd3380418fa0a54f913770a483890108109cee15e4ea78",
+      "local_image": "art/340.png"
+    },
+    {
+      "day": 345,
+      "title": "Farewell to Squiggles",
+      "subject": "Crypto Culture",
+      "archive_date": "2024-07-19",
+      "artists": 313,
+      "placements": 110261,
+      "minted": 861,
+      "palette_hex": [
+        "#ffffff",
+        "#00ff61",
+        "#00f1db",
+        "#00cbdf",
+        "#1c8ff7",
+        "#0f57f4",
+        "#0b33f4",
+        "#7933f4",
+        "#ac34f4",
+        "#cb44ff",
+        "#f944e0",
+        "#ff0c00"
+      ],
+      "page": "https://basepaint.xyz/canvas/345",
+      "image_url": "https://basepaint.net/v3/0345.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "835e59b8964f08bf05bfaff58df54e19f9391837cc47f210dbb8c99304c0f780",
+      "local_image": "art/345.png"
+    },
+    {
+      "day": 353,
+      "title": "Ethereum ETF is live!",
+      "subject": "Crypto Culture",
+      "archive_date": "2024-07-27",
+      "artists": 296,
+      "placements": 84030,
+      "minted": 274,
+      "palette_hex": [
+        "#fffdf0",
+        "#3d216e",
+        "#5347b5",
+        "#3e77bd",
+        "#63b6ff"
+      ],
+      "page": "https://basepaint.xyz/canvas/353",
+      "image_url": "https://basepaint.net/v3/0353.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "e880db9796290f1e363532eef7aa2d5a2db06c656a5ba0c0231dcaa77dca0410",
+      "local_image": "art/353.png"
+    },
+    {
+      "day": 355,
+      "title": "Film Noir",
+      "subject": "Pop Culture",
+      "archive_date": "2024-07-29",
+      "artists": 293,
+      "placements": 86953,
+      "minted": 238,
+      "palette_hex": [
+        "#252945",
+        "#515369",
+        "#848fa1",
+        "#d9d9cc"
+      ],
+      "page": "https://basepaint.xyz/canvas/355",
+      "image_url": "https://basepaint.net/v3/0355.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "1df1c4da0d28d53efed36bfb93b8c334c833244d75d2633fe6fde48047260835",
+      "local_image": "art/355.png"
+    },
+    {
+      "day": 358,
+      "title": "High Fashion",
+      "subject": "Pop Culture",
+      "archive_date": "2024-08-01",
+      "artists": 287,
+      "placements": 84173,
+      "minted": 219,
+      "palette_hex": [
+        "#000000",
+        "#e8e3e3",
+        "#431837",
+        "#a53551",
+        "#e18f89",
+        "#e1c0a9"
+      ],
+      "page": "https://basepaint.xyz/canvas/358",
+      "image_url": "https://basepaint.net/v3/0358.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "a348920270b2592988076d71b282a1a13752c9feadd59e2a0b9867dbe6c076d7",
+      "local_image": "art/358.png"
+    },
+    {
+      "day": 365,
+      "title": "BasePaint Birthday Cake",
+      "subject": "Crypto Culture",
+      "archive_date": "2024-08-08",
+      "artists": 336,
+      "placements": 99411,
+      "minted": 415,
+      "palette_hex": [
+        "#041740",
+        "#052a76",
+        "#0044e8",
+        "#3a79ff",
+        "#9F8508",
+        "#facd18",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/365",
+      "image_url": "https://basepaint.net/v3/0365.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "178898a0474330ffc06c0c5aff9d267edc1f48913860f079142329c0835e40f6",
+      "local_image": "art/365.png"
+    },
+    {
+      "day": 366,
+      "title": "On chain summer 2",
+      "subject": "Crypto Culture",
+      "archive_date": "2024-08-09",
+      "artists": 335,
+      "placements": 113982,
+      "minted": 282,
+      "palette_hex": [
+        "#F7EE82",
+        "#F5872C",
+        "#55246B",
+        "#2A022A"
+      ],
+      "page": "https://basepaint.xyz/canvas/366",
+      "image_url": "https://basepaint.net/v3/0366.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "eeb2d68ff3a6964c708d744eb9d7ce9880a3a220fbddadb8903806a68e0aba4a",
+      "local_image": "art/366.png"
+    },
+    {
+      "day": 367,
+      "title": "Birds Aren't Real",
+      "subject": "Memes & Pepe",
+      "archive_date": "2024-08-10",
+      "artists": 324,
+      "placements": 129382,
+      "minted": 271,
+      "palette_hex": [
+        "#f2f0e5",
+        "#b8b5b9",
+        "#868188",
+        "#646365",
+        "#45444f"
+      ],
+      "page": "https://basepaint.xyz/canvas/367",
+      "image_url": "https://basepaint.net/v3/0367.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "078f7d9a3c2f1b3c8e22bbc13072504d9b56b0b4e9fc645fa62ff769ec5e28c8",
+      "local_image": "art/367.png"
+    },
+    {
+      "day": 368,
+      "title": "PepeFest",
+      "subject": "Memes & Pepe",
+      "archive_date": "2024-08-11",
+      "artists": 319,
+      "placements": 140365,
+      "minted": 312,
+      "palette_hex": [
+        "#f2f6ec",
+        "#ce3329",
+        "#e28841",
+        "#f6de59",
+        "#aace00",
+        "#4d8c38",
+        "#1361ce",
+        "#2d31e7",
+        "#133508",
+        "#1c112e"
+      ],
+      "page": "https://basepaint.xyz/canvas/368",
+      "image_url": "https://basepaint.net/v3/0368.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "b9254dfccb3b3ab401bdfb48f53d4c4db78fc947337a6f313e7aeea849e306e1",
+      "local_image": "art/368.png"
+    },
+    {
+      "day": 377,
+      "title": "Blues Music",
+      "subject": "Pop Culture",
+      "archive_date": "2024-08-20",
+      "artists": 237,
+      "placements": 107340,
+      "minted": 246,
+      "palette_hex": [
+        "#3c004e",
+        "#361a6b",
+        "#2b4ea5",
+        "#2668c2",
+        "#419bc9",
+        "#76ffd6"
+      ],
+      "page": "https://basepaint.xyz/canvas/377",
+      "image_url": "https://basepaint.net/v3/0377.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "3bd604671271603d957c9bb6304a3e1556f6270ff103343ad99a3309b7b12e36",
+      "local_image": "art/377.png"
+    },
+    {
+      "day": 384,
+      "title": "Comedy Club",
+      "subject": "Pop Culture",
+      "archive_date": "2024-08-27",
+      "artists": 242,
+      "placements": 111659,
+      "minted": 216,
+      "palette_hex": [
+        "#410037",
+        "#ffeecc",
+        "#ffaec9",
+        "#fe5ba9",
+        "#b01550",
+        "#74003f"
+      ],
+      "page": "https://basepaint.xyz/canvas/384",
+      "image_url": "https://basepaint.net/v3/0384.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "d55c21eefa14757359becf4d5bb72c6ea0ef0d7fd159fadf18bf6165e3f686ee",
+      "local_image": "art/384.png"
+    },
+    {
+      "day": 385,
+      "title": "Bankless Buck",
+      "subject": "Crypto Culture",
+      "archive_date": "2024-08-28",
+      "artists": 256,
+      "placements": 141956,
+      "minted": 457,
+      "palette_hex": [
+        "#fbf5e7",
+        "#eedbcb",
+        "#c1a387",
+        "#71654f",
+        "#f0b8ae",
+        "#e19f95",
+        "#c5817b",
+        "#d0f0f0",
+        "#b1d9d8",
+        "#80b2b3"
+      ],
+      "page": "https://basepaint.xyz/canvas/385",
+      "image_url": "https://basepaint.net/v3/0385.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "00de52edfe92d03c8d34d84ebad74a6ae008d12ef909eae4a6b30dc7d7402453",
+      "local_image": "art/385.png"
+    },
+    {
+      "day": 389,
+      "title": "kiss my lips",
+      "subject": "Pop Culture",
+      "archive_date": "2024-09-01",
+      "artists": 243,
+      "placements": 119686,
+      "minted": 223,
+      "palette_hex": [
+        "#b01550",
+        "#fe5ba9",
+        "#ffaec9",
+        "#ffeecc",
+        "#EAEFFF",
+        "#B7C6F9",
+        "#334FAC",
+        "#0A2580"
+      ],
+      "page": "https://basepaint.xyz/canvas/389",
+      "image_url": "https://basepaint.net/v3/0389.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "60dac506f1a7d2ba56c7ba2cfa90c991f2fedbccbbe248e223aff9b3eb0f251f",
+      "local_image": "art/389.png"
+    },
+    {
+      "day": 393,
+      "title": "Adventures of Don Quixote",
+      "subject": "Pop Culture",
+      "archive_date": "2024-09-05",
+      "artists": 234,
+      "placements": 114471,
+      "minted": 219,
+      "palette_hex": [
+        "#aa4a20",
+        "#460000",
+        "#baa188",
+        "#edd2b8",
+        "#89735b",
+        "#fffcda"
+      ],
+      "page": "https://basepaint.xyz/canvas/393",
+      "image_url": "https://basepaint.net/v3/0393.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "73c4d634bac19bf531d6685f9def8e84959a7fc70c3dd9137a08a12632c6c9b0",
+      "local_image": "art/393.png"
+    },
+    {
+      "day": 400,
+      "title": "Night at the BasePaint Museum",
+      "subject": "Crypto Culture",
+      "archive_date": "2024-09-12",
+      "artists": 246,
+      "placements": 133168,
+      "minted": 510,
+      "palette_hex": [
+        "#041740",
+        "#052a76",
+        "#0044e8",
+        "#3a79ff",
+        "#9F8508",
+        "#BC5A3C",
+        "#facd18",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/400",
+      "image_url": "https://basepaint.net/v3/0400.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "f01cd28a71c12541586c10c386abf4ee7714f7324500c9eeca242897d824cab4",
+      "local_image": "art/400.png"
+    },
+    {
+      "day": 404,
+      "title": "404 Error",
+      "subject": "Memes & Pepe",
+      "archive_date": "2024-09-16",
+      "artists": 223,
+      "placements": 137261,
+      "minted": 334,
+      "palette_hex": [
+        "#0044e8",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/404",
+      "image_url": "https://basepaint.net/v3/0404.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "377fdf44a422f946d1bc35bb237ad82c3e05a1d065736b60d20ac09a89a9b705",
+      "local_image": "art/404.png"
+    },
+    {
+      "day": 410,
+      "title": "50s Sci-Fi Movie Posters",
+      "subject": "Pop Culture",
+      "archive_date": "2024-09-22",
+      "artists": 230,
+      "placements": 116846,
+      "minted": 242,
+      "palette_hex": [
+        "#dbbf79",
+        "#d79864",
+        "#9d5727",
+        "#ac714f",
+        "#723a0b",
+        "#872425",
+        "#461307"
+      ],
+      "page": "https://basepaint.xyz/canvas/410",
+      "image_url": "https://basepaint.net/v3/0410.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "fd60fe29bff4f4e71a740f469a7f819ded379aad7ff5135054c9fc9137a21e49",
+      "local_image": "art/410.png"
+    },
+    {
+      "day": 420,
+      "title": "Reefer Madness",
+      "subject": "Pop Culture",
+      "archive_date": "2024-10-02",
+      "artists": 250,
+      "placements": 133727,
+      "minted": 257,
+      "palette_hex": [
+        "#bfffaf",
+        "#58D84C",
+        "#1b9a14",
+        "#fff2af",
+        "#ffe24c",
+        "#bf1c15",
+        "#62120e"
+      ],
+      "page": "https://basepaint.xyz/canvas/420",
+      "image_url": "https://basepaint.net/v3/0420.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "8c718164413dd16fe4ed72435c59662889c3514a175f6528afb179c0320447c3",
+      "local_image": "art/420.png"
+    },
+    {
+      "day": 429,
+      "title": "Kawaii HD",
+      "subject": "Pop Culture",
+      "archive_date": "2024-10-11",
+      "artists": 235,
+      "placements": 135673,
+      "minted": 238,
+      "palette_hex": [
+        "#ffd0a4",
+        "#f4949c",
+        "#7c9aac",
+        "#68518a"
+      ],
+      "page": "https://basepaint.xyz/canvas/429",
+      "image_url": "https://basepaint.net/v3/0429.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "fa63d359e4ad01847974398f60092564ad032f2cb1f283328475a9a6cc0af8b0",
+      "local_image": "art/429.png"
+    },
+    {
+      "day": 431,
+      "title": "The Million Dollar Homepage",
+      "subject": "Memes & Pepe",
+      "archive_date": "2024-10-13",
+      "artists": 226,
+      "placements": 136977,
+      "minted": 265,
+      "palette_hex": [
+        "#e7e6e8",
+        "#010101",
+        "#75fb4d",
+        "#ea3323",
+        "#1401f5",
+        "#fefd54",
+        "#ea35f3"
+      ],
+      "page": "https://basepaint.xyz/canvas/431",
+      "image_url": "https://basepaint.net/v3/0431.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "a03a5a8781cc10337eb0507ee42e103afeabd82fb58c01113f36aeef73c7e314",
+      "local_image": "art/431.png"
+    },
+    {
+      "day": 442,
+      "title": "Castle Ethereum",
+      "subject": "Crypto Culture",
+      "archive_date": "2024-10-24",
+      "artists": 247,
+      "placements": 136072,
+      "minted": 212,
+      "palette_hex": [
+        "#2a3e42",
+        "#59ad9e",
+        "#c8d6b5",
+        "#fcdbb5",
+        "#e24946",
+        "#ff7c72",
+        "#ffaea1"
+      ],
+      "page": "https://basepaint.xyz/canvas/442",
+      "image_url": "https://basepaint.net/v3/0442.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "570550d169dfe34a4987bd93f93191fa0733874fa9e9a985fb8396e6729717ca",
+      "local_image": "art/442.png"
+    },
+    {
+      "day": 447,
+      "title": "Retro Anime",
+      "subject": "Pop Culture",
+      "archive_date": "2024-10-29",
+      "artists": 212,
+      "placements": 127235,
+      "minted": 220,
+      "palette_hex": [
+        "#c11a0c",
+        "#fb5538",
+        "#ff8864",
+        "#fffefd",
+        "#5fcad2",
+        "#0c4677",
+        "#1a2839"
+      ],
+      "page": "https://basepaint.xyz/canvas/447",
+      "image_url": "https://basepaint.net/v3/0447.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "ae68a3d17aec5aa1a9efe914e8df47e3ea21d84fef320fc1facadcb0d96ddfbb",
+      "local_image": "art/447.png"
+    },
+    {
+      "day": 453,
+      "title": "Peanut the Squirrel",
+      "subject": "Memes & Pepe",
+      "archive_date": "2024-11-04",
+      "artists": 207,
+      "placements": 129695,
+      "minted": 353,
+      "palette_hex": [
+        "#ffcb89",
+        "#ffa12a",
+        "#fc680a",
+        "#ab5200",
+        "#761912",
+        "#460000"
+      ],
+      "page": "https://basepaint.xyz/canvas/453",
+      "image_url": "https://basepaint.net/v3/0453.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "ec9318f68d4fd24602a0ebcdf674244f84bdebc587b4f0357dccee8f62841cfd",
+      "local_image": "art/453.png"
+    },
+    {
+      "day": 459,
+      "title": "Lizardpeople Reveal Party",
+      "subject": "Memes & Pepe",
+      "archive_date": "2024-11-10",
+      "artists": 174,
+      "placements": 137222,
+      "minted": 216,
+      "palette_hex": [
+        "#23232b",
+        "#38523a",
+        "#748459",
+        "#536a43",
+        "#2d3c33"
+      ],
+      "page": "https://basepaint.xyz/canvas/459",
+      "image_url": "https://basepaint.net/v3/0459.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "0c88cc165f339161b2d53f787356f487abe6e7f76fadd860311c3bc90638d540",
+      "local_image": "art/459.png"
+    },
+    {
+      "day": 465,
+      "title": "Mount Rushmore BP Edition",
+      "subject": "Memes & Pepe",
+      "archive_date": "2024-11-16",
+      "artists": 158,
+      "placements": 128609,
+      "minted": 183,
+      "palette_hex": [
+        "#6b4c55",
+        "#ae937a",
+        "#c48d84",
+        "#e9938d",
+        "#d56b5c"
+      ],
+      "page": "https://basepaint.xyz/canvas/465",
+      "image_url": "https://basepaint.net/v3/0465.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "127680d4f88306e11eb16db69073636890dc182ee1388fabbc75070f3a0a200a",
+      "local_image": "art/465.png"
+    },
+    {
+      "day": 487,
+      "title": "Rap Battle",
+      "subject": "Pop Culture",
+      "archive_date": "2024-12-08",
+      "artists": 160,
+      "placements": 125715,
+      "minted": 204,
+      "palette_hex": [
+        "#243342",
+        "#314132",
+        "#755030",
+        "#b56436",
+        "#fb7539",
+        "#ffa667",
+        "#ffd896",
+        "#ffffc7"
+      ],
+      "page": "https://basepaint.xyz/canvas/487",
+      "image_url": "https://basepaint.net/v3/0487.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "568f85a39cd3fb0c8d6fefbfcacfc33be822688a9f625240e03f9b19c40504bd",
+      "local_image": "art/487.png"
+    },
+    {
+      "day": 499,
+      "title": "Your First Celebrity Crush",
+      "subject": "Pop Culture",
+      "archive_date": "2024-12-20",
+      "artists": 161,
+      "placements": 131584,
+      "minted": 164,
+      "palette_hex": [
+        "#e5be8f",
+        "#fff0c0",
+        "#fffff3",
+        "#dc6a76",
+        "#ff9ba5",
+        "#ffcdd6",
+        "#8a3062",
+        "#672652",
+        "#2b1b29"
+      ],
+      "page": "https://basepaint.xyz/canvas/499",
+      "image_url": "https://basepaint.net/v3/0499.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "3c2b6ba7307e11d748c586c35eec8986374d264cf13ec28d45928666eb5e99b4",
+      "local_image": "art/499.png"
+    },
+    {
+      "day": 502,
+      "title": "Vintage Pepe",
+      "subject": "Memes & Pepe",
+      "archive_date": "2024-12-23",
+      "artists": 159,
+      "placements": 136253,
+      "minted": 178,
+      "palette_hex": [
+        "#5d7f64",
+        "#32523a",
+        "#9bc399",
+        "#eee6a5",
+        "#f5a36e",
+        "#ffd59d",
+        "#bf7442",
+        "#8b4817",
+        "#dc3f3b",
+        "#a30014",
+        "#ff7366",
+        "#ffa594"
+      ],
+      "page": "https://basepaint.xyz/canvas/502",
+      "image_url": "https://basepaint.net/v3/0502.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "3ff79802e8b603dbaf51500d74ead98561caedae8e1a8e6c01c922bf0f313fb0",
+      "local_image": "art/502.png"
+    },
+    {
+      "day": 503,
+      "title": "Silent Cinema",
+      "subject": "Pop Culture",
+      "archive_date": "2024-12-24",
+      "artists": 157,
+      "placements": 122594,
+      "minted": 168,
+      "palette_hex": [
+        "#19171d",
+        "#1b2432",
+        "#374753",
+        "#6c7375",
+        "#babaca",
+        "#ececfd",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/503",
+      "image_url": "https://basepaint.net/v3/0503.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "34be7c11b65b8b87bd05450b299bb6d9ab920054ae5acd61a50592e1ef932052",
+      "local_image": "art/503.png"
+    },
+    {
+      "day": 505,
+      "title": "Easter Island Idols BP Edition",
+      "subject": "Memes & Pepe",
+      "archive_date": "2024-12-26",
+      "artists": 170,
+      "placements": 128590,
+      "minted": 160,
+      "palette_hex": [
+        "#4c3a42",
+        "#78646d",
+        "#a7929b",
+        "#7f8d7e",
+        "#aebdad",
+        "#e0efdf",
+        "#e1ac84",
+        "#ad7d57",
+        "#ffdeb4"
+      ],
+      "page": "https://basepaint.xyz/canvas/505",
+      "image_url": "https://basepaint.net/v3/0505.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "3c26e6cbb9572190b0a8aa2d4708e25b888abf0864c0396049d22c82261881d4",
+      "local_image": "art/505.png"
+    },
+    {
+      "day": 511,
+      "title": "2024 Year in Review",
+      "subject": "Memes & Pepe",
+      "archive_date": "2025-01-01",
+      "artists": 158,
+      "placements": 129063,
+      "minted": 198,
+      "palette_hex": [
+        "#fdf6d9",
+        "#528d8e",
+        "#225f61",
+        "#82bdbe",
+        "#b3f0f1",
+        "#e6ffff",
+        "#f8dda2",
+        "#c4ab73"
+      ],
+      "page": "https://basepaint.xyz/canvas/511",
+      "image_url": "https://basepaint.net/v3/0511.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "59e2811bf9ca2bc9b9ffd98b55bf54dbc093f24dae2d3b9ac82edfde3e92af5f",
+      "local_image": "art/511.png"
+    },
+    {
+      "day": 512,
+      "title": "Kung Fu Legends",
+      "subject": "Pop Culture",
+      "archive_date": "2025-01-02",
+      "artists": 162,
+      "placements": 125889,
+      "minted": 163,
+      "palette_hex": [
+        "#145676",
+        "#afe3ff",
+        "#e2ffff",
+        "#75231a",
+        "#a95041",
+        "#de7e6c",
+        "#471b14"
+      ],
+      "page": "https://basepaint.xyz/canvas/512",
+      "image_url": "https://basepaint.net/v3/0512.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "d0846cd38d15f8010eefa22166b919367386177514d963f4eda004b214f151b6",
+      "local_image": "art/512.png"
+    },
+    {
+      "day": 515,
+      "title": "Illuminati",
+      "subject": "Memes & Pepe",
+      "archive_date": "2025-01-05",
+      "artists": 152,
+      "placements": 146247,
+      "minted": 167,
+      "palette_hex": [
+        "#161a1e",
+        "#375151",
+        "#64958d",
+        "#9cc3b9",
+        "#ecf6f5"
+      ],
+      "page": "https://basepaint.xyz/canvas/515",
+      "image_url": "https://basepaint.net/v3/0515.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "bcc2fe0f8f2492204b6a94f212a3eceb1552c2f23a59f421c882eda91d0eacac",
+      "local_image": "art/515.png"
+    },
+    {
+      "day": 516,
+      "title": "Rock Legends",
+      "subject": "Pop Culture",
+      "archive_date": "2025-01-06",
+      "artists": 152,
+      "placements": 113740,
+      "minted": 151,
+      "palette_hex": [
+        "#392930",
+        "#7d7d73",
+        "#deded3"
+      ],
+      "page": "https://basepaint.xyz/canvas/516",
+      "image_url": "https://basepaint.net/v3/0516.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "56682ea614a3d3179427a57cbc105cd24c115a00fbead883444694c86aed11e6",
+      "local_image": "art/516.png"
+    },
+    {
+      "day": 528,
+      "title": "In Memory of David Lynch",
+      "subject": "Pop Culture",
+      "archive_date": "2025-01-18",
+      "artists": 150,
+      "placements": 134377,
+      "minted": 159,
+      "palette_hex": [
+        "#372947",
+        "#625273",
+        "#907ea2",
+        "#7a3e4b",
+        "#ab6a77",
+        "#de99a6",
+        "#cb6b6a",
+        "#ff9b98",
+        "#ffcdc9",
+        "#de9e76",
+        "#f4deb6",
+        "#ffffe8"
+      ],
+      "page": "https://basepaint.xyz/canvas/528",
+      "image_url": "https://basepaint.net/v3/0528.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "e08b5142e9d9b8475b372fb9b58c3e978c4afae0c0694c621bd1ae3988114219",
+      "local_image": "art/528.png"
+    },
+    {
+      "day": 548,
+      "title": "Blue Noir",
+      "subject": "Pop Culture",
+      "archive_date": "2025-02-07",
+      "artists": 138,
+      "placements": 128225,
+      "minted": 117,
+      "palette_hex": [
+        "#111f32",
+        "#234053",
+        "#65acb0",
+        "#96dee2",
+        "#c9ffff",
+        "#fdffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/548",
+      "image_url": "https://basepaint.net/v3/0548.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "2d82bbd9d0314e2459c35ea1ace6abbb84858468d8c9ddaf5f3da4104687e148",
+      "local_image": "art/548.png"
+    },
+    {
+      "day": 572,
+      "title": "No Comment",
+      "subject": "Memes & Pepe",
+      "archive_date": "2025-03-03",
+      "artists": 119,
+      "placements": 135768,
+      "minted": 201,
+      "palette_hex": [
+        "#001b2e",
+        "#2d757e",
+        "#bc7b7f",
+        "#fdcda0",
+        "#effded"
+      ],
+      "page": "https://basepaint.xyz/canvas/572",
+      "image_url": "https://basepaint.net/v3/0572.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "84af8cfbd8da52d837a7eebd4ba04bc4a80686cc49d654003466a674c5bd6e6e",
+      "local_image": "art/572.png"
+    },
+    {
+      "day": 579,
+      "title": "Self Portraits 2: Anime Edition",
+      "subject": "Pop Culture",
+      "archive_date": "2025-03-10",
+      "artists": 123,
+      "placements": 136362,
+      "minted": 137,
+      "palette_hex": [
+        "#f5f5f5",
+        "#b7bac3",
+        "#2a2a28",
+        "#f0dacc",
+        "#dcb1a1",
+        "#976c66",
+        "#f0ed5e",
+        "#faa548",
+        "#e5845a",
+        "#cd3229",
+        "#fad8fe",
+        "#60c0fd",
+        "#afdfa5",
+        "#547e5a"
+      ],
+      "page": "https://basepaint.xyz/canvas/579",
+      "image_url": "https://basepaint.net/v3/0579.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "4c941e3e04d3e77c45ca7fdef7e2b6f5068176dfb6caa3deb335df55bfa7959c",
+      "local_image": "art/579.png"
+    },
+    {
+      "day": 592,
+      "title": "Super Smash Public Domain Bros",
+      "subject": "Pop Culture",
+      "archive_date": "2025-03-23",
+      "artists": 111,
+      "placements": 131713,
+      "minted": 154,
+      "palette_hex": [
+        "#4f1a2e",
+        "#632263",
+        "#d47444",
+        "#f9c87c",
+        "#892e33",
+        "#3c73c6",
+        "#99b0d3"
+      ],
+      "page": "https://basepaint.xyz/canvas/592",
+      "image_url": "https://basepaint.net/v3/0592.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "32be0c5f0d03e728f8275ba93291206c353154c595c0b06f3852b8538a5e5b59",
+      "local_image": "art/592.png"
+    },
+    {
+      "day": 594,
+      "title": "Florida Man",
+      "subject": "Memes & Pepe",
+      "archive_date": "2025-03-25",
+      "artists": 122,
+      "placements": 123568,
+      "minted": 143,
+      "palette_hex": [
+        "#191930",
+        "#263d6e",
+        "#2f729e",
+        "#eba254",
+        "#f5d689",
+        "#fff5d9"
+      ],
+      "page": "https://basepaint.xyz/canvas/594",
+      "image_url": "https://basepaint.net/v3/0594.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "15322d7a3a32ab7b7b4257cae5780b212f517146d56212345623dc8727e0dd3c",
+      "local_image": "art/594.png"
+    },
+    {
+      "day": 600,
+      "title": "Cursor Party",
+      "subject": "Memes & Pepe",
+      "archive_date": "2025-03-31",
+      "artists": 119,
+      "placements": 144052,
+      "minted": 187,
+      "palette_hex": [
+        "#fcfcfc",
+        "#000000",
+        "#1457f4",
+        "#1fde91",
+        "#e84651",
+        "#9114da",
+        "#f29047",
+        "#c7fb58",
+        "#2549d1",
+        "#1b3396"
+      ],
+      "page": "https://basepaint.xyz/canvas/600",
+      "image_url": "https://basepaint.net/v3/0600.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "7786c348173f204b01a3925efcd7675c2878967af3b0bb9ae2d43194b2ca14a9",
+      "local_image": "art/600.png"
+    },
+    {
+      "day": 621,
+      "title": "Basepsons",
+      "subject": "Pop Culture",
+      "archive_date": "2025-04-21",
+      "artists": 110,
+      "placements": 143216,
+      "minted": 201,
+      "palette_hex": [
+        "#9ac059",
+        "#dabc42",
+        "#c7f1e1",
+        "#a3a3e4",
+        "#5499f4",
+        "#5374e2",
+        "#303a81",
+        "#000000",
+        "#5f1b08",
+        "#9f5730",
+        "#c49035",
+        "#b57393",
+        "#644696"
+      ],
+      "page": "https://basepaint.xyz/canvas/621",
+      "image_url": "https://basepaint.net/v3/0621.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "b5bfa3bd4588bc5f5bd45301c1ef5f64bc1b0273a4e46eba96ee6490cd37a00f",
+      "local_image": "art/621.png"
+    },
+    {
+      "day": 634,
+      "title": "Rhythmic Echoes",
+      "subject": "Memes & Pepe",
+      "archive_date": "2025-05-04",
+      "artists": 94,
+      "placements": 133560,
+      "minted": 164,
+      "palette_hex": [
+        "#07171f",
+        "#2c244e",
+        "#2e4b7d",
+        "#2c678d",
+        "#2e879e",
+        "#b9a566"
+      ],
+      "page": "https://basepaint.xyz/canvas/634",
+      "image_url": "https://basepaint.net/v3/0634.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "d48c513829e696a87b4eb58eb0607d8d854ffe03b4728f68c3215aadb844aed5",
+      "local_image": "art/634.png"
+    },
+    {
+      "day": 635,
+      "title": "May the Fourth",
+      "subject": "Pop Culture",
+      "archive_date": "2025-05-05",
+      "artists": 100,
+      "placements": 125960,
+      "minted": 161,
+      "palette_hex": [
+        "#fcd5ac",
+        "#f77e69",
+        "#d60a40",
+        "#a26d68",
+        "#572a30",
+        "#140208"
+      ],
+      "page": "https://basepaint.xyz/canvas/635",
+      "image_url": "https://basepaint.net/v3/0635.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "3bdd4733cc683be15e66fdd51d652985e08ad641136a4b03eb4389d91e080106",
+      "local_image": "art/635.png"
+    },
+    {
+      "day": 638,
+      "title": "Record Store",
+      "subject": "Pop Culture",
+      "archive_date": "2025-05-08",
+      "artists": 101,
+      "placements": 162135,
+      "minted": 181,
+      "palette_hex": [
+        "#ecfbff",
+        "#ffd174",
+        "#ff9932",
+        "#f2734e",
+        "#ee0f4d",
+        "#db51db",
+        "#992caf",
+        "#019070",
+        "#3f3479",
+        "#262640"
+      ],
+      "page": "https://basepaint.xyz/canvas/638",
+      "image_url": "https://basepaint.net/v3/0638.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "381b2f238f079c29cd30ce1de3d62694255da92ea9f52c88b3ac6546ea35b297",
+      "local_image": "art/638.png"
+    },
+    {
+      "day": 646,
+      "title": "Peanut Butter Jelly Time",
+      "subject": "Memes & Pepe",
+      "archive_date": "2025-05-16",
+      "artists": 104,
+      "placements": 150634,
+      "minted": 145,
+      "palette_hex": [
+        "#dad3af",
+        "#d58863",
+        "#c23a73",
+        "#2c1e74"
+      ],
+      "page": "https://basepaint.xyz/canvas/646",
+      "image_url": "https://basepaint.net/v3/0646.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "c4d4e85bdd0b73a662b36b6e207f47999f478aa695215b93a844c851de4755c7",
+      "local_image": "art/646.png"
+    },
+    {
+      "day": 650,
+      "title": "Kawaii Kaiju",
+      "subject": "Pop Culture",
+      "archive_date": "2025-05-20",
+      "artists": 110,
+      "placements": 153356,
+      "minted": 127,
+      "palette_hex": [
+        "#d8bfd8",
+        "#ffb3cb",
+        "#f7ffae",
+        "#96fbc7",
+        "#74569b"
+      ],
+      "page": "https://basepaint.xyz/canvas/650",
+      "image_url": "https://basepaint.net/v3/0650.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "3cda8369fa70c75215e4fa50ac212fbc10e3d91fcb5ca72620f2234259c68ff3",
+      "local_image": "art/650.png"
+    },
+    {
+      "day": 670,
+      "title": "Pe.Doodle",
+      "subject": "Memes & Pepe",
+      "archive_date": "2025-06-09",
+      "artists": 104,
+      "placements": 137163,
+      "minted": 186,
+      "palette_hex": [
+        "#3b005e",
+        "#2e8362"
+      ],
+      "page": "https://basepaint.xyz/canvas/670",
+      "image_url": "https://basepaint.net/v3/0670.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "ba14bef5fb4a5daeb8b393742196b457af4f9fb8f93ac5f452aa4f4c48340387",
+      "local_image": "art/670.png"
+    },
+    {
+      "day": 674,
+      "title": "Bodies Hugging",
+      "subject": "Memes & Pepe",
+      "archive_date": "2025-06-13",
+      "artists": 107,
+      "placements": 137100,
+      "minted": 147,
+      "palette_hex": [
+        "#f6f2ff",
+        "#ffa6d5",
+        "#e43947"
+      ],
+      "page": "https://basepaint.xyz/canvas/674",
+      "image_url": "https://basepaint.net/v3/0674.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "c1fbda9280b4feb9f756b5d9d25e9134c46323dc7007fc3d28624ea923f814cc",
+      "local_image": "art/674.png"
+    },
+    {
+      "day": 683,
+      "title": "Timeline Takeover",
+      "subject": "Memes & Pepe",
+      "archive_date": "2025-06-22",
+      "artists": 89,
+      "placements": 103925,
+      "minted": 139,
+      "palette_hex": [
+        "#EECBA8",
+        "#DDAD6D",
+        "#B48158",
+        "#F68729",
+        "#4E93BE",
+        "#56A2BE",
+        "#53463A",
+        "#3A3233"
+      ],
+      "page": "https://basepaint.xyz/canvas/683",
+      "image_url": "https://basepaint.net/v3/0683.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "4da29ddfae941e5f4f23bddad68e8481daf86ae5e8788b483a5e5f24f4ee9a41",
+      "local_image": "art/683.png"
+    },
+    {
+      "day": 685,
+      "title": "Shoujo Manga",
+      "subject": "Pop Culture",
+      "archive_date": "2025-06-24",
+      "artists": 89,
+      "placements": 116104,
+      "minted": 154,
+      "palette_hex": [
+        "#FF2869",
+        "#750D0D",
+        "#FFC9C9",
+        "#F55CB3"
+      ],
+      "page": "https://basepaint.xyz/canvas/685",
+      "image_url": "https://basepaint.net/v3/0685.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "8fafe28f02fcceb11f274d7e3b7934b98b3dd82d86bc5d10a81b77cbabd59f1e",
+      "local_image": "art/685.png"
+    },
+    {
+      "day": 705,
+      "title": "Italian Brainrot",
+      "subject": "Memes & Pepe",
+      "archive_date": "2025-07-14",
+      "artists": 104,
+      "placements": 130536,
+      "minted": 128,
+      "palette_hex": [
+        "#954f4d",
+        "#be6b50",
+        "#efb571",
+        "#d0a654",
+        "#8f853c",
+        "#5d523c",
+        "#403639",
+        "#3d515b",
+        "#719193",
+        "#9db3ac",
+        "#f7e4cd",
+        "#a68d8c",
+        "#80696b",
+        "#5c4850"
+      ],
+      "page": "https://basepaint.xyz/canvas/705",
+      "image_url": "https://basepaint.net/v3/0705.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "b9f45d50a7f8ba95f3946f7103ca216bbbd873fb251cd9565b33c494b6e4c44c",
+      "local_image": "art/705.png"
+    },
+    {
+      "day": 710,
+      "title": "Pepe's Bestiary",
+      "subject": "Memes & Pepe",
+      "archive_date": "2025-07-19",
+      "artists": 109,
+      "placements": 152841,
+      "minted": 119,
+      "palette_hex": [
+        "#003238",
+        "#145661",
+        "#267852",
+        "#2d8e3f",
+        "#55a92f",
+        "#71934f",
+        "#a0b054",
+        "#b4c63e",
+        "#d3da83"
+      ],
+      "page": "https://basepaint.xyz/canvas/710",
+      "image_url": "https://basepaint.net/v3/0710.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "9dd4b33d34159ab9d1245ace3f12348cbe789e527505c59c9d17fbc4234c2cdd",
+      "local_image": "art/710.png"
+    },
+    {
+      "day": 711,
+      "title": "Romance Manga",
+      "subject": "Pop Culture",
+      "archive_date": "2025-07-20",
+      "artists": 105,
+      "placements": 136435,
+      "minted": 123,
+      "palette_hex": [
+        "#352d61",
+        "#911a66",
+        "#5f5095",
+        "#7d5fb0",
+        "#c12b90",
+        "#8a82a4",
+        "#c973ac",
+        "#9299e5",
+        "#e6a3de",
+        "#c6cfc4",
+        "#e4f6f0"
+      ],
+      "page": "https://basepaint.xyz/canvas/711",
+      "image_url": "https://basepaint.net/v3/0711.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "e6d135a793114c7bce7cfcf8ff2ac3d4af31762882da3db8bfea94e930821c79",
+      "local_image": "art/711.png"
+    },
+    {
+      "day": 719,
+      "title": "Burlesque Show",
+      "subject": "Pop Culture",
+      "archive_date": "2025-07-28",
+      "artists": 103,
+      "placements": 142239,
+      "minted": 116,
+      "palette_hex": [
+        "#130026",
+        "#7052cc",
+        "#b68ae6",
+        "#f2ccff",
+        "#ff66b2",
+        "#b2248f"
+      ],
+      "page": "https://basepaint.xyz/canvas/719",
+      "image_url": "https://basepaint.net/v3/0719.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "c100942fa06f15a2920012619dd72b6b4478a213495ad5c3dd2a38eaf1b83e42",
+      "local_image": "art/719.png"
+    },
+    {
+      "day": 723,
+      "title": "Hundreds of Tiny Pixel Pepes",
+      "subject": "Memes & Pepe",
+      "archive_date": "2025-08-01",
+      "artists": 115,
+      "placements": 141801,
+      "minted": 110,
+      "palette_hex": [
+        "#11041e",
+        "#8e3ce1",
+        "#ff8fca",
+        "#fff7f0",
+        "#442078",
+        "#4b4bf0",
+        "#55ffcd",
+        "#3ac9f5"
+      ],
+      "page": "https://basepaint.xyz/canvas/723",
+      "image_url": "https://basepaint.net/v3/0723.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "e6a082174b1e5abaf157855c030f44ec78e3a04fe659c8504d84bd638eb18feb",
+      "local_image": "art/723.png"
+    },
+    {
+      "day": 727,
+      "title": "Moonlight Sonata 🎹🎼🎵",
+      "subject": "Pop Culture",
+      "archive_date": "2025-08-05",
+      "artists": 116,
+      "placements": 145936,
+      "minted": 124,
+      "palette_hex": [
+        "#bddeef",
+        "#8dacc8",
+        "#787d87",
+        "#4b515d",
+        "#1b2546"
+      ],
+      "page": "https://basepaint.xyz/canvas/727",
+      "image_url": "https://basepaint.net/v3/0727.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "228afc0ba79b604a7b30314322807ee1af102011ec943740abede375642fb5c2",
+      "local_image": "art/727.png"
+    },
+    {
+      "day": 729,
+      "title": "PSEUDO 128",
+      "subject": "Memes & Pepe",
+      "archive_date": "2025-08-07",
+      "artists": 111,
+      "placements": 148658,
+      "minted": 120,
+      "palette_hex": [
+        "#ede1c7",
+        "#d8b887",
+        "#d17f74",
+        "#2f2f4b"
+      ],
+      "page": "https://basepaint.xyz/canvas/729",
+      "image_url": "https://basepaint.net/v3/0729.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "285495569fcdbb51d05e5df82d068cf0edaf9880e253dfba20162b2975b12c70",
+      "local_image": "art/729.png"
+    },
+    {
+      "day": 733,
+      "title": "Swims Like Meme Spirit",
+      "subject": "Memes & Pepe",
+      "archive_date": "2025-08-11",
+      "artists": 113,
+      "placements": 153790,
+      "minted": 119,
+      "palette_hex": [
+        "#4f54e1",
+        "#0032be",
+        "#011455",
+        "#f8f6fd",
+        "#cbb8ff",
+        "#8c81f0"
+      ],
+      "page": "https://basepaint.xyz/canvas/733",
+      "image_url": "https://basepaint.net/v3/0733.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "3f336bd093d8a7c5ee4b3414ba9b42f065cd085b4faf8964014d0a99d904c670",
+      "local_image": "art/733.png"
+    },
+    {
+      "day": 742,
+      "title": "Skibidi",
+      "subject": "Memes & Pepe",
+      "archive_date": "2025-08-20",
+      "artists": 119,
+      "placements": 141822,
+      "minted": 107,
+      "palette_hex": [
+        "#1a0a27",
+        "#2b0083",
+        "#3e19d4",
+        "#46174a",
+        "#73283b",
+        "#ae6467",
+        "#802894",
+        "#b856e0",
+        "#d3b4ff",
+        "#e8b4b5",
+        "#ffe3dd"
+      ],
+      "page": "https://basepaint.xyz/canvas/742",
+      "image_url": "https://basepaint.net/v3/0742.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "fde7296c72e10aae7b37fd3dab8bfe93984c86e486de181afdafcc93339c8dfa",
+      "local_image": "art/742.png"
+    },
+    {
+      "day": 749,
+      "title": "PePe Noir",
+      "subject": "Memes & Pepe",
+      "archive_date": "2025-08-27",
+      "artists": 107,
+      "placements": 142172,
+      "minted": 110,
+      "palette_hex": [
+        "#181a4a",
+        "#384f6a",
+        "#619843",
+        "#94c13b",
+        "#dbeb44",
+        "#fdff98"
+      ],
+      "page": "https://basepaint.xyz/canvas/749",
+      "image_url": "https://basepaint.net/v3/0749.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "4488e171a9c19ef9c4f682b70596c63b893bc3195c139f2b2ac370fd9b656a0d",
+      "local_image": "art/749.png"
+    },
+    {
+      "day": 767,
+      "title": "The Most Boring Canvas Ever",
+      "subject": "Memes & Pepe",
+      "archive_date": "2025-09-14",
+      "artists": 113,
+      "placements": 136419,
+      "minted": 116,
+      "palette_hex": [
+        "#653828",
+        "#e3605b",
+        "#faa74c",
+        "#fffacb",
+        "#4ea3a1"
+      ],
+      "page": "https://basepaint.xyz/canvas/767",
+      "image_url": "https://basepaint.net/v3/0767.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "0d88e7c82a9f89b597365746678cf659394bf6d3a784faf814d1cea77ae71ece",
+      "local_image": "art/767.png"
+    },
+    {
+      "day": 771,
+      "title": "British Punk Movement",
+      "subject": "Pop Culture",
+      "archive_date": "2025-09-18",
+      "artists": 117,
+      "placements": 156281,
+      "minted": 130,
+      "palette_hex": [
+        "#101010",
+        "#4040e1",
+        "#a1a1ff",
+        "#545454",
+        "#898989",
+        "#c1c1c1",
+        "#e14040",
+        "#ffa1a1",
+        "#e1a140",
+        "#9d7448",
+        "#ffff40",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/771",
+      "image_url": "https://basepaint.net/v3/0771.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "5423cbf57f3d737e866da71bfeec3a197fa60e12ab3c4fbb81fbf46107385012",
+      "local_image": "art/771.png"
+    },
+    {
+      "day": 782,
+      "title": "Echoes of Dialogue",
+      "subject": "Pop Culture",
+      "archive_date": "2025-09-29",
+      "artists": 105,
+      "placements": 140724,
+      "minted": 109,
+      "palette_hex": [
+        "#fcf6e1",
+        "#ffac75",
+        "#6388ff",
+        "#702902"
+      ],
+      "page": "https://basepaint.xyz/canvas/782",
+      "image_url": "https://basepaint.net/v3/0782.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "524cbb8a460569f208acf36492e57309f4b10ca160383e1d23c9dcc8bb6273f8",
+      "local_image": "art/782.png"
+    },
+    {
+      "day": 804,
+      "title": "Flat Earth",
+      "subject": "Memes & Pepe",
+      "archive_date": "2025-10-21",
+      "artists": 110,
+      "placements": 140019,
+      "minted": 118,
+      "palette_hex": [
+        "#170e2f",
+        "#1c3269",
+        "#75413c",
+        "#37605f",
+        "#2e7270",
+        "#9d6b3e",
+        "#e4593c",
+        "#ad8ab9",
+        "#be9134",
+        "#4fc6be",
+        "#a8c272",
+        "#a3d9d1",
+        "#ffcb52",
+        "#ffd19c",
+        "#fff6a9",
+        "#fffce5"
+      ],
+      "page": "https://basepaint.xyz/canvas/804",
+      "image_url": "https://basepaint.net/v3/0804.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "4e3a9d1cbd71baeb1379cbbe23518ab6a7010698d5246f404044cd626950ec81",
+      "local_image": "art/804.png"
+    },
+    {
+      "day": 805,
+      "title": "Japan Megamania",
+      "subject": "Pop Culture",
+      "archive_date": "2025-10-22",
+      "artists": 106,
+      "placements": 161376,
+      "minted": 108,
+      "palette_hex": [
+        "#e1eded",
+        "#f7df4c",
+        "#069420",
+        "#ee0000",
+        "#2a22eb",
+        "#170e24"
+      ],
+      "page": "https://basepaint.xyz/canvas/805",
+      "image_url": "https://basepaint.net/v3/0805.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "7bed01dcbe082c383d00aa6f9c3d0e880c937d8da0c0133e254819480f22f683",
+      "local_image": "art/805.png"
+    },
+    {
+      "day": 806,
+      "title": "The Button",
+      "subject": "Memes & Pepe",
+      "archive_date": "2025-10-23",
+      "artists": 112,
+      "placements": 150459,
+      "minted": 105,
+      "palette_hex": [
+        "#170e2f",
+        "#724440",
+        "#347f7c",
+        "#d56e48",
+        "#a892af",
+        "#d2aa5b",
+        "#bfc87e",
+        "#eef2e5"
+      ],
+      "page": "https://basepaint.xyz/canvas/806",
+      "image_url": "https://basepaint.net/v3/0806.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "e7534bd82a5ae36c3bead6e262f4d01bc28b786ef02c20e9fd59485472bbc7b4",
+      "local_image": "art/806.png"
+    },
+    {
+      "day": 816,
+      "title": "Based Millennial Ninja Frogs",
+      "subject": "Memes & Pepe",
+      "archive_date": "2025-11-02",
+      "artists": 101,
+      "placements": 140560,
+      "minted": 104,
+      "palette_hex": [
+        "#594761",
+        "#7e6880",
+        "#907c8b",
+        "#b995a3",
+        "#c5a7d4",
+        "#eab0cc",
+        "#eaf5f0",
+        "#9e4959",
+        "#cd7d75",
+        "#dea88f",
+        "#ebccc5",
+        "#b7caa1",
+        "#78a179",
+        "#43756f",
+        "#234f57",
+        "#2f1f1a"
+      ],
+      "page": "https://basepaint.xyz/canvas/816",
+      "image_url": "https://basepaint.net/v3/0816.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "2f2cc17d1481ce34f0578e7669791c2b3c78893030df38dfb18bbadff49781b4",
+      "local_image": "art/816.png"
+    },
+    {
+      "day": 825,
+      "title": "meme vending machine",
+      "subject": "Memes & Pepe",
+      "archive_date": "2025-11-11",
+      "artists": 103,
+      "placements": 145253,
+      "minted": 105,
+      "palette_hex": [
+        "#000000",
+        "#352879",
+        "#433900",
+        "#444444",
+        "#68372b",
+        "#6f3d86",
+        "#6c5eb5",
+        "#9a6759",
+        "#588d43",
+        "#6c6c6c",
+        "#70a4b2",
+        "#959595",
+        "#b8c76f",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/825",
+      "image_url": "https://basepaint.net/v3/0825.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "183111c7c919a0b19b98daa2b98c5216e0cba296e4160e26d849ef47bfed5fbb",
+      "local_image": "art/825.png"
+    },
+    {
+      "day": 837,
+      "title": "Classic Noir",
+      "subject": "Pop Culture",
+      "archive_date": "2025-11-23",
+      "artists": 101,
+      "placements": 139323,
+      "minted": 100,
+      "palette_hex": [
+        "#3A3F3F",
+        "#464D53",
+        "#5B6370",
+        "#66696D",
+        "#AFC0CC",
+        "#202225",
+        "#959595"
+      ],
+      "page": "https://basepaint.xyz/canvas/837",
+      "image_url": "https://basepaint.net/v3/0837.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "c01d722d03741fad2e9cacbd6dedbaace26044f0df2570d47100d55686b76b28",
+      "local_image": "art/837.png"
+    },
+    {
+      "day": 852,
+      "title": "Emoji Board",
+      "subject": "Memes & Pepe",
+      "archive_date": "2025-12-08",
+      "artists": 102,
+      "placements": 144821,
+      "minted": 110,
+      "palette_hex": [
+        "#f5ddbc",
+        "#fabb64",
+        "#fd724e",
+        "#a02f40",
+        "#5f2f45"
+      ],
+      "page": "https://basepaint.xyz/canvas/852",
+      "image_url": "https://basepaint.net/v3/0852.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "2047e41a479e25ad87480c5111d3f03fd171cae5c569c5737dc6cdcf3cd2b84b",
+      "local_image": "art/852.png"
+    },
+    {
+      "day": 904,
+      "title": "Pepe Developing in the Womb",
+      "subject": "Memes & Pepe",
+      "archive_date": "2026-01-29",
+      "artists": 77,
+      "placements": 124644,
+      "minted": 96,
+      "palette_hex": [
+        "#041a0a",
+        "#083318",
+        "#0f5a2a",
+        "#1d8a41",
+        "#2ed35a",
+        "#7cff9a",
+        "#d8ffe4"
+      ],
+      "page": "https://basepaint.xyz/canvas/904",
+      "image_url": "https://basepaint.net/v3/0904.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "b99c9341416b84ddf19f47d3f6538afe00a3267954da2aa3b2ec4053890955b1",
+      "local_image": "art/904.png"
+    },
+    {
+      "day": 911,
+      "title": "Pepe's First Day At School",
+      "subject": "Memes & Pepe",
+      "archive_date": "2026-02-05",
+      "artists": 87,
+      "placements": 149371,
+      "minted": 93,
+      "palette_hex": [
+        "#ffffff",
+        "#79ccff",
+        "#8ee654",
+        "#008508",
+        "#7e8303",
+        "#8d3900",
+        "#b66218",
+        "#da4745",
+        "#ff908e",
+        "#000000"
+      ],
+      "page": "https://basepaint.xyz/canvas/911",
+      "image_url": "https://basepaint.net/v3/0911.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "8a0fca063c6aaf9ac73bc426df2d3433f19640c71220208e3eca7133562f4de1",
+      "local_image": "art/911.png"
+    },
+    {
+      "day": 912,
+      "title": "Baby Godzilla's Big Day Out",
+      "subject": "Pop Culture",
+      "archive_date": "2026-02-06",
+      "artists": 86,
+      "placements": 142287,
+      "minted": 95,
+      "palette_hex": [
+        "#6eb8a8",
+        "#2a584f",
+        "#74a33f",
+        "#fcffc0",
+        "#c6505a",
+        "#2f142f",
+        "#774448",
+        "#ee9c5d"
+      ],
+      "page": "https://basepaint.xyz/canvas/912",
+      "image_url": "https://basepaint.net/v3/0912.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "ab3dbb22fe4131906f31a8309f3ea25f813278c5ededc066e8a1a6ec775f9a2a",
+      "local_image": "art/912.png"
+    },
+    {
+      "day": 926,
+      "title": "Giant GigaPepeChad",
+      "subject": "Memes & Pepe",
+      "archive_date": "2026-02-20",
+      "artists": 82,
+      "placements": 137448,
+      "minted": 90,
+      "palette_hex": [
+        "#292418",
+        "#524839",
+        "#73654a",
+        "#8b7d62",
+        "#a48d6a",
+        "#bda583",
+        "#cdba94",
+        "#e6ceac"
+      ],
+      "page": "https://basepaint.xyz/canvas/926",
+      "image_url": "https://basepaint.net/v3/0926.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "1cc5bf47beaf20f6af5336cf02df8173f0efd89825087310411f229ba92b05f9",
+      "local_image": "art/926.png"
+    },
+    {
+      "day": 956,
+      "title": "Facts Legend",
+      "subject": "Pop Culture",
+      "archive_date": "2026-03-22",
+      "artists": 66,
+      "placements": 112031,
+      "minted": 89,
+      "palette_hex": [
+        "#231413",
+        "#4d1313",
+        "#b3242d",
+        "#f26174",
+        "#85b1f2",
+        "#335ccc",
+        "#141f66",
+        "#0a0a1a"
+      ],
+      "page": "https://basepaint.xyz/canvas/956",
+      "image_url": "https://basepaint.net/v3/0956.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "92a1140592539cf65d0161cc547dee25726d5b7f5bde6fe80e983dd0530e1274",
+      "local_image": "art/956.png"
+    },
+    {
+      "day": 972,
+      "title": "Shiba Inu's First Driving Lesson",
+      "subject": "Memes & Pepe",
+      "archive_date": "2026-04-07",
+      "artists": 70,
+      "placements": 136125,
+      "minted": 85,
+      "palette_hex": [
+        "#212529",
+        "#614750",
+        "#8c5c47",
+        "#b47d58",
+        "#d9b77e",
+        "#ead9a7"
+      ],
+      "page": "https://basepaint.xyz/canvas/972",
+      "image_url": "https://basepaint.net/v3/0972.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "13b365145cda7a4d3a659443a32133d2fa9acca4cbd3d4bd6bced5d8861c1e93",
+      "local_image": "art/972.png"
+    },
+    {
+      "day": 979,
+      "title": "Pepe's Graduation Yearbook",
+      "subject": "Memes & Pepe",
+      "archive_date": "2026-04-14",
+      "artists": 81,
+      "placements": 138687,
+      "minted": 87,
+      "palette_hex": [
+        "#5968ae",
+        "#30653d",
+        "#63c097",
+        "#8ed01d",
+        "#dcb352",
+        "#fca6d5",
+        "#7fd1fc",
+        "#ead3ac",
+        "#04091c"
+      ],
+      "page": "https://basepaint.xyz/canvas/979",
+      "image_url": "https://basepaint.net/v3/0979.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "be5f12264d1ca3085337036f5c473578aed9d981237b5f26dc75d83487097905",
+      "local_image": "art/979.png"
+    },
+    {
+      "day": 980,
+      "title": "The ape, the bull and the ugly.",
+      "subject": "Memes & Pepe",
+      "archive_date": "2026-04-15",
+      "artists": 77,
+      "placements": 147379,
+      "minted": 86,
+      "palette_hex": [
+        "#392d23",
+        "#634823",
+        "#7e6538",
+        "#997e48",
+        "#af8f4f",
+        "#b9a269",
+        "#656b59",
+        "#787d65",
+        "#8d9070"
+      ],
+      "page": "https://basepaint.xyz/canvas/980",
+      "image_url": "https://basepaint.net/v3/0980.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "45cc038370f399a98a1de15c6b508ef0727f5d50aac04822dd9666173ed92bcd",
+      "local_image": "art/980.png"
+    },
+    {
+      "day": 1011,
+      "title": "Binary Numbers",
+      "subject": "Memes & Pepe",
+      "archive_date": "2026-05-16",
+      "artists": 70,
+      "placements": 127439,
+      "minted": 94,
+      "palette_hex": [
+        "#000000",
+        "#004013",
+        "#009926",
+        "#00ff41"
+      ],
+      "page": "https://basepaint.xyz/canvas/1011",
+      "image_url": "https://basepaint.net/v3/1011.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "bbfc0ef2dddcec9fbe24bc16de73fc02ad188e8ce71f6c8a2793a8e51f859677",
+      "local_image": "art/1011.png"
+    },
+    {
+      "day": 1021,
+      "title": "Noir Bloom",
+      "subject": "Pop Culture",
+      "archive_date": "2026-05-26",
+      "artists": 75,
+      "placements": 125611,
+      "minted": 75,
+      "palette_hex": [
+        "#292b30",
+        "#613854",
+        "#ab6c84",
+        "#ffc4d1",
+        "#ffe8e1"
+      ],
+      "page": "https://basepaint.xyz/canvas/1021",
+      "image_url": "https://basepaint.net/v3/1021.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "f6271b10dd9480995fa62796078411585c5e6d3d4874769eec50ff4fd6941bb4",
+      "local_image": "art/1021.png"
+    },
+    {
+      "day": 1030,
+      "title": "MegaIdol.exe",
+      "subject": "Pop Culture",
+      "archive_date": "2026-06-04",
+      "artists": 78,
+      "placements": 131180,
+      "minted": 75,
+      "palette_hex": [
+        "#302387",
+        "#ff3796",
+        "#00faac",
+        "#fffdaf"
+      ],
+      "page": "https://basepaint.xyz/canvas/1030",
+      "image_url": "https://basepaint.net/v3/1030.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "cd0f4677a170ffbe8a8ea741700e92d85dfe5e10f267598d61a98a49ff206440",
+      "local_image": "art/1030.png"
+    },
+    {
+      "day": 1032,
+      "title": "Pepe’s Last Voyage",
+      "subject": "Memes & Pepe",
+      "archive_date": "2026-06-06",
+      "artists": 80,
+      "placements": 141504,
+      "minted": 83,
+      "palette_hex": [
+        "#1b070e",
+        "#272146",
+        "#463b4b",
+        "#3d5b5c",
+        "#717c6d",
+        "#cfbeb2",
+        "#d38962",
+        "#815a47"
+      ],
+      "page": "https://basepaint.xyz/canvas/1032",
+      "image_url": "https://basepaint.net/v3/1032.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "560efadc410aade204e6f44574cd0afd79f447595c3d740fba799433da420c0a",
+      "local_image": "art/1032.png"
+    },
+    {
+      "day": 1075,
+      "title": "Mutant Flowers",
+      "subject": "Memes & Pepe",
+      "archive_date": "2026-07-19",
+      "artists": 76,
+      "placements": 150974,
+      "minted": 73,
+      "palette_hex": [
+        "#1f244b",
+        "#654053",
+        "#a8605d",
+        "#d1a67e",
+        "#f6e79c",
+        "#b6cf8e",
+        "#60ae7b",
+        "#3c6b64"
+      ],
+      "page": "https://basepaint.xyz/canvas/1075",
+      "image_url": "https://basepaint.net/v3/1075.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "f0a9e052c7a7964c4b38e2caf6451454a99778ecd208c006762265810a991c24",
+      "local_image": "art/1075.png"
+    },
+    {
+      "day": 1078,
+      "title": "Basepaint Emoji Pack",
+      "subject": "Memes & Pepe",
+      "archive_date": "2026-07-22",
+      "artists": 72,
+      "placements": 122928,
+      "minted": 82,
+      "palette_hex": [
+        "#171820",
+        "#302b38",
+        "#625d69",
+        "#b9b2bc",
+        "#fff4de",
+        "#4a2d28",
+        "#875039",
+        "#d28758",
+        "#ffc198",
+        "#d9434e",
+        "#ff6b5e",
+        "#f49a3e",
+        "#ffd84b",
+        "#346b49",
+        "#59b85b",
+        "#9ae3a0",
+        "#2d8d89",
+        "#5fcde0",
+        "#5078d8",
+        "#8a63d2",
+        "#ee72b6"
+      ],
+      "page": "https://basepaint.xyz/canvas/1078",
+      "image_url": "https://basepaint.net/v3/1078.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "85de441cbceaa6774f9f1f6799f0cb76f0300b18cbfd2e9e938a005720ecc504",
+      "local_image": "art/1078.png"
+    },
+    {
+      "day": 1091,
+      "title": "Techno Rave",
+      "subject": "Pop Culture",
+      "archive_date": "2026-08-04",
+      "artists": 69,
+      "placements": 136178,
+      "minted": 69,
+      "palette_hex": [
+        "#171900",
+        "#5e3801",
+        "#225500",
+        "#2400ff",
+        "#c111c3",
+        "#dd0975",
+        "#99aa00"
+      ],
+      "page": "https://basepaint.xyz/canvas/1091",
+      "image_url": "https://basepaint.net/v3/1091.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "885964501f5a3a3e5f1122ceab7664ef7e27e94a7b994311af5253e15186e0e9",
+      "local_image": "art/1091.png"
+    },
+    {
+      "day": 1092,
+      "title": "Sweet Dream, Pepe",
+      "subject": "Memes & Pepe",
+      "archive_date": "2026-08-05",
+      "artists": 71,
+      "placements": 136927,
+      "minted": 65,
+      "palette_hex": [
+        "#561d17",
+        "#5c4fa3",
+        "#74af34",
+        "#caf532"
+      ],
+      "page": "https://basepaint.xyz/canvas/1092",
+      "image_url": "https://basepaint.net/v3/1092.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "2d9efb5ec97fc606c5abb95fe151d46d2934c36e885c2a8557e4717ad93500e9",
+      "local_image": "art/1092.png"
+    },
+    {
+      "day": 1100,
+      "title": "The Eleventh Hour",
+      "subject": "Memes & Pepe",
+      "archive_date": "2026-08-13",
+      "artists": 70,
+      "placements": 134688,
+      "minted": 61,
+      "palette_hex": [
+        "#ffffff",
+        "#facd18",
+        "#e3a010",
+        "#b962f0",
+        "#0044e8",
+        "#0a19bf",
+        "#170080",
+        "#000000"
+      ],
+      "page": "https://basepaint.xyz/canvas/1100",
+      "image_url": "https://basepaint.net/v3/1100.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "b8219941b4cc4fa6c1036ad65bd8a6f78a4544225a806297fa058645b12c87f6",
+      "local_image": "art/1100.png"
+    },
+    {
+      "day": 1127,
+      "title": "Make A Fren",
+      "subject": "Memes & Pepe",
+      "archive_date": "2026-09-09",
+      "artists": 71,
+      "placements": 141730,
+      "minted": 89,
+      "palette_hex": [
+        "#ffffff",
+        "#e6e5e5",
+        "#f3e2b2",
+        "#8e8577",
+        "#6b5e4f",
+        "#241f11",
+        "#1c180d",
+        "#20672c",
+        "#069420",
+        "#93f5a5",
+        "#ccff00",
+        "#97b51f",
+        "#A62C2C",
+        "#ee0000",
+        "#1b4c85",
+        "#5c6bc0",
+        "#7986cc",
+        "#8652f4",
+        "#703fd8",
+        "#f9b3f5",
+        "#e4b638"
+      ],
+      "page": "https://basepaint.xyz/canvas/1127",
+      "image_url": "https://basepaint.net/v3/1127.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "23c1b7ee24ac99dd4d728f63c2aa63070a43e69290d9dce1befc148849a0149a",
+      "local_image": "art/1127.png"
+    },
+    {
+      "day": 1138,
+      "title": "Noir City Street",
+      "subject": "Pop Culture",
+      "archive_date": "2026-09-20",
+      "artists": 67,
+      "placements": 125943,
+      "minted": 58,
+      "palette_hex": [
+        "#8bc8fe",
+        "#051b2c"
+      ],
+      "page": "https://basepaint.xyz/canvas/1138",
+      "image_url": "https://basepaint.net/v3/1138.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "ab8e6a1e3b52b574a4bc7f00365ce040cfc98caa330b992a3b09b67fd6ba6c4d",
+      "local_image": "art/1138.png"
+    },
+    {
+      "day": 1142,
+      "title": "Fake ID's",
+      "subject": "Memes & Pepe",
+      "archive_date": "2026-09-24",
+      "artists": 79,
+      "placements": 155716,
+      "minted": 64,
+      "palette_hex": [
+        "#191524",
+        "#2d2942",
+        "#6a4c78",
+        "#8b4c71",
+        "#b8758f",
+        "#d65f5f",
+        "#e99a72",
+        "#d8c77a",
+        "#65b59b",
+        "#3f7f73"
+      ],
+      "page": "https://basepaint.xyz/canvas/1142",
+      "image_url": "https://basepaint.net/v3/1142.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "317619c02c46afb98a0ec1b54de6ff0431e12d40adfaffb1d83683a6afe24bcf",
+      "local_image": "art/1142.png"
+    },
+    {
+      "day": 1176,
+      "title": "My Neighbor Pepeto",
+      "subject": "Pop Culture",
+      "archive_date": "2026-10-28",
+      "artists": 68,
+      "placements": 159394,
+      "minted": 44,
+      "palette_hex": [
+        "#1d2b21",
+        "#5d671f",
+        "#3d315d",
+        "#4a7383",
+        "#449d9d",
+        "#d2bdbd",
+        "#bb863c",
+        "#c5653c",
+        "#774126"
+      ],
+      "page": "https://basepaint.xyz/canvas/1176",
+      "image_url": "https://basepaint.net/v3/1176.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "9f8b3835e22fc5584b888ec8fd74a807db674822a4ad76d5a12177c5a11c7ac7",
+      "local_image": "art/1176.png"
+    },
+    {
+      "day": 1181,
+      "title": "Reggae Republic",
+      "subject": "Pop Culture",
+      "archive_date": "2026-11-02",
+      "artists": 64,
+      "placements": 134809,
+      "minted": 40,
+      "palette_hex": [
+        "#aedf1e",
+        "#047e60",
+        "#b62558",
+        "#2c1700"
+      ],
+      "page": "https://basepaint.xyz/canvas/1181",
+      "image_url": "https://basepaint.net/v3/1181.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "b6646fbae64ffc92dc760ca98ec6471e25822a4bb53e4ade9c20ef94341b6ab3",
+      "local_image": "art/1181.png"
+    },
+    {
+      "day": 1188,
+      "title": "Chocolate Rain",
+      "subject": "Memes & Pepe",
+      "archive_date": "2026-11-09",
+      "artists": 63,
+      "placements": 117703,
+      "minted": 40,
+      "palette_hex": [
+        "#392429",
+        "#773c30"
+      ],
+      "page": "https://basepaint.xyz/canvas/1188",
+      "image_url": "https://basepaint.net/v3/1188.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "0931264fa34f14bfea256e63970ffef90f26c1717f149b99b57d209f46ef82ff",
+      "local_image": "art/1188.png"
+    },
+    {
+      "day": 1198,
+      "title": "Sad Mushroom Klapse",
+      "subject": "Memes & Pepe",
+      "archive_date": "2026-11-19",
+      "artists": 64,
+      "placements": 145965,
+      "minted": 40,
+      "palette_hex": [
+        "#111323",
+        "#374566",
+        "#55673d",
+        "#50785d",
+        "#8497b3",
+        "#e8dcd8",
+        "#cfb463",
+        "#b35447",
+        "#692e4b"
+      ],
+      "page": "https://basepaint.xyz/canvas/1198",
+      "image_url": "https://basepaint.net/v3/1198.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "35f54d03775ce6f6cc1a9356abb64f761b6ad2e4f332905ebcbd152cc32f052d",
+      "local_image": "art/1198.png"
+    },
+    {
+      "day": 1199,
+      "title": "1-Bit Emoji Pack",
+      "subject": "Memes & Pepe",
+      "archive_date": "2026-11-20",
+      "artists": 65,
+      "placements": 113258,
+      "minted": 37,
+      "palette_hex": [
+        "#121314",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/1199",
+      "image_url": "https://basepaint.net/v3/1199.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "7895fa1cdf942ebafaf3c281e62ccd700165acbf8121fa4d9b48ce5922d8c9f6",
+      "local_image": "art/1199.png"
+    }
+  ]
+}

@@ -1,0 +1,4084 @@
+{
+  "art_credit": "BasePaint and the contributing artists of each canvas",
+  "art_license": "CC0-1.0",
+  "license_source": "https://basepaint.xyz/about",
+  "metadata_verified_at": "2026-11-27T22:21:28+00:00",
+  "canvases": [
+    {
+      "day": 49,
+      "title": "Tokyo",
+      "subject": "Cities & Travel",
+      "archive_date": "2023-09-27",
+      "artists": 681,
+      "placements": 108591,
+      "minted": 718,
+      "palette_hex": [
+        "#151737",
+        "#386391",
+        "#f478a5",
+        "#e3f0ed"
+      ],
+      "page": "https://basepaint.xyz/canvas/49",
+      "image_url": "https://basepaint.xyz/api/art/image?day=49&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "dac9e79b8b8c2cac8d7fb1ef7321c2874966a4ded950e60340c9744c99acc9c9",
+      "local_image": "art/49.png"
+    },
+    {
+      "day": 88,
+      "title": "View from the Dunes",
+      "subject": "Cities & Travel",
+      "archive_date": "2023-11-05",
+      "artists": 637,
+      "placements": 92042,
+      "minted": 263,
+      "palette_hex": [
+        "#F7EE82",
+        "#F5872C",
+        "#55246B",
+        "#2A022A"
+      ],
+      "page": "https://basepaint.xyz/canvas/88",
+      "image_url": "https://basepaint.xyz/api/art/image?day=88&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "3ce38cf8fe88b78882c24999d202c633561d3b27ddde0cdd299f1708403a2876",
+      "local_image": "art/88.png"
+    },
+    {
+      "day": 90,
+      "title": "Cityscape Sunset",
+      "subject": "Cities & Travel",
+      "archive_date": "2023-11-07",
+      "artists": 654,
+      "placements": 102919,
+      "minted": 287,
+      "palette_hex": [
+        "#1E344B",
+        "#815E6F",
+        "#FEA25A",
+        "#FFE9D2"
+      ],
+      "page": "https://basepaint.xyz/canvas/90",
+      "image_url": "https://basepaint.xyz/api/art/image?day=90&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "6072cf358a4a34160312cb2b22cd0653e46458548a164a00c64d4913c0c53f19",
+      "local_image": "art/90.png"
+    },
+    {
+      "day": 92,
+      "title": "Neo-Noir Nightscape",
+      "subject": "Cities & Travel",
+      "archive_date": "2023-11-09",
+      "artists": 642,
+      "placements": 106061,
+      "minted": 294,
+      "palette_hex": [
+        "#d1c6ad",
+        "#a1869e",
+        "#797596",
+        "#0b1d51"
+      ],
+      "page": "https://basepaint.xyz/canvas/92",
+      "image_url": "https://basepaint.xyz/api/art/image?day=92&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "32957fbb353a5ca5430be0cc15f82ac36c32c474dc24ddb5d372ec3272c59d4d",
+      "local_image": "art/92.png"
+    },
+    {
+      "day": 112,
+      "title": "🌝 Sleepy Time 💤",
+      "subject": "Everyday Life",
+      "archive_date": "2023-11-29",
+      "artists": 563,
+      "placements": 92936,
+      "minted": 170,
+      "palette_hex": [
+        "#401f3e",
+        "#3f2e56",
+        "#453f78",
+        "#759aab",
+        "#faf2a1"
+      ],
+      "page": "https://basepaint.xyz/canvas/112",
+      "image_url": "https://basepaint.net/v3/0112.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "eecc4277a51dcc5bf8eae8a60dd6993667a18cdc00371f673feb9324e853127b",
+      "local_image": "art/112.png"
+    },
+    {
+      "day": 132,
+      "title": "Christmas 🎄 🎅 🤶",
+      "subject": "Everyday Life",
+      "archive_date": "2023-12-19",
+      "artists": 657,
+      "placements": 100219,
+      "minted": 383,
+      "palette_hex": [
+        "#053225",
+        "#e34a6f",
+        "#f7b2bd",
+        "#b2a198",
+        "#bedabe"
+      ],
+      "page": "https://basepaint.xyz/canvas/132",
+      "image_url": "https://basepaint.net/v3/0132.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "21c00b20de635676e8e3bca19a78d6919574d064e1d3c0009ad53a310fdee34e",
+      "local_image": "art/132.png"
+    },
+    {
+      "day": 139,
+      "title": "Merry Paint’mas",
+      "subject": "Everyday Life",
+      "archive_date": "2023-12-26",
+      "artists": 662,
+      "placements": 103920,
+      "minted": 356,
+      "palette_hex": [
+        "#0d1023",
+        "#173251",
+        "#387d8c",
+        "#5bc598",
+        "#c3e9ad"
+      ],
+      "page": "https://basepaint.xyz/canvas/139",
+      "image_url": "https://basepaint.net/v3/0139.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "dc5ffe89c2f94a8dbe08d60b6e1606fce3435469802a7ddeb080b78c7549a7f2",
+      "local_image": "art/139.png"
+    },
+    {
+      "day": 141,
+      "title": "Oh Canada",
+      "subject": "Cities & Travel",
+      "archive_date": "2023-12-28",
+      "artists": 580,
+      "placements": 94365,
+      "minted": 333,
+      "palette_hex": [
+        "#fdf3e1",
+        "#dc3c42"
+      ],
+      "page": "https://basepaint.xyz/canvas/141",
+      "image_url": "https://basepaint.net/v3/0141.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "2e3751ec338b138c8fa5eb7ea62e6f4f750160c9d2755b11d73041cca6f4b8d1",
+      "local_image": "art/141.png"
+    },
+    {
+      "day": 143,
+      "title": "Math",
+      "subject": "Everyday Life",
+      "archive_date": "2023-12-30",
+      "artists": 647,
+      "placements": 107156,
+      "minted": 341,
+      "palette_hex": [
+        "#1b2128",
+        "#2f2236",
+        "#893754",
+        "#e9a5a3"
+      ],
+      "page": "https://basepaint.xyz/canvas/143",
+      "image_url": "https://basepaint.net/v3/0143.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "831bbf8b4b3c308fc5f44620927e0d63b6fbf97d806ea5f4fce6e062a22334a9",
+      "local_image": "art/143.png"
+    },
+    {
+      "day": 150,
+      "title": "Camping trip ⛺",
+      "subject": "Everyday Life",
+      "archive_date": "2024-01-06",
+      "artists": 427,
+      "placements": 102055,
+      "minted": 340,
+      "palette_hex": [
+        "#234645",
+        "#537a58",
+        "#d1b95c",
+        "#d15827",
+        "#431e16"
+      ],
+      "page": "https://basepaint.xyz/canvas/150",
+      "image_url": "https://basepaint.net/v3/0150.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "76ff27fdee23aae58b76c1109e167cb587dc1de29bcdea9027718e6b104bb693",
+      "local_image": "art/150.png"
+    },
+    {
+      "day": 155,
+      "title": "Quadratic Lands",
+      "subject": "Cities & Travel",
+      "archive_date": "2024-01-11",
+      "artists": 449,
+      "placements": 108618,
+      "minted": 1436,
+      "palette_hex": [
+        "#8eb577",
+        "#567941",
+        "#def8bf",
+        "#a39ce2",
+        "#6050c9",
+        "#3b3765"
+      ],
+      "page": "https://basepaint.xyz/canvas/155",
+      "image_url": "https://basepaint.net/v3/0155.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "d81496a4702fc84fc0e991107bb46d852e90f005ccd23881a1a8f899fcaed702",
+      "local_image": "art/155.png"
+    },
+    {
+      "day": 166,
+      "title": "Hawaii",
+      "subject": "Cities & Travel",
+      "archive_date": "2024-01-22",
+      "artists": 425,
+      "placements": 102565,
+      "minted": 216,
+      "palette_hex": [
+        "#246e84",
+        "#3fa274",
+        "#c2ca83",
+        "#e4ba9d",
+        "#fd7ec9"
+      ],
+      "page": "https://basepaint.xyz/canvas/166",
+      "image_url": "https://basepaint.net/v3/0166.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "0d7b6ac222cffebbd5be8ce5f8cd9d73975b8e861317736bccba1080364b1fc1",
+      "local_image": "art/166.png"
+    },
+    {
+      "day": 168,
+      "title": "Skateboarding 🛹",
+      "subject": "Everyday Life",
+      "archive_date": "2024-01-24",
+      "artists": 404,
+      "placements": 104089,
+      "minted": 224,
+      "palette_hex": [
+        "#271622",
+        "#2f2430",
+        "#794c58",
+        "#b9b9b4",
+        "#41a192"
+      ],
+      "page": "https://basepaint.xyz/canvas/168",
+      "image_url": "https://basepaint.net/v3/0168.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "ea03e96e5e746b6183beaf29934ff2a571ef4a710b5698235b0cec9c750dbd45",
+      "local_image": "art/168.png"
+    },
+    {
+      "day": 173,
+      "title": "Yacht Life",
+      "subject": "Cities & Travel",
+      "archive_date": "2024-01-29",
+      "artists": 446,
+      "placements": 104282,
+      "minted": 295,
+      "palette_hex": [
+        "#103b4a",
+        "#44879f",
+        "#d7dcdc",
+        "#f5c8a9"
+      ],
+      "page": "https://basepaint.xyz/canvas/173",
+      "image_url": "https://basepaint.net/v3/0173.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "bbc823115e42a4665e9cca1e63cb9338b697904ddfee91a69b761f1f610820f1",
+      "local_image": "art/173.png"
+    },
+    {
+      "day": 179,
+      "title": "Bodybuilding",
+      "subject": "Everyday Life",
+      "archive_date": "2024-02-04",
+      "artists": 393,
+      "placements": 95572,
+      "minted": 320,
+      "palette_hex": [
+        "#98333A",
+        "#dc7d57",
+        "#dba684",
+        "#848e87",
+        "#445340"
+      ],
+      "page": "https://basepaint.xyz/canvas/179",
+      "image_url": "https://basepaint.net/v3/0179.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "65bd0799fb949f4ad9e087455b2b4cf99b758f2a8ec02886df460ef174fb96fe",
+      "local_image": "art/179.png"
+    },
+    {
+      "day": 185,
+      "title": "Inside the Human Body",
+      "subject": "Everyday Life",
+      "archive_date": "2024-02-10",
+      "artists": 411,
+      "placements": 94442,
+      "minted": 322,
+      "palette_hex": [
+        "#e5d98f",
+        "#bd5871",
+        "#a24774",
+        "#73355c",
+        "#59244d"
+      ],
+      "page": "https://basepaint.xyz/canvas/185",
+      "image_url": "https://basepaint.net/v3/0185.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "511b1f6997aabe4e0ed7f415e25ccee8248c06dea39e8c8de61aba3341f5304f",
+      "local_image": "art/185.png"
+    },
+    {
+      "day": 192,
+      "title": "Circus 🎪",
+      "subject": "Everyday Life",
+      "archive_date": "2024-02-17",
+      "artists": 454,
+      "placements": 106507,
+      "minted": 271,
+      "palette_hex": [
+        "#2375ab",
+        "#4aa2c5",
+        "#f29b85",
+        "#ba493d",
+        "#d2642f"
+      ],
+      "page": "https://basepaint.xyz/canvas/192",
+      "image_url": "https://basepaint.net/v3/0192.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "a4d4ca1f7b24f405efedc937829f42291153299ba3840bc2f01114a70867bdbb",
+      "local_image": "art/192.png"
+    },
+    {
+      "day": 214,
+      "title": "Hot Air Balloons",
+      "subject": "Cities & Travel",
+      "archive_date": "2024-03-10",
+      "artists": 587,
+      "placements": 126814,
+      "minted": 587,
+      "palette_hex": [
+        "#f6bc64",
+        "#e37a6f",
+        "#b16986",
+        "#5c568d",
+        "#384389"
+      ],
+      "page": "https://basepaint.xyz/canvas/214",
+      "image_url": "https://basepaint.net/v3/0214.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "ebee1ff05f48be08a614f314849ff9de6e28f54da10a198182e15aaad91b5a3a",
+      "local_image": "art/214.png"
+    },
+    {
+      "day": 220,
+      "title": "Island Life 🏝️",
+      "subject": "Cities & Travel",
+      "archive_date": "2024-03-16",
+      "artists": 498,
+      "placements": 117054,
+      "minted": 505,
+      "palette_hex": [
+        "#1d2c4e",
+        "#0a8791",
+        "#07c8b9",
+        "#c0ea52",
+        "#e7ac1b"
+      ],
+      "page": "https://basepaint.xyz/canvas/220",
+      "image_url": "https://basepaint.net/v3/0220.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "54e150aea20196cdba2487e0205414798b60aba208ec37bfe8459a25d9f7d458",
+      "local_image": "art/220.png"
+    },
+    {
+      "day": 224,
+      "title": "Office nightmares",
+      "subject": "Everyday Life",
+      "archive_date": "2024-03-20",
+      "artists": 565,
+      "placements": 116623,
+      "minted": 702,
+      "palette_hex": [
+        "#1a413e",
+        "#878b66",
+        "#a8b590",
+        "#e5d594",
+        "#ad7426"
+      ],
+      "page": "https://basepaint.xyz/canvas/224",
+      "image_url": "https://basepaint.net/v3/0224.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "f266d9920085242acee8885e0836814a2eff8f4d7fecc14ba37dff147a3c1275",
+      "local_image": "art/224.png"
+    },
+    {
+      "day": 226,
+      "title": "7 Deadly Sins: Envy",
+      "subject": "Everyday Life",
+      "archive_date": "2024-03-22",
+      "artists": 535,
+      "placements": 111920,
+      "minted": 552,
+      "palette_hex": [
+        "#59463c",
+        "#c0614a",
+        "#496828",
+        "#a8d56b",
+        "#D3EBB5"
+      ],
+      "page": "https://basepaint.xyz/canvas/226",
+      "image_url": "https://basepaint.net/v3/0226.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "957b7e6558bcb6666c0f758956f1affcd6db4d52dff6ddd4875d00eb3e9e447c",
+      "local_image": "art/226.png"
+    },
+    {
+      "day": 234,
+      "title": "Easter Egg Hunt",
+      "subject": "Everyday Life",
+      "archive_date": "2024-03-30",
+      "artists": 529,
+      "placements": 113758,
+      "minted": 597,
+      "palette_hex": [
+        "#675767",
+        "#b07f87",
+        "#d194ab",
+        "#d8e0e5",
+        "#a7c8c8",
+        "#6db1a9"
+      ],
+      "page": "https://basepaint.xyz/canvas/234",
+      "image_url": "https://basepaint.net/v3/0234.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "c688d9c4065cecdd9a2c2c3ea07fc933908b78819e35200b444944a2ecc3a362",
+      "local_image": "art/234.png"
+    },
+    {
+      "day": 238,
+      "title": "Cityscapes: Paris",
+      "subject": "Cities & Travel",
+      "archive_date": "2024-04-03",
+      "artists": 501,
+      "placements": 105142,
+      "minted": 582,
+      "palette_hex": [
+        "#292851",
+        "#425565",
+        "#c0d3da",
+        "#f4f0eb",
+        "#e85a61"
+      ],
+      "page": "https://basepaint.xyz/canvas/238",
+      "image_url": "https://basepaint.net/v3/0238.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "352a64203fa89c7750c44585afe9db80662139d480478fce247dc353079ee62c",
+      "local_image": "art/238.png"
+    },
+    {
+      "day": 240,
+      "title": "Nocturnal Cityscape",
+      "subject": "Cities & Travel",
+      "archive_date": "2024-04-05",
+      "artists": 513,
+      "placements": 108197,
+      "minted": 667,
+      "palette_hex": [
+        "#32021f",
+        "#4b2e39",
+        "#6c596e",
+        "#6f7d8c",
+        "#77a0a9",
+        "#ebcb6b"
+      ],
+      "page": "https://basepaint.xyz/canvas/240",
+      "image_url": "https://basepaint.net/v3/0240.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "44a602b3810e19c97560e595e03c87b2f3404995a1c4cf34f7b513cb50fef585",
+      "local_image": "art/240.png"
+    },
+    {
+      "day": 252,
+      "title": "Wood Shop",
+      "subject": "Everyday Life",
+      "archive_date": "2024-04-17",
+      "artists": 494,
+      "placements": 106275,
+      "minted": 431,
+      "palette_hex": [
+        "#18171a",
+        "#4c3834",
+        "#927b55",
+        "#b5bc6d",
+        "#e5d99a"
+      ],
+      "page": "https://basepaint.xyz/canvas/252",
+      "image_url": "https://basepaint.net/v3/0252.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "ee25292a1e8622e58d5bf827bf1440132ebc27527f8c61cfcb23d763ea398f79",
+      "local_image": "art/252.png"
+    },
+    {
+      "day": 256,
+      "title": "7 Wonders of the World: Petra",
+      "subject": "Cities & Travel",
+      "archive_date": "2024-04-21",
+      "artists": 473,
+      "placements": 107519,
+      "minted": 420,
+      "palette_hex": [
+        "#faf5d8",
+        "#d8ae8b",
+        "#21181b",
+        "#cd5f2a",
+        "#f2ab37"
+      ],
+      "page": "https://basepaint.xyz/canvas/256",
+      "image_url": "https://basepaint.net/v3/0256.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "f0b8786d9d18d9523f01aaa13d8a18230b22b2a485c2996647167b1d3a4355fa",
+      "local_image": "art/256.png"
+    },
+    {
+      "day": 262,
+      "title": "Dollhouse",
+      "subject": "Everyday Life",
+      "archive_date": "2024-04-27",
+      "artists": 496,
+      "placements": 107900,
+      "minted": 391,
+      "palette_hex": [
+        "#f9565d",
+        "#3792c7",
+        "#63b5cc",
+        "#c6d6bb"
+      ],
+      "page": "https://basepaint.xyz/canvas/262",
+      "image_url": "https://basepaint.net/v3/0262.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "d45fdba8d082bfca9aec1ed37c4cebb8b58818298d99ec88441a98f7c16f59e2",
+      "local_image": "art/262.png"
+    },
+    {
+      "day": 264,
+      "title": "Sunflower City",
+      "subject": "Cities & Travel",
+      "archive_date": "2024-04-29",
+      "artists": 462,
+      "placements": 109409,
+      "minted": 394,
+      "palette_hex": [
+        "#2e4446",
+        "#d5d5b9",
+        "#d6c484",
+        "#d8ac2a"
+      ],
+      "page": "https://basepaint.xyz/canvas/264",
+      "image_url": "https://basepaint.net/v3/0264.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "523df5d51365b46b898c1f50d1762cc0f97b0a18d1567f02a1f15e97fcc24717",
+      "local_image": "art/264.png"
+    },
+    {
+      "day": 267,
+      "title": "Hearts",
+      "subject": "Everyday Life",
+      "archive_date": "2024-05-02",
+      "artists": 447,
+      "placements": 98139,
+      "minted": 361,
+      "palette_hex": [
+        "#480a30",
+        "#b41360",
+        "#ff327c",
+        "#ff80ae",
+        "#ffdae8"
+      ],
+      "page": "https://basepaint.xyz/canvas/267",
+      "image_url": "https://basepaint.net/v3/0267.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "924f6fef208c45947596a25b05fbb5a31a8cbf70da61da26cde6537148fa28e5",
+      "local_image": "art/267.png"
+    },
+    {
+      "day": 270,
+      "title": "Leather Goods",
+      "subject": "Everyday Life",
+      "archive_date": "2024-05-05",
+      "artists": 421,
+      "placements": 92547,
+      "minted": 368,
+      "palette_hex": [
+        "#302419",
+        "#4f4f48",
+        "#9f9656",
+        "#e6e071"
+      ],
+      "page": "https://basepaint.xyz/canvas/270",
+      "image_url": "https://basepaint.net/v3/0270.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "18150d514d1e2c816a045373dd8cc3b3589f1af9d1d57b26b7254472300784d5",
+      "local_image": "art/270.png"
+    },
+    {
+      "day": 273,
+      "title": "Pottery Class",
+      "subject": "Everyday Life",
+      "archive_date": "2024-05-08",
+      "artists": 473,
+      "placements": 100069,
+      "minted": 333,
+      "palette_hex": [
+        "#2c2137",
+        "#764462",
+        "#edb4a1",
+        "#a96868"
+      ],
+      "page": "https://basepaint.xyz/canvas/273",
+      "image_url": "https://basepaint.net/v3/0273.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "c70d80c21c2a4e2f2bf41aca9f755734cc2d74e19badf0cde3b3f1a18252d20a",
+      "local_image": "art/273.png"
+    },
+    {
+      "day": 275,
+      "title": "Sidewalk Chalk",
+      "subject": "Everyday Life",
+      "archive_date": "2024-05-10",
+      "artists": 456,
+      "placements": 101501,
+      "minted": 324,
+      "palette_hex": [
+        "#fda9a9",
+        "#f3eded",
+        "#b9eedc",
+        "#96beb1",
+        "#82939b"
+      ],
+      "page": "https://basepaint.xyz/canvas/275",
+      "image_url": "https://basepaint.net/v3/0275.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "237c4669ec69188fcee542226bbe4c55ac028391b8eda3a7f162705800d30259",
+      "local_image": "art/275.png"
+    },
+    {
+      "day": 280,
+      "title": "Heatwave",
+      "subject": "Everyday Life",
+      "archive_date": "2024-05-15",
+      "artists": 436,
+      "placements": 101084,
+      "minted": 345,
+      "palette_hex": [
+        "#e6d3b9",
+        "#ebbd8c",
+        "#ea9971",
+        "#d67782",
+        "#9d5d7a",
+        "#7b4255"
+      ],
+      "page": "https://basepaint.xyz/canvas/280",
+      "image_url": "https://basepaint.net/v3/0280.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "f662a548d2f09fff391f806d0d1ec354c44c49aaa45e5d02af29e4fa3f6e21f9",
+      "local_image": "art/280.png"
+    },
+    {
+      "day": 287,
+      "title": "Tree Fort",
+      "subject": "Everyday Life",
+      "archive_date": "2024-05-22",
+      "artists": 459,
+      "placements": 110934,
+      "minted": 302,
+      "palette_hex": [
+        "#293121",
+        "#5e6342",
+        "#b37b22",
+        "#daa066"
+      ],
+      "page": "https://basepaint.xyz/canvas/287",
+      "image_url": "https://basepaint.net/v3/0287.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "ca7a9ca90cd0da6702be316827a529747635ebd78ad7921e47182236f7c61df4",
+      "local_image": "art/287.png"
+    },
+    {
+      "day": 310,
+      "title": "Cityscapes: New York City",
+      "subject": "Cities & Travel",
+      "archive_date": "2024-06-14",
+      "artists": 409,
+      "placements": 97549,
+      "minted": 304,
+      "palette_hex": [
+        "#121d33",
+        "#0a3541",
+        "#22595b",
+        "#a0b38e",
+        "#ebefc8"
+      ],
+      "page": "https://basepaint.xyz/canvas/310",
+      "image_url": "https://basepaint.net/v3/0310.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "5fbc00c8a202a741d95a0b612657f113c5d7d0a674a63e7722a7b372c2eb7b07",
+      "local_image": "art/310.png"
+    },
+    {
+      "day": 311,
+      "title": "Monument Valley",
+      "subject": "Cities & Travel",
+      "archive_date": "2024-06-15",
+      "artists": 403,
+      "placements": 97151,
+      "minted": 238,
+      "palette_hex": [
+        "#2a6063",
+        "#66a3a1",
+        "#f2c375",
+        "#f38b7b",
+        "#e9514f"
+      ],
+      "page": "https://basepaint.xyz/canvas/311",
+      "image_url": "https://basepaint.net/v3/0311.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "f025f27ec53669eb4f9c0990dd6a259376c5f45424e4898aa203988a3fdc8339",
+      "local_image": "art/311.png"
+    },
+    {
+      "day": 312,
+      "title": "Red Light District",
+      "subject": "Cities & Travel",
+      "archive_date": "2024-06-16",
+      "artists": 394,
+      "placements": 97363,
+      "minted": 281,
+      "palette_hex": [
+        "#743556",
+        "#e22d40",
+        "#d7c1ce",
+        "#f176a1",
+        "#482947"
+      ],
+      "page": "https://basepaint.xyz/canvas/312",
+      "image_url": "https://basepaint.net/v3/0312.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "7398d43a692a5a94f59047e5a85511222a6b119cd7bf4c47e8aa40f836ee58c5",
+      "local_image": "art/312.png"
+    },
+    {
+      "day": 320,
+      "title": "Rainy City Night",
+      "subject": "Cities & Travel",
+      "archive_date": "2024-06-24",
+      "artists": 363,
+      "placements": 83945,
+      "minted": 198,
+      "palette_hex": [
+        "#112a3e",
+        "#323848",
+        "#4e5f60",
+        "#9cb3a1",
+        "#ece7be"
+      ],
+      "page": "https://basepaint.xyz/canvas/320",
+      "image_url": "https://basepaint.net/v3/0320.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "48b6e7865de4d9f5e97426751c4e10cf653d6d5f9e5bb29d4f35d2f01a4dc344",
+      "local_image": "art/320.png"
+    },
+    {
+      "day": 332,
+      "title": "Fireworks",
+      "subject": "Everyday Life",
+      "archive_date": "2024-07-06",
+      "artists": 323,
+      "placements": 83820,
+      "minted": 222,
+      "palette_hex": [
+        "#2e6159",
+        "#53d482",
+        "#e4e27e",
+        "#fdfbf2",
+        "#d28468"
+      ],
+      "page": "https://basepaint.xyz/canvas/332",
+      "image_url": "https://basepaint.net/v3/0332.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "3361c7a40897c75c5dadeb71ca480cf300ed3d6ba15cdc6319ca826f23377a1c",
+      "local_image": "art/332.png"
+    },
+    {
+      "day": 337,
+      "title": "Cityscapes: Brussels",
+      "subject": "Cities & Travel",
+      "archive_date": "2024-07-11",
+      "artists": 260,
+      "placements": 70261,
+      "minted": 217,
+      "palette_hex": [
+        "#584e31",
+        "#aa8a5d",
+        "#fcfbfb",
+        "#abc6b1",
+        "#65646d"
+      ],
+      "page": "https://basepaint.xyz/canvas/337",
+      "image_url": "https://basepaint.net/v3/0337.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "1b9c786fec05def474b2b9a96308ac70cd55847034c953f85870b32688c0c77b",
+      "local_image": "art/337.png"
+    },
+    {
+      "day": 339,
+      "title": "Piñata",
+      "subject": "Everyday Life",
+      "archive_date": "2024-07-13",
+      "artists": 283,
+      "placements": 79187,
+      "minted": 222,
+      "palette_hex": [
+        "#8eabc8",
+        "#687dcb",
+        "#f25e93",
+        "#f592ac",
+        "#7638bd",
+        "#92199d"
+      ],
+      "page": "https://basepaint.xyz/canvas/339",
+      "image_url": "https://basepaint.net/v3/0339.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "bbc9b057e05b456a44ac3d5b6628ccad52ddb6b257fd5fa6960afaa5986af0a8",
+      "local_image": "art/339.png"
+    },
+    {
+      "day": 341,
+      "title": "UEFA Euro 2024 Final",
+      "subject": "Everyday Life",
+      "archive_date": "2024-07-15",
+      "artists": 305,
+      "placements": 86822,
+      "minted": 327,
+      "palette_hex": [
+        "#1f1723",
+        "#b22741",
+        "#f5464c",
+        "#4656a5",
+        "#4995f3",
+        "#3ec54b",
+        "#b4e656"
+      ],
+      "page": "https://basepaint.xyz/canvas/341",
+      "image_url": "https://basepaint.net/v3/0341.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "d72ee38cd84537ca734a1212bbb3b86272a84becc73ff83a9b1dcc45f52ae569",
+      "local_image": "art/341.png"
+    },
+    {
+      "day": 342,
+      "title": "Magic Show",
+      "subject": "Everyday Life",
+      "archive_date": "2024-07-16",
+      "artists": 279,
+      "placements": 83224,
+      "minted": 220,
+      "palette_hex": [
+        "#1f0a1f",
+        "#feffcf",
+        "#ffeb99",
+        "#ffc37a",
+        "#a63169",
+        "#6b155e"
+      ],
+      "page": "https://basepaint.xyz/canvas/342",
+      "image_url": "https://basepaint.net/v3/0342.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "51a8b69f7e25244953c78cbbfdc952863080a07cb4f11fc966546ae5eddd44cb",
+      "local_image": "art/342.png"
+    },
+    {
+      "day": 343,
+      "title": "Land meets Ocean",
+      "subject": "Cities & Travel",
+      "archive_date": "2024-07-17",
+      "artists": 288,
+      "placements": 86038,
+      "minted": 218,
+      "palette_hex": [
+        "#08193c",
+        "#183f74",
+        "#2b6c9f",
+        "#9f5d2b",
+        "#ba9a4c",
+        "#dbd3ba"
+      ],
+      "page": "https://basepaint.xyz/canvas/343",
+      "image_url": "https://basepaint.net/v3/0343.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "3d419d4f5804e65a7c51b9b1477b5b5d6e0c3547d51bdb28223acdabbd143b2a",
+      "local_image": "art/343.png"
+    },
+    {
+      "day": 351,
+      "title": "Social Summer Sand Castle Party",
+      "subject": "Everyday Life",
+      "archive_date": "2024-07-25",
+      "artists": 311,
+      "placements": 93122,
+      "minted": 510,
+      "palette_hex": [
+        "#afe7ff",
+        "#38acc6",
+        "#0a446d",
+        "#406c32",
+        "#7eea60",
+        "#6b3017",
+        "#ff9162",
+        "#ffe99a"
+      ],
+      "page": "https://basepaint.xyz/canvas/351",
+      "image_url": "https://basepaint.net/v3/0351.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "42983105f06287f5a8478ba6b6dce6e96729a8236cdee59a0720f8a05ba820e3",
+      "local_image": "art/351.png"
+    },
+    {
+      "day": 352,
+      "title": "Sleepaway Camp",
+      "subject": "Everyday Life",
+      "archive_date": "2024-07-26",
+      "artists": 291,
+      "placements": 85166,
+      "minted": 240,
+      "palette_hex": [
+        "#2d0e03",
+        "#7f3a28",
+        "#a54e14",
+        "#6c5f17",
+        "#4a3f0c",
+        "#8a8e55"
+      ],
+      "page": "https://basepaint.xyz/canvas/352",
+      "image_url": "https://basepaint.net/v3/0352.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "5c95404202da74e56ba85edb78521c22977fd13ef369e627dde944912c99c649",
+      "local_image": "art/352.png"
+    },
+    {
+      "day": 360,
+      "title": "Paris 2024 Olympic Games",
+      "subject": "Everyday Life",
+      "archive_date": "2024-08-03",
+      "artists": 283,
+      "placements": 80440,
+      "minted": 236,
+      "palette_hex": [
+        "#4e4cc7",
+        "#5d74cf",
+        "#7994d4",
+        "#79bee0"
+      ],
+      "page": "https://basepaint.xyz/canvas/360",
+      "image_url": "https://basepaint.net/v3/0360.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "8184f8c997cfbfb5e69694f87e8aa57503c560cd089a88490a9e6b3b7faadede",
+      "local_image": "art/360.png"
+    },
+    {
+      "day": 361,
+      "title": "Roller Rink",
+      "subject": "Everyday Life",
+      "archive_date": "2024-08-04",
+      "artists": 294,
+      "placements": 79884,
+      "minted": 204,
+      "palette_hex": [
+        "#fffcfb",
+        "#092327",
+        "#dde452",
+        "#f15025",
+        "#833b62"
+      ],
+      "page": "https://basepaint.xyz/canvas/361",
+      "image_url": "https://basepaint.net/v3/0361.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "d5b4ba8589672c82de584c0f7a8879f183f7b8bdf20ed5a0579c416df4e5fe39",
+      "local_image": "art/361.png"
+    },
+    {
+      "day": 362,
+      "title": "Sahara desert",
+      "subject": "Cities & Travel",
+      "archive_date": "2024-08-05",
+      "artists": 305,
+      "placements": 87647,
+      "minted": 214,
+      "palette_hex": [
+        "#190700",
+        "#803715",
+        "#aa8733",
+        "#d2d0b3"
+      ],
+      "page": "https://basepaint.xyz/canvas/362",
+      "image_url": "https://basepaint.net/v3/0362.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "e622dbf1198215194183247b3e5e495415f4bf777660a973c30c9d0e9d6a62bd",
+      "local_image": "art/362.png"
+    },
+    {
+      "day": 371,
+      "title": "Break dance",
+      "subject": "Everyday Life",
+      "archive_date": "2024-08-14",
+      "artists": 322,
+      "placements": 122219,
+      "minted": 250,
+      "palette_hex": [
+        "#fbbbad",
+        "#ee8695",
+        "#4a7a96",
+        "#333f58",
+        "#292831"
+      ],
+      "page": "https://basepaint.xyz/canvas/371",
+      "image_url": "https://basepaint.net/v3/0371.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "10e692ddff24ab3bd4492c5bde9b2ced31d70ed17ddaf4c41e685bc23bfa38fa",
+      "local_image": "art/371.png"
+    },
+    {
+      "day": 379,
+      "title": "Summer Lantern Festival🎆",
+      "subject": "Cities & Travel",
+      "archive_date": "2024-08-22",
+      "artists": 233,
+      "placements": 108788,
+      "minted": 240,
+      "palette_hex": [
+        "#73464c",
+        "#ab5675",
+        "#ee6a7c",
+        "#ffa7a5",
+        "#ffe07e",
+        "#ffe7d6",
+        "#72dcbb"
+      ],
+      "page": "https://basepaint.xyz/canvas/379",
+      "image_url": "https://basepaint.net/v3/0379.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "965dd1161373083345ccf0c99c4a7e3d70dffa30a4588e983ed95a3e8b85ba77",
+      "local_image": "art/379.png"
+    },
+    {
+      "day": 381,
+      "title": "Cardboard City",
+      "subject": "Everyday Life",
+      "archive_date": "2024-08-24",
+      "artists": 233,
+      "placements": 127786,
+      "minted": 225,
+      "palette_hex": [
+        "#191818",
+        "#81634d",
+        "#a5906d",
+        "#d4c8bb"
+      ],
+      "page": "https://basepaint.xyz/canvas/381",
+      "image_url": "https://basepaint.net/v3/0381.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "d36d035bd0c818b328b11720503f65b8e6969994056bd75182b19ae755251dbe",
+      "local_image": "art/381.png"
+    },
+    {
+      "day": 398,
+      "title": "Rodeo!",
+      "subject": "Everyday Life",
+      "archive_date": "2024-09-10",
+      "artists": 221,
+      "placements": 107720,
+      "minted": 240,
+      "palette_hex": [
+        "#7c3f58",
+        "#eb6b6f",
+        "#f9a875",
+        "#fff6d3"
+      ],
+      "page": "https://basepaint.xyz/canvas/398",
+      "image_url": "https://basepaint.net/v3/0398.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "5e5010eeae6052fa2bd658ff5f0e357cdcf2b5d55d1c9613923015188c9fe684",
+      "local_image": "art/398.png"
+    },
+    {
+      "day": 407,
+      "title": "Brutalist Architecture",
+      "subject": "Cities & Travel",
+      "archive_date": "2024-09-19",
+      "artists": 244,
+      "placements": 130473,
+      "minted": 235,
+      "palette_hex": [
+        "#d1ada1",
+        "#5e759c",
+        "#7f2c44",
+        "#3b252e"
+      ],
+      "page": "https://basepaint.xyz/canvas/407",
+      "image_url": "https://basepaint.net/v3/0407.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "e6fa2389d619a48b5e57cac2855f5072ba6d36e1e4ec0dd8a3324fbbc826c6a5",
+      "local_image": "art/407.png"
+    },
+    {
+      "day": 411,
+      "title": "Neon Alley",
+      "subject": "Cities & Travel",
+      "archive_date": "2024-09-23",
+      "artists": 235,
+      "placements": 136238,
+      "minted": 227,
+      "palette_hex": [
+        "#f8e3c4",
+        "#cc3495",
+        "#6b1fb1",
+        "#0b0630"
+      ],
+      "page": "https://basepaint.xyz/canvas/411",
+      "image_url": "https://basepaint.net/v3/0411.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "46ce9ed4b0640f230f1c81de3d107b001d21e54f0cabf591fc52c5539d9b86e1",
+      "local_image": "art/411.png"
+    },
+    {
+      "day": 419,
+      "title": "Retro Moshi Camera",
+      "subject": "Cities & Travel",
+      "archive_date": "2024-10-01",
+      "artists": 242,
+      "placements": 143116,
+      "minted": 294,
+      "palette_hex": [
+        "#ea3363",
+        "#f9dbbd",
+        "#f2c6af",
+        "#53a38e",
+        "#90bb9e",
+        "#112240",
+        "#1c405a",
+        "#6f808b",
+        "#fffdf8"
+      ],
+      "page": "https://basepaint.xyz/canvas/419",
+      "image_url": "https://basepaint.net/v3/0419.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "72cc55b54d42b40bfabf2d3dd35ce7bda4ded176466dd355709ffeedacb44e78",
+      "local_image": "art/419.png"
+    },
+    {
+      "day": 432,
+      "title": "Heavy Equipment",
+      "subject": "Everyday Life",
+      "archive_date": "2024-10-14",
+      "artists": 201,
+      "placements": 106841,
+      "minted": 218,
+      "palette_hex": [
+        "#272946",
+        "#eda031",
+        "#e7ffee"
+      ],
+      "page": "https://basepaint.xyz/canvas/432",
+      "image_url": "https://basepaint.net/v3/0432.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "a8e1615ee58a8da10711b01e8f8d15b7a1b0abee77a0157e8c431ae3e3ca3464",
+      "local_image": "art/432.png"
+    },
+    {
+      "day": 456,
+      "title": "Spot the Difference",
+      "subject": "Everyday Life",
+      "archive_date": "2024-11-07",
+      "artists": 168,
+      "placements": 126921,
+      "minted": 212,
+      "palette_hex": [
+        "#fcd1b3",
+        "#ce4644",
+        "#8b363e",
+        "#7e556c",
+        "#ae829a",
+        "#512b41"
+      ],
+      "page": "https://basepaint.xyz/canvas/456",
+      "image_url": "https://basepaint.net/v3/0456.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "d886d9a5f3f0a3f0a3251806b2ec165c42c3d6ed476379ea16e4306eea77b69d",
+      "local_image": "art/456.png"
+    },
+    {
+      "day": 468,
+      "title": "DO NOT EAT",
+      "subject": "Everyday Life",
+      "archive_date": "2024-11-19",
+      "artists": 197,
+      "placements": 143211,
+      "minted": 201,
+      "palette_hex": [
+        "#fff1e8",
+        "#ff77a8",
+        "#83769c",
+        "#5f574f",
+        "#000000"
+      ],
+      "page": "https://basepaint.xyz/canvas/468",
+      "image_url": "https://basepaint.net/v3/0468.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "925e2b575f52a235e9cb881b848d1b941055e78d4b13209c5fa4e82a4ac41912",
+      "local_image": "art/468.png"
+    },
+    {
+      "day": 469,
+      "title": "Karma Police",
+      "subject": "Cities & Travel",
+      "archive_date": "2024-11-20",
+      "artists": 204,
+      "placements": 132427,
+      "minted": 188,
+      "palette_hex": [
+        "#171516",
+        "#4572e3",
+        "#8aa1f6",
+        "#fad6ff",
+        "#eaa0d3",
+        "#d480bb",
+        "#c23351"
+      ],
+      "page": "https://basepaint.xyz/canvas/469",
+      "image_url": "https://basepaint.net/v3/0469.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "b7bbda921b0f38664b0dcf6b1c918087324f36e2ca521eb44899b4729f3e5b32",
+      "local_image": "art/469.png"
+    },
+    {
+      "day": 480,
+      "title": "Camouflage",
+      "subject": "Everyday Life",
+      "archive_date": "2024-12-01",
+      "artists": 164,
+      "placements": 129231,
+      "minted": 179,
+      "palette_hex": [
+        "#1d1d1e",
+        "#3f4616",
+        "#808b4a",
+        "#f2e399",
+        "#ffffca",
+        "#ffbd85",
+        "#633600"
+      ],
+      "page": "https://basepaint.xyz/canvas/480",
+      "image_url": "https://basepaint.net/v3/0480.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "6c5e359d781a616b257feb3a2fa1e83f06600e387b0af5dd67b3d5fec8e99663",
+      "local_image": "art/480.png"
+    },
+    {
+      "day": 481,
+      "title": "🌝 Sleepy Time HD 💤",
+      "subject": "Everyday Life",
+      "archive_date": "2024-12-02",
+      "artists": 174,
+      "placements": 136205,
+      "minted": 186,
+      "palette_hex": [
+        "#2f172d",
+        "#4a2b50",
+        "#56537d",
+        "#71a0b2",
+        "#94dddb",
+        "#c0ebd4",
+        "#ecf8d6",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/481",
+      "image_url": "https://basepaint.net/v3/0481.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "7d83d96bbb00c0b1c9bc1a1af1500d2c63d584c6ff8a55324b963b4314e13349",
+      "local_image": "art/481.png"
+    },
+    {
+      "day": 484,
+      "title": "Hide and Seek",
+      "subject": "Everyday Life",
+      "archive_date": "2024-12-05",
+      "artists": 173,
+      "placements": 131053,
+      "minted": 185,
+      "palette_hex": [
+        "#e5efd2",
+        "#afcea2",
+        "#8ba499",
+        "#5e756b",
+        "#344940",
+        "#2e2d2f"
+      ],
+      "page": "https://basepaint.xyz/canvas/484",
+      "image_url": "https://basepaint.net/v3/0484.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "5d0179ecba1b986dc0cecbba556bdb6fdf6fb33e927a8b2ee25d49c47d108911",
+      "local_image": "art/484.png"
+    },
+    {
+      "day": 490,
+      "title": "Santa's Village (as a JRPG town)",
+      "subject": "Everyday Life",
+      "archive_date": "2024-12-11",
+      "artists": 173,
+      "placements": 133619,
+      "minted": 170,
+      "palette_hex": [
+        "#ffffff",
+        "#bdfff6",
+        "#95e0ce",
+        "#4fb69e",
+        "#176858",
+        "#401e2a",
+        "#8e3f58",
+        "#fba192",
+        "#fed3c1"
+      ],
+      "page": "https://basepaint.xyz/canvas/490",
+      "image_url": "https://basepaint.net/v3/0490.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "be5893ae429a7629d881e35da890a14d08124ab7a53c026de114e7a2951528f4",
+      "local_image": "art/490.png"
+    },
+    {
+      "day": 493,
+      "title": "Candlelit Library",
+      "subject": "Everyday Life",
+      "archive_date": "2024-12-14",
+      "artists": 155,
+      "placements": 115623,
+      "minted": 172,
+      "palette_hex": [
+        "#581531",
+        "#3f272d",
+        "#c96f30",
+        "#fcb361",
+        "#ffe590",
+        "#ffffc1",
+        "#fffff4"
+      ],
+      "page": "https://basepaint.xyz/canvas/493",
+      "image_url": "https://basepaint.net/v3/0493.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "b5e456f7df9d780f9a8881e0cb861ed57339c7186d0fb8cbc93100a3db10ff18",
+      "local_image": "art/493.png"
+    },
+    {
+      "day": 495,
+      "title": "Jigsaw Puzzle",
+      "subject": "Everyday Life",
+      "archive_date": "2024-12-16",
+      "artists": 169,
+      "placements": 136361,
+      "minted": 154,
+      "palette_hex": [
+        "#fc3f0c",
+        "#fd7e06",
+        "#ffaf45",
+        "#ffe175",
+        "#ffffa6",
+        "#292f40",
+        "#52586b",
+        "#7f8599"
+      ],
+      "page": "https://basepaint.xyz/canvas/495",
+      "image_url": "https://basepaint.net/v3/0495.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "03a821966228611607838693f505458599839cccb54a5f1a9126b2a0ad1483e0",
+      "local_image": "art/495.png"
+    },
+    {
+      "day": 496,
+      "title": "Ugly Based Christmas Sweater",
+      "subject": "Everyday Life",
+      "archive_date": "2024-12-17",
+      "artists": 166,
+      "placements": 134235,
+      "minted": 185,
+      "palette_hex": [
+        "#E51316",
+        "#ffffff",
+        "#000000"
+      ],
+      "page": "https://basepaint.xyz/canvas/496",
+      "image_url": "https://basepaint.net/v3/0496.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "63b4eddb67cbb3960d0f93457e902da48cf4de888b1bd538f7c57407e2c10bfb",
+      "local_image": "art/496.png"
+    },
+    {
+      "day": 513,
+      "title": "Online Shopping",
+      "subject": "Everyday Life",
+      "archive_date": "2025-01-03",
+      "artists": 155,
+      "placements": 132522,
+      "minted": 165,
+      "palette_hex": [
+        "#de2f38",
+        "#a50012",
+        "#ff6763",
+        "#ff9991",
+        "#fcecbf",
+        "#bcd9c4",
+        "#08b0b2",
+        "#0f4557",
+        "#001e2e"
+      ],
+      "page": "https://basepaint.xyz/canvas/513",
+      "image_url": "https://basepaint.net/v3/0513.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "00ffba92b21e37cdf578f4277d69d89847e393e2c09e545c787102f4b9ceb259",
+      "local_image": "art/513.png"
+    },
+    {
+      "day": 524,
+      "title": "Brasil 🇧🇷",
+      "subject": "Cities & Travel",
+      "archive_date": "2025-01-14",
+      "artists": 150,
+      "placements": 137499,
+      "minted": 139,
+      "palette_hex": [
+        "#2f7a69",
+        "#49a772",
+        "#fdec80",
+        "#e1d058",
+        "#ffffbb"
+      ],
+      "page": "https://basepaint.xyz/canvas/524",
+      "image_url": "https://basepaint.net/v3/0524.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "2cbf55b668cbc7b16b0cbdc6050462f84802c688438e3949696afd375051dee3",
+      "local_image": "art/524.png"
+    },
+    {
+      "day": 540,
+      "title": "Year of the Snake 🐍",
+      "subject": "Everyday Life",
+      "archive_date": "2025-01-30",
+      "artists": 140,
+      "placements": 146761,
+      "minted": 127,
+      "palette_hex": [
+        "#1a4343",
+        "#205f36",
+        "#479137",
+        "#8fc248",
+        "#b3d600",
+        "#fefbc3",
+        "#fde334",
+        "#f7af00",
+        "#c77a23",
+        "#944b2b",
+        "#5c2a31"
+      ],
+      "page": "https://basepaint.xyz/canvas/540",
+      "image_url": "https://basepaint.net/v3/0540.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "7f1c4b51a5ef1d83a9fa406333a66ab01e021c3d55a5646a2e092d0305f73f98",
+      "local_image": "art/540.png"
+    },
+    {
+      "day": 550,
+      "title": "Out on a run with the girls",
+      "subject": "Everyday Life",
+      "archive_date": "2025-02-09",
+      "artists": 138,
+      "placements": 133110,
+      "minted": 118,
+      "palette_hex": [
+        "#fceed9",
+        "#ffffff",
+        "#db5d79",
+        "#7d0e40",
+        "#2c152f"
+      ],
+      "page": "https://basepaint.xyz/canvas/550",
+      "image_url": "https://basepaint.net/v3/0550.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "c83d650206dca546419ce924b3437abe700b0502e42b6284b0188bffbcc1ca9d",
+      "local_image": "art/550.png"
+    },
+    {
+      "day": 558,
+      "title": "Things",
+      "subject": "Everyday Life",
+      "archive_date": "2025-02-17",
+      "artists": 155,
+      "placements": 117796,
+      "minted": 117,
+      "palette_hex": [
+        "#fff2ef",
+        "#ffe7af",
+        "#d2b57f",
+        "#7e666c",
+        "#523949",
+        "#675978",
+        "#b06886",
+        "#e397b6",
+        "#ffc8e8"
+      ],
+      "page": "https://basepaint.xyz/canvas/558",
+      "image_url": "https://basepaint.net/v3/0558.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "b98c38660d626deb6eaec5f96b8f6c80baa1bcb6894cc68ad7c5f911a74b5455",
+      "local_image": "art/558.png"
+    },
+    {
+      "day": 560,
+      "title": "The Blacksmith's Ball",
+      "subject": "Everyday Life",
+      "archive_date": "2025-02-19",
+      "artists": 134,
+      "placements": 132044,
+      "minted": 115,
+      "palette_hex": [
+        "#0A120F",
+        "#272114",
+        "#733416",
+        "#8C4315",
+        "#D89829",
+        "#2E4545",
+        "#B2AB81"
+      ],
+      "page": "https://basepaint.xyz/canvas/560",
+      "image_url": "https://basepaint.net/v3/0560.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "97e50683754545a5ba33ca9cdb51f38ebdb97058cc1f87f7c4a4c3cee0f00c0f",
+      "local_image": "art/560.png"
+    },
+    {
+      "day": 564,
+      "title": "Video Surveillance Screens",
+      "subject": "Everyday Life",
+      "archive_date": "2025-02-23",
+      "artists": 123,
+      "placements": 132216,
+      "minted": 118,
+      "palette_hex": [
+        "#2a173b",
+        "#3f2c5f",
+        "#443f7b",
+        "#4c5c87",
+        "#69809e",
+        "#95c5ac"
+      ],
+      "page": "https://basepaint.xyz/canvas/564",
+      "image_url": "https://basepaint.net/v3/0564.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "bdea7234a4d9da697f0e0684ec3d682699e49c5dd828bd13c3e2a217cde9583f",
+      "local_image": "art/564.png"
+    },
+    {
+      "day": 566,
+      "title": "A Brief Ride on the Subway",
+      "subject": "Cities & Travel",
+      "archive_date": "2025-02-25",
+      "artists": 123,
+      "placements": 119312,
+      "minted": 110,
+      "palette_hex": [
+        "#051f39",
+        "#4a2480",
+        "#c53a9d",
+        "#ff8e80"
+      ],
+      "page": "https://basepaint.xyz/canvas/566",
+      "image_url": "https://basepaint.net/v3/0566.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "5e3bb636c3cc2978b9dda6f4424fb95293b69ad4c862e375536e1d6bd809d77b",
+      "local_image": "art/566.png"
+    },
+    {
+      "day": 574,
+      "title": "BP Acid Rave Party",
+      "subject": "Everyday Life",
+      "archive_date": "2025-03-05",
+      "artists": 111,
+      "placements": 118888,
+      "minted": 113,
+      "palette_hex": [
+        "#000000",
+        "#ff55ff",
+        "#55ffff",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/574",
+      "image_url": "https://basepaint.net/v3/0574.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "03ac564f085e2f07e0eafa34417dcb29089a13dc69e08ee29b0a5729d1bd8298",
+      "local_image": "art/574.png"
+    },
+    {
+      "day": 582,
+      "title": "In the Washing Machine",
+      "subject": "Everyday Life",
+      "archive_date": "2025-03-13",
+      "artists": 115,
+      "placements": 120126,
+      "minted": 120,
+      "palette_hex": [
+        "#131626",
+        "#4d4d80",
+        "#e6a1cf",
+        "#ffe6ea"
+      ],
+      "page": "https://basepaint.xyz/canvas/582",
+      "image_url": "https://basepaint.net/v3/0582.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "d8e6537b65226d3bbd31755904240ef69d9e80d1390ddaee2d863d6c9d5e11ec",
+      "local_image": "art/582.png"
+    },
+    {
+      "day": 583,
+      "title": "3.14 Pi Day",
+      "subject": "Everyday Life",
+      "archive_date": "2025-03-14",
+      "artists": 124,
+      "placements": 117769,
+      "minted": 141,
+      "palette_hex": [
+        "#97c89b",
+        "#3e8e92",
+        "#305472",
+        "#1c1f2b",
+        "#323742",
+        "#625e60",
+        "#999172",
+        "#dfcd6d",
+        "#b78f43",
+        "#895c35"
+      ],
+      "page": "https://basepaint.xyz/canvas/583",
+      "image_url": "https://basepaint.net/v3/0583.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "05131c98afa10069a8f17490e0bc5f52c996be532a0793189552c27259424a92",
+      "local_image": "art/583.png"
+    },
+    {
+      "day": 590,
+      "title": "Claw Machine",
+      "subject": "Everyday Life",
+      "archive_date": "2025-03-21",
+      "artists": 121,
+      "placements": 144524,
+      "minted": 159,
+      "palette_hex": [
+        "#07102e",
+        "#431480",
+        "#981fab",
+        "#f04181",
+        "#f76c59",
+        "#faaa5a",
+        "#f0fac8"
+      ],
+      "page": "https://basepaint.xyz/canvas/590",
+      "image_url": "https://basepaint.net/v3/0590.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "9f506649fb060a79f6e21438c95eae25db18e6b61457ddfbbdc5248b7f84d14f",
+      "local_image": "art/590.png"
+    },
+    {
+      "day": 591,
+      "title": "The Decaying Couch",
+      "subject": "Everyday Life",
+      "archive_date": "2025-03-22",
+      "artists": 111,
+      "placements": 134413,
+      "minted": 154,
+      "palette_hex": [
+        "#323c39",
+        "#524b24",
+        "#7d5563",
+        "#917a46",
+        "#a3ad54",
+        "#99e550"
+      ],
+      "page": "https://basepaint.xyz/canvas/591",
+      "image_url": "https://basepaint.net/v3/0591.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "20e7ff435de3d40ef37a73b7b348fa26fccdabd52f8b2bcc154ea0cb8ee2e534",
+      "local_image": "art/591.png"
+    },
+    {
+      "day": 595,
+      "title": "桜 (Sakura)",
+      "subject": "Cities & Travel",
+      "archive_date": "2025-03-26",
+      "artists": 112,
+      "placements": 134943,
+      "minted": 167,
+      "palette_hex": [
+        "#621d78",
+        "#ffffff",
+        "#ffdee3",
+        "#ffafc2",
+        "#fc6e91",
+        "#ce3c91",
+        "#982688",
+        "#41115e",
+        "#290b3b"
+      ],
+      "page": "https://basepaint.xyz/canvas/595",
+      "image_url": "https://basepaint.net/v3/0595.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "1e48f0908690b67898da7f22e1769606047363f63687758b1458d692ead39a53",
+      "local_image": "art/595.png"
+    },
+    {
+      "day": 596,
+      "title": "Everyday Carry",
+      "subject": "Everyday Life",
+      "archive_date": "2025-03-27",
+      "artists": 112,
+      "placements": 125183,
+      "minted": 158,
+      "palette_hex": [
+        "#2f2a35",
+        "#443d38",
+        "#625653",
+        "#9a5d40",
+        "#a98143",
+        "#3b4262",
+        "#6f7777",
+        "#989da0",
+        "#c2b8a9",
+        "#d9dbba"
+      ],
+      "page": "https://basepaint.xyz/canvas/596",
+      "image_url": "https://basepaint.net/v3/0596.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "6cbe0e361ee40d123205616bda5250c282a3359ed1a0af06f2da842ed96e3300",
+      "local_image": "art/596.png"
+    },
+    {
+      "day": 601,
+      "title": "Stop The Baby Crying",
+      "subject": "Everyday Life",
+      "archive_date": "2025-04-01",
+      "artists": 99,
+      "placements": 131572,
+      "minted": 142,
+      "palette_hex": [
+        "#e9d2f4",
+        "#dabcf0",
+        "#c5aaee",
+        "#ab94eb",
+        "#9dbae3",
+        "#a7cfeb",
+        "#b3e0f2"
+      ],
+      "page": "https://basepaint.xyz/canvas/601",
+      "image_url": "https://basepaint.net/v3/0601.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "377d3d5453bf52399319047661625ee67c12690b58eac42701dfa0a3b4329afb",
+      "local_image": "art/601.png"
+    },
+    {
+      "day": 604,
+      "title": "Drag Queen Story Hour",
+      "subject": "Everyday Life",
+      "archive_date": "2025-04-04",
+      "artists": 118,
+      "placements": 129439,
+      "minted": 144,
+      "palette_hex": [
+        "#f6e1ff",
+        "#f6bafb",
+        "#e26cd7",
+        "#9729fc",
+        "#6420a8",
+        "#11002a"
+      ],
+      "page": "https://basepaint.xyz/canvas/604",
+      "image_url": "https://basepaint.net/v3/0604.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "c47a0db1e5caea857dbee4bf3a561b267bf6840a5919f0b8c8312655ae13e3e9",
+      "local_image": "art/604.png"
+    },
+    {
+      "day": 611,
+      "title": "Favela",
+      "subject": "Cities & Travel",
+      "archive_date": "2025-04-11",
+      "artists": 104,
+      "placements": 115721,
+      "minted": 150,
+      "palette_hex": [
+        "#f0bc3c",
+        "#887000",
+        "#402c00",
+        "#000000",
+        "#183c5c",
+        "#008088",
+        "#00e8d8"
+      ],
+      "page": "https://basepaint.xyz/canvas/611",
+      "image_url": "https://basepaint.net/v3/0611.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "25409a3c220543f00eabf6ebd6244d3314f0aeb1f4e5fc6f390072479066fd4c",
+      "local_image": "art/611.png"
+    },
+    {
+      "day": 613,
+      "title": "Parking",
+      "subject": "Everyday Life",
+      "archive_date": "2025-04-13",
+      "artists": 101,
+      "placements": 109267,
+      "minted": 166,
+      "palette_hex": [
+        "#bcbcbc",
+        "#747474",
+        "#000000",
+        "#183c5c",
+        "#008088",
+        "#3cbcfc",
+        "#58f898",
+        "#f0bc3c",
+        "#fc9838",
+        "#c84c0c",
+        "#402c00",
+        "#fcfcfc"
+      ],
+      "page": "https://basepaint.xyz/canvas/613",
+      "image_url": "https://basepaint.net/v3/0613.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "86c8d2ca3682067a78073db3faba92d2ca240f073ebd865a0e0daca199bbab5d",
+      "local_image": "art/613.png"
+    },
+    {
+      "day": 625,
+      "title": "Maps - Street View",
+      "subject": "Cities & Travel",
+      "archive_date": "2025-04-25",
+      "artists": 100,
+      "placements": 119169,
+      "minted": 161,
+      "palette_hex": [
+        "#000000",
+        "#7c7c7c",
+        "#bcbcbc",
+        "#004058",
+        "#008888",
+        "#006800",
+        "#0000bc",
+        "#6844fc",
+        "#ac7c00",
+        "#f8b800",
+        "#503000"
+      ],
+      "page": "https://basepaint.xyz/canvas/625",
+      "image_url": "https://basepaint.net/v3/0625.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "6662f337382d8c6cb996a5765aa8a5cf630e58df738e048cc458576cb2612dcc",
+      "local_image": "art/625.png"
+    },
+    {
+      "day": 629,
+      "title": "Little Hands, Big Ideas",
+      "subject": "Everyday Life",
+      "archive_date": "2025-04-29",
+      "artists": 106,
+      "placements": 128315,
+      "minted": 162,
+      "palette_hex": [
+        "#dc67b9",
+        "#ffa3a2",
+        "#fcf6e7",
+        "#ff8e58",
+        "#da6175",
+        "#79396c",
+        "#213756",
+        "#26707a",
+        "#24b8a0",
+        "#8ee6a1",
+        "#edd54f",
+        "#6bae36",
+        "#7da497",
+        "#c8cdbb"
+      ],
+      "page": "https://basepaint.xyz/canvas/629",
+      "image_url": "https://basepaint.net/v3/0629.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "4353f9035093ed5c407adc713c5b4ea08f0f6674bce83b9714efd89b0a70c490",
+      "local_image": "art/629.png"
+    },
+    {
+      "day": 636,
+      "title": "Open Windows",
+      "subject": "Cities & Travel",
+      "archive_date": "2025-05-06",
+      "artists": 101,
+      "placements": 148148,
+      "minted": 162,
+      "palette_hex": [
+        "#342529",
+        "#9fb265",
+        "#64895f",
+        "#4a5c58",
+        "#553a50",
+        "#7f4755",
+        "#e07580",
+        "#c75f56",
+        "#e69577",
+        "#e4bf8b",
+        "#e7dcdc",
+        "#b5bab6",
+        "#83b6c4",
+        "#596fa1"
+      ],
+      "page": "https://basepaint.xyz/canvas/636",
+      "image_url": "https://basepaint.net/v3/0636.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "e9a762e6eeec477c8827adaa8ba23756f83cc01f6775c8cbb2b67bb7307ea957",
+      "local_image": "art/636.png"
+    },
+    {
+      "day": 642,
+      "title": "Airplane Cockpit",
+      "subject": "Everyday Life",
+      "archive_date": "2025-05-12",
+      "artists": 103,
+      "placements": 122971,
+      "minted": 153,
+      "palette_hex": [
+        "#313638",
+        "#32535f",
+        "#0a777a",
+        "#4aa881",
+        "#73efe8",
+        "#ecf3b0"
+      ],
+      "page": "https://basepaint.xyz/canvas/642",
+      "image_url": "https://basepaint.net/v3/0642.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "929aafcc1d03f375b0a26fe984a017314f5d89996c4995ef7a6e0b060d097735",
+      "local_image": "art/642.png"
+    },
+    {
+      "day": 654,
+      "title": "Borobudur",
+      "subject": "Cities & Travel",
+      "archive_date": "2025-05-24",
+      "artists": 104,
+      "placements": 141758,
+      "minted": 127,
+      "palette_hex": [
+        "#fffbc1",
+        "#c2d199",
+        "#c4b865",
+        "#bb9135",
+        "#94c481",
+        "#809f8c",
+        "#888189",
+        "#746576",
+        "#e4728f",
+        "#b26d8a"
+      ],
+      "page": "https://basepaint.xyz/canvas/654",
+      "image_url": "https://basepaint.net/v3/0654.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "ccca9538e6310e1bac9fa5b9359ce96710583f125018a314aef2a6111ca6803e",
+      "local_image": "art/654.png"
+    },
+    {
+      "day": 658,
+      "title": "Sunday Morning at Grandma's",
+      "subject": "Everyday Life",
+      "archive_date": "2025-05-28",
+      "artists": 104,
+      "placements": 133933,
+      "minted": 128,
+      "palette_hex": [
+        "#413652",
+        "#6f577e",
+        "#986f9c",
+        "#c090a7",
+        "#d4beb8",
+        "#eae4dd",
+        "#c9d4b8",
+        "#90c0a0",
+        "#6f919c",
+        "#62778c",
+        "#575f7e"
+      ],
+      "page": "https://basepaint.xyz/canvas/658",
+      "image_url": "https://basepaint.net/v3/0658.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "91bc8924f0a0e56ffc5fcf6ba4c3913cb2896429fb42976cddd6ceb0f292e288",
+      "local_image": "art/658.png"
+    },
+    {
+      "day": 659,
+      "title": "Shoes",
+      "subject": "Everyday Life",
+      "archive_date": "2025-05-29",
+      "artists": 111,
+      "placements": 155096,
+      "minted": 127,
+      "palette_hex": [
+        "#ffffff",
+        "#d9d6c8",
+        "#a9ad93",
+        "#4299d2",
+        "#e4bb5c",
+        "#de7a58",
+        "#b43533",
+        "#81608f",
+        "#5e6040",
+        "#2e4366",
+        "#3b2427",
+        "#000000"
+      ],
+      "page": "https://basepaint.xyz/canvas/659",
+      "image_url": "https://basepaint.net/v3/0659.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "10a25e4026c7f8eaf5eb71f4d0ba49886e23cef9b3d9f8e74c593259cb80dc86",
+      "local_image": "art/659.png"
+    },
+    {
+      "day": 661,
+      "title": "Party District",
+      "subject": "Cities & Travel",
+      "archive_date": "2025-05-31",
+      "artists": 104,
+      "placements": 129626,
+      "minted": 147,
+      "palette_hex": [
+        "#0c0f17",
+        "#3b0d33",
+        "#2b315c",
+        "#214817",
+        "#306aa9",
+        "#6e245b",
+        "#b32525",
+        "#e43354",
+        "#da8843",
+        "#54abe9",
+        "#488f6b"
+      ],
+      "page": "https://basepaint.xyz/canvas/661",
+      "image_url": "https://basepaint.net/v3/0661.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "efe1aa19cba38ec290ddc231cd4be47eb3cde4f363e5043ce26539f1a2a9f98e",
+      "local_image": "art/661.png"
+    },
+    {
+      "day": 676,
+      "title": "Virtual Meeting",
+      "subject": "Everyday Life",
+      "archive_date": "2025-06-15",
+      "artists": 93,
+      "placements": 129005,
+      "minted": 145,
+      "palette_hex": [
+        "#37497b",
+        "#3d7188",
+        "#7fb0a5",
+        "#abbdc0",
+        "#dbcbdf",
+        "#ffd6f6",
+        "#fef1e8"
+      ],
+      "page": "https://basepaint.xyz/canvas/676",
+      "image_url": "https://basepaint.net/v3/0676.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "d4bacf1d3f31e5129f377ca14e03ef51f3c184e9244054197a912740b0e5adad",
+      "local_image": "art/676.png"
+    },
+    {
+      "day": 678,
+      "title": "Sunset Boulevard",
+      "subject": "Cities & Travel",
+      "archive_date": "2025-06-17",
+      "artists": 98,
+      "placements": 131327,
+      "minted": 154,
+      "palette_hex": [
+        "#fffbd8",
+        "#ffd618",
+        "#f69d31",
+        "#e65d29",
+        "#c5504a",
+        "#d5696a",
+        "#b4657b",
+        "#785870",
+        "#52506a",
+        "#525d94",
+        "#41406a",
+        "#412c5a",
+        "#391031",
+        "#200c00"
+      ],
+      "page": "https://basepaint.xyz/canvas/678",
+      "image_url": "https://basepaint.net/v3/0678.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "36c241c4a2615d46bf3e2eb584a51763f319209c01943798f0649689abe109d4",
+      "local_image": "art/678.png"
+    },
+    {
+      "day": 689,
+      "title": "Make Art, Not War",
+      "subject": "Everyday Life",
+      "archive_date": "2025-06-28",
+      "artists": 108,
+      "placements": 129235,
+      "minted": 144,
+      "palette_hex": [
+        "#5c007e",
+        "#fe6ecd",
+        "#48cedf",
+        "#e5e695"
+      ],
+      "page": "https://basepaint.xyz/canvas/689",
+      "image_url": "https://basepaint.net/v3/0689.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "9d33b2da208eb2e38d88ad37c5c1e439cbc7cd3ad27bb461548321bfd13204b9",
+      "local_image": "art/689.png"
+    },
+    {
+      "day": 691,
+      "title": "Base Ball",
+      "subject": "Everyday Life",
+      "archive_date": "2025-06-30",
+      "artists": 107,
+      "placements": 135943,
+      "minted": 131,
+      "palette_hex": [
+        "#296e73",
+        "#46b78e",
+        "#9cc960",
+        "#ffffee",
+        "#edc4ff",
+        "#ffa695",
+        "#e27d7b",
+        "#9c5f3f"
+      ],
+      "page": "https://basepaint.xyz/canvas/691",
+      "image_url": "https://basepaint.net/v3/0691.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "9f2de62816160c699dc6203ee14ff277c25432b2ea4e40dffc12685f866d0141",
+      "local_image": "art/691.png"
+    },
+    {
+      "day": 695,
+      "title": "Smog",
+      "subject": "Cities & Travel",
+      "archive_date": "2025-07-04",
+      "artists": 99,
+      "placements": 135097,
+      "minted": 129,
+      "palette_hex": [
+        "#F1BF98",
+        "#E1F4CB",
+        "#99F2CA",
+        "#BACBA9",
+        "#717568",
+        "#3F4739",
+        "#122237"
+      ],
+      "page": "https://basepaint.xyz/canvas/695",
+      "image_url": "https://basepaint.net/v3/0695.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "39133ef4be68b2cf14190a572e76ba9bd65ff0a9f7d96575e11e0558715dada8",
+      "local_image": "art/695.png"
+    },
+    {
+      "day": 725,
+      "title": "Gem Stones",
+      "subject": "Everyday Life",
+      "archive_date": "2025-08-03",
+      "artists": 117,
+      "placements": 147573,
+      "minted": 110,
+      "palette_hex": [
+        "#fcf6e1",
+        "#025f70",
+        "#55b79c",
+        "#96fdb1",
+        "#fab455",
+        "#bf5c14",
+        "#8e2509"
+      ],
+      "page": "https://basepaint.xyz/canvas/725",
+      "image_url": "https://basepaint.net/v3/0725.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "96c45b1f31d2821906e797823b449e2844d9fc94bb09986e06b3abd9b1dd9834",
+      "local_image": "art/725.png"
+    },
+    {
+      "day": 743,
+      "title": "The Bus House",
+      "subject": "Everyday Life",
+      "archive_date": "2025-08-21",
+      "artists": 118,
+      "placements": 152772,
+      "minted": 110,
+      "palette_hex": [
+        "#ede6c5",
+        "#753971",
+        "#d15f5d",
+        "#577aa4",
+        "#86c1a1",
+        "#2e5d56",
+        "#402640",
+        "#d9a441",
+        "#efefed"
+      ],
+      "page": "https://basepaint.xyz/canvas/743",
+      "image_url": "https://basepaint.net/v3/0743.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "d275801ee04b5ba73dcab3f5b126e91a08bdd41d74e5399c433c51c97b1eceae",
+      "local_image": "art/743.png"
+    },
+    {
+      "day": 750,
+      "title": "Ethereum in Buenos Aires",
+      "subject": "Cities & Travel",
+      "archive_date": "2025-08-28",
+      "artists": 122,
+      "placements": 152886,
+      "minted": 177,
+      "palette_hex": [
+        "#def0ff",
+        "#68a5d9",
+        "#2f3041",
+        "#7a4ec1",
+        "#a19ffb",
+        "#fd7a9a",
+        "#d75c9e",
+        "#f4a82b",
+        "#e97a2b",
+        "#ead641",
+        "#40d8b3"
+      ],
+      "page": "https://basepaint.xyz/canvas/750",
+      "image_url": "https://basepaint.net/v3/0750.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "70f12f1a14de7d489fd488c0b7452e51d4b87790479250e3245716b3f1f1e182",
+      "local_image": "art/750.png"
+    },
+    {
+      "day": 761,
+      "title": "Roadtrip Essentials",
+      "subject": "Everyday Life",
+      "archive_date": "2025-09-08",
+      "artists": 111,
+      "placements": 157733,
+      "minted": 108,
+      "palette_hex": [
+        "#ede19e",
+        "#b2b47e",
+        "#7b7243",
+        "#352b42",
+        "#43436a",
+        "#868188",
+        "#f2f0e5",
+        "#a77b5b",
+        "#d3a068",
+        "#b45252"
+      ],
+      "page": "https://basepaint.xyz/canvas/761",
+      "image_url": "https://basepaint.net/v3/0761.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "9b6c5f4d03307b7bc095b059f85d38a8c081714c4746658f442b8c2351981286",
+      "local_image": "art/761.png"
+    },
+    {
+      "day": 762,
+      "title": "Camping in Nature",
+      "subject": "Everyday Life",
+      "archive_date": "2025-09-09",
+      "artists": 114,
+      "placements": 129307,
+      "minted": 109,
+      "palette_hex": [
+        "#0f6f8f",
+        "#388989",
+        "#689978",
+        "#81a178",
+        "#b1c181",
+        "#e1e191",
+        "#482820",
+        "#684038",
+        "#895848",
+        "#996858",
+        "#a98168",
+        "#d1b9a9"
+      ],
+      "page": "https://basepaint.xyz/canvas/762",
+      "image_url": "https://basepaint.net/v3/0762.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "7670073525fe521310321e243eedbfbea3de27e7504f54219798ceba3b962d7b",
+      "local_image": "art/762.png"
+    },
+    {
+      "day": 763,
+      "title": "Overnight Trip Back Home",
+      "subject": "Everyday Life",
+      "archive_date": "2025-09-10",
+      "artists": 105,
+      "placements": 137798,
+      "minted": 121,
+      "palette_hex": [
+        "#080020",
+        "#200850",
+        "#282060",
+        "#383070",
+        "#501080",
+        "#8020b8",
+        "#c850e8",
+        "#f080f8",
+        "#383880",
+        "#7070c0",
+        "#a0a8d8",
+        "#d0e0f0"
+      ],
+      "page": "https://basepaint.xyz/canvas/763",
+      "image_url": "https://basepaint.net/v3/0763.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "5ff74c44c90b3313e65599ae99f08326de7b09ab1f11370d0310e7a3d60b14f8",
+      "local_image": "art/763.png"
+    },
+    {
+      "day": 774,
+      "title": "Sad Clowns at Rehab",
+      "subject": "Everyday Life",
+      "archive_date": "2025-09-21",
+      "artists": 119,
+      "placements": 141721,
+      "minted": 103,
+      "palette_hex": [
+        "#424285",
+        "#854285",
+        "#42c7c7",
+        "#858585",
+        "#428585",
+        "#42c785",
+        "#420000",
+        "#844242",
+        "#c6c684"
+      ],
+      "page": "https://basepaint.xyz/canvas/774",
+      "image_url": "https://basepaint.net/v3/0774.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "36c3c08ba0008bcf7500801999383a3adefc5b7e246c8780c702deffae02a959",
+      "local_image": "art/774.png"
+    },
+    {
+      "day": 775,
+      "title": "Bus Seat Patterns",
+      "subject": "Everyday Life",
+      "archive_date": "2025-09-22",
+      "artists": 121,
+      "placements": 164463,
+      "minted": 110,
+      "palette_hex": [
+        "#305ab1",
+        "#35334b",
+        "#1e1b1e",
+        "#ffffff",
+        "#c8c8c8",
+        "#84bbc0",
+        "#ebcd63",
+        "#df5ab1",
+        "#919191"
+      ],
+      "page": "https://basepaint.xyz/canvas/775",
+      "image_url": "https://basepaint.net/v3/0775.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "4f02aa42b05cd50a24f84ccfc07f93e2de25098e901c93817d86a8c8f6cd3777",
+      "local_image": "art/775.png"
+    },
+    {
+      "day": 777,
+      "title": "Jackpot!",
+      "subject": "Everyday Life",
+      "archive_date": "2025-09-24",
+      "artists": 129,
+      "placements": 168155,
+      "minted": 218,
+      "palette_hex": [
+        "#141414",
+        "#d72638",
+        "#ffd700",
+        "#228b22",
+        "#8000ff",
+        "#ff007f",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/777",
+      "image_url": "https://basepaint.net/v3/0777.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "93a74dc8490cdcf279e6f8aedfbef2538d977b6f38a7044f8bb8fef21394e325",
+      "local_image": "art/777.png"
+    },
+    {
+      "day": 787,
+      "title": "Fancy",
+      "subject": "Everyday Life",
+      "archive_date": "2025-10-04",
+      "artists": 114,
+      "placements": 154961,
+      "minted": 113,
+      "palette_hex": [
+        "#ffffff",
+        "#c75a48",
+        "#edc744",
+        "#75d939",
+        "#76d7fe",
+        "#ad97d1",
+        "#209c93",
+        "#181818"
+      ],
+      "page": "https://basepaint.xyz/canvas/787",
+      "image_url": "https://basepaint.net/v3/0787.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "51ff69bfda912a1bf24b3f42630886adbcad010b0e824860650ce38ac755205b",
+      "local_image": "art/787.png"
+    },
+    {
+      "day": 812,
+      "title": "Pickleball",
+      "subject": "Everyday Life",
+      "archive_date": "2025-10-29",
+      "artists": 109,
+      "placements": 143596,
+      "minted": 105,
+      "palette_hex": [
+        "#ffffff",
+        "#8cd600",
+        "#fcce2d",
+        "#fdd9a2",
+        "#feffd4",
+        "#c37642",
+        "#e09b63",
+        "#ffa6b5",
+        "#b1dde0",
+        "#73483d",
+        "#cd6085",
+        "#7090c0",
+        "#61b8dd",
+        "#000000",
+        "#82a933"
+      ],
+      "page": "https://basepaint.xyz/canvas/812",
+      "image_url": "https://basepaint.net/v3/0812.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "bc081c21e39b0b029e720934ff6ec6c9af3aa291c62e35497b3efbfcfde6ab0a",
+      "local_image": "art/812.png"
+    },
+    {
+      "day": 817,
+      "title": "Ice Fishing in Style",
+      "subject": "Everyday Life",
+      "archive_date": "2025-11-03",
+      "artists": 111,
+      "placements": 150331,
+      "minted": 103,
+      "palette_hex": [
+        "#42333c",
+        "#9a5552",
+        "#cd8769",
+        "#eac378",
+        "#5c668a",
+        "#58979d",
+        "#79d86d",
+        "#e0f0af"
+      ],
+      "page": "https://basepaint.xyz/canvas/817",
+      "image_url": "https://basepaint.net/v3/0817.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "c81433a7eb1b537101b3df4e27d5c5b8c626c789af1ef965bd2d85c8217810b4",
+      "local_image": "art/817.png"
+    },
+    {
+      "day": 820,
+      "title": "Keychain",
+      "subject": "Everyday Life",
+      "archive_date": "2025-11-06",
+      "artists": 102,
+      "placements": 139341,
+      "minted": 108,
+      "palette_hex": [
+        "#1f0e1c",
+        "#3e2137",
+        "#584563",
+        "#8c8fae",
+        "#f5edba",
+        "#d79b7d",
+        "#9a6348",
+        "#647d34",
+        "#c0c741",
+        "#e4943a",
+        "#9d303b",
+        "#d26471",
+        "#70377f",
+        "#7ec4c1",
+        "#34859d",
+        "#17434b"
+      ],
+      "page": "https://basepaint.xyz/canvas/820",
+      "image_url": "https://basepaint.net/v3/0820.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "ddf60827f17402b4956a7a929363338b1432f7fb519138a14fb2395dcde96254",
+      "local_image": "art/820.png"
+    },
+    {
+      "day": 823,
+      "title": "An Amazing Bookshelf",
+      "subject": "Everyday Life",
+      "archive_date": "2025-11-09",
+      "artists": 102,
+      "placements": 142878,
+      "minted": 104,
+      "palette_hex": [
+        "#002024",
+        "#002c38",
+        "#143444",
+        "#443444",
+        "#583c48",
+        "#6c4c44",
+        "#806058",
+        "#6c706c",
+        "#888078",
+        "#a49484",
+        "#c4ac9c",
+        "#d8b0a8",
+        "#ecd4d0",
+        "#fcfcfc"
+      ],
+      "page": "https://basepaint.xyz/canvas/823",
+      "image_url": "https://basepaint.net/v3/0823.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "bf00b8e1004317016a9e6d43f550f4aa063248c5d76303299551598f29a77015",
+      "local_image": "art/823.png"
+    },
+    {
+      "day": 830,
+      "title": "Surfing",
+      "subject": "Everyday Life",
+      "archive_date": "2025-11-16",
+      "artists": 103,
+      "placements": 150799,
+      "minted": 110,
+      "palette_hex": [
+        "#5eb6ad",
+        "#1b958d",
+        "#105390",
+        "#d8dcb4",
+        "#fea85f",
+        "#e26159",
+        "#e21c61",
+        "#381631"
+      ],
+      "page": "https://basepaint.xyz/canvas/830",
+      "image_url": "https://basepaint.net/v3/0830.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "529541e37193f5e703a327c1a7ac1a68c04cb838ce1c71a0d1fba2b92707edb9",
+      "local_image": "art/830.png"
+    },
+    {
+      "day": 862,
+      "title": "Compulsive Hoarder",
+      "subject": "Everyday Life",
+      "archive_date": "2025-12-18",
+      "artists": 96,
+      "placements": 139616,
+      "minted": 96,
+      "palette_hex": [
+        "#c9c6b7",
+        "#c6b08f",
+        "#a4a478",
+        "#a48474",
+        "#894a4a",
+        "#5b4358",
+        "#592656",
+        "#2b0b27"
+      ],
+      "page": "https://basepaint.xyz/canvas/862",
+      "image_url": "https://basepaint.net/v3/0862.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "460336f267c4b9d17cf3420856163af5864e10c3cc5322a01e44cc52e7e6c6c0",
+      "local_image": "art/862.png"
+    },
+    {
+      "day": 863,
+      "title": "Figure Skating",
+      "subject": "Everyday Life",
+      "archive_date": "2025-12-19",
+      "artists": 99,
+      "placements": 123624,
+      "minted": 94,
+      "palette_hex": [
+        "#4c282f",
+        "#554c80",
+        "#569bc9",
+        "#84cec9",
+        "#d3d6b2"
+      ],
+      "page": "https://basepaint.xyz/canvas/863",
+      "image_url": "https://basepaint.net/v3/0863.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "c5bdd8460d5beb6c9a9fed6d8a52405ed7b4ed74cca79b0cacc751aee308ba08",
+      "local_image": "art/863.png"
+    },
+    {
+      "day": 866,
+      "title": "Lo-Fi City",
+      "subject": "Cities & Travel",
+      "archive_date": "2025-12-22",
+      "artists": 100,
+      "placements": 142860,
+      "minted": 100,
+      "palette_hex": [
+        "#bbbcad",
+        "#d8cebc",
+        "#bcaa89",
+        "#907771",
+        "#8b9589",
+        "#586c6b",
+        "#464955",
+        "#834c44",
+        "#553d4a",
+        "#362b36",
+        "#353b55",
+        "#202020",
+        "#000000"
+      ],
+      "page": "https://basepaint.xyz/canvas/866",
+      "image_url": "https://basepaint.net/v3/0866.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "91feee4ba6f78bdfffdccfc438b6202ac1f83e8291212bcbe7d8b7fc2550c8da",
+      "local_image": "art/866.png"
+    },
+    {
+      "day": 867,
+      "title": "Basepaint Drift Meeting",
+      "subject": "Everyday Life",
+      "archive_date": "2025-12-23",
+      "artists": 101,
+      "placements": 141274,
+      "minted": 100,
+      "palette_hex": [
+        "#1c1121",
+        "#edece9",
+        "#a13b3b",
+        "#f37f9a",
+        "#ee961a",
+        "#2d5365",
+        "#40a933",
+        "#25a6c5"
+      ],
+      "page": "https://basepaint.xyz/canvas/867",
+      "image_url": "https://basepaint.net/v3/0867.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "89df2527b33ecd0e989b133fdd926786a12cc91b4b2e50d136479528029aee1b",
+      "local_image": "art/867.png"
+    },
+    {
+      "day": 868,
+      "title": "sakura garden",
+      "subject": "Cities & Travel",
+      "archive_date": "2025-12-24",
+      "artists": 95,
+      "placements": 146065,
+      "minted": 99,
+      "palette_hex": [
+        "#ffd7d7",
+        "#f0a6a6",
+        "#ff708b",
+        "#cd5981",
+        "#824882",
+        "#b26e9b",
+        "#dd94d2",
+        "#ebcbeb"
+      ],
+      "page": "https://basepaint.xyz/canvas/868",
+      "image_url": "https://basepaint.net/v3/0868.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "a660b13ceb41d051628f996408891534729b91809c10c0dd2160876e28b2a729",
+      "local_image": "art/868.png"
+    },
+    {
+      "day": 869,
+      "title": "Santa's Workshop",
+      "subject": "Everyday Life",
+      "archive_date": "2025-12-25",
+      "artists": 94,
+      "placements": 134996,
+      "minted": 100,
+      "palette_hex": [
+        "#996666",
+        "#112211",
+        "#552222",
+        "#334433",
+        "#bb4444",
+        "#220000",
+        "#339966",
+        "#99aa66",
+        "#66dd88",
+        "#ff8877",
+        "#ffcccc",
+        "#ccffcc"
+      ],
+      "page": "https://basepaint.xyz/canvas/869",
+      "image_url": "https://basepaint.net/v3/0869.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "fa4b54a587cc8522890c6207f15d7e0e491bf64613aa206a1bcec0849a617322",
+      "local_image": "art/869.png"
+    },
+    {
+      "day": 874,
+      "title": "Tiny Pixel Sports",
+      "subject": "Everyday Life",
+      "archive_date": "2025-12-30",
+      "artists": 100,
+      "placements": 159471,
+      "minted": 105,
+      "palette_hex": [
+        "#281e38",
+        "#291d76",
+        "#522a33",
+        "#65328f",
+        "#9c655f",
+        "#58c0a9",
+        "#9b86bd",
+        "#b6e273",
+        "#a6fff7",
+        "#fbffbc"
+      ],
+      "page": "https://basepaint.xyz/canvas/874",
+      "image_url": "https://basepaint.net/v3/0874.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "c21eede6fbfd17b869e0b875ed78c640e6277b3c805c45e83469c162e8bfe763",
+      "local_image": "art/874.png"
+    },
+    {
+      "day": 882,
+      "title": "Junkyard",
+      "subject": "Everyday Life",
+      "archive_date": "2026-01-07",
+      "artists": 96,
+      "placements": 144756,
+      "minted": 102,
+      "palette_hex": [
+        "#1c071a",
+        "#362e38",
+        "#454259",
+        "#5b6975",
+        "#99875f",
+        "#b3cce6"
+      ],
+      "page": "https://basepaint.xyz/canvas/882",
+      "image_url": "https://basepaint.net/v3/0882.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "1ecf36af625d038228bf4b872925e095be35c3392072115bd11f06828008d943",
+      "local_image": "art/882.png"
+    },
+    {
+      "day": 893,
+      "title": "Quiet Town",
+      "subject": "Cities & Travel",
+      "archive_date": "2026-01-18",
+      "artists": 70,
+      "placements": 115358,
+      "minted": 98,
+      "palette_hex": [
+        "#fae6cd",
+        "#f3c0ce",
+        "#979bc7"
+      ],
+      "page": "https://basepaint.xyz/canvas/893",
+      "image_url": "https://basepaint.net/v3/0893.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "531d3f71178fd3bfcb6bb8ebbfb4697ef3ef2e265823d34cf7d5980db259f490",
+      "local_image": "art/893.png"
+    },
+    {
+      "day": 894,
+      "title": "Hats around the World",
+      "subject": "Everyday Life",
+      "archive_date": "2026-01-19",
+      "artists": 66,
+      "placements": 127854,
+      "minted": 96,
+      "palette_hex": [
+        "#181b22",
+        "#444427",
+        "#61635f",
+        "#89997f",
+        "#e16975",
+        "#f093b1"
+      ],
+      "page": "https://basepaint.xyz/canvas/894",
+      "image_url": "https://basepaint.net/v3/0894.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "b8e616ab565b175b1b34079c9f3f5b38c8d6d9c580a978a0338f34a890da775f",
+      "local_image": "art/894.png"
+    },
+    {
+      "day": 898,
+      "title": "Sunset in a 90s Skatepark",
+      "subject": "Everyday Life",
+      "archive_date": "2026-01-23",
+      "artists": 78,
+      "placements": 126739,
+      "minted": 94,
+      "palette_hex": [
+        "#332422",
+        "#c95b40",
+        "#ff9b5e",
+        "#fcdf76",
+        "#4c2f7f",
+        "#3a66ad",
+        "#39cec2",
+        "#fafff9"
+      ],
+      "page": "https://basepaint.xyz/canvas/898",
+      "image_url": "https://basepaint.net/v3/0898.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "1f675ecd10222a0ef7103be3f3ad573d53979adec966751ceaa1936e2645e14d",
+      "local_image": "art/898.png"
+    },
+    {
+      "day": 916,
+      "title": "Milano Cortina 2026",
+      "subject": "Everyday Life",
+      "archive_date": "2026-02-10",
+      "artists": 83,
+      "placements": 120058,
+      "minted": 91,
+      "palette_hex": [
+        "#100f24",
+        "#5d8d60",
+        "#edeada",
+        "#c74634"
+      ],
+      "page": "https://basepaint.xyz/canvas/916",
+      "image_url": "https://basepaint.net/v3/0916.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "8f19e3cfb0ac0396429c934080184e30d877378855c87f6f5710ec03f172b6d6",
+      "local_image": "art/916.png"
+    },
+    {
+      "day": 920,
+      "title": "Killing Me Softly",
+      "subject": "Everyday Life",
+      "archive_date": "2026-02-14",
+      "artists": 78,
+      "placements": 134201,
+      "minted": 87,
+      "palette_hex": [
+        "#191e23",
+        "#1f2545",
+        "#412c35",
+        "#63374a",
+        "#a43838",
+        "#e95050",
+        "#ff8d99",
+        "#ffd7d7"
+      ],
+      "page": "https://basepaint.xyz/canvas/920",
+      "image_url": "https://basepaint.net/v3/0920.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "07756e651f2fb8fb6c51e55d0b329dbbf398ebc23689c96e04abd1bc546a5d42",
+      "local_image": "art/920.png"
+    },
+    {
+      "day": 927,
+      "title": "Hospital",
+      "subject": "Everyday Life",
+      "archive_date": "2026-02-21",
+      "artists": 86,
+      "placements": 147781,
+      "minted": 96,
+      "palette_hex": [
+        "#773746",
+        "#480b1f",
+        "#c03e38",
+        "#f86f62",
+        "#e05536",
+        "#ff8662",
+        "#eace82",
+        "#72b683",
+        "#438656",
+        "#a3e9b3",
+        "#d6ffe5"
+      ],
+      "page": "https://basepaint.xyz/canvas/927",
+      "image_url": "https://basepaint.net/v3/0927.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "d450f3e7eddea0f820c77a60a2d903d8751577c81a58bab33716a9b93b366e26",
+      "local_image": "art/927.png"
+    },
+    {
+      "day": 931,
+      "title": "Snowball Fight",
+      "subject": "Everyday Life",
+      "archive_date": "2026-02-25",
+      "artists": 76,
+      "placements": 124059,
+      "minted": 92,
+      "palette_hex": [
+        "#fffee4",
+        "#bec0c0",
+        "#c4f0c2",
+        "#8cefb6",
+        "#ffa7b9",
+        "#ff7a8f",
+        "#3eaaae",
+        "#446176"
+      ],
+      "page": "https://basepaint.xyz/canvas/931",
+      "image_url": "https://basepaint.net/v3/0931.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "13a13ca8717ccabf32d75279d0fea09d56d486fb5b49f2b8480942166ac26919",
+      "local_image": "art/931.png"
+    },
+    {
+      "day": 934,
+      "title": "Nightflight",
+      "subject": "Cities & Travel",
+      "archive_date": "2026-02-28",
+      "artists": 79,
+      "placements": 120913,
+      "minted": 91,
+      "palette_hex": [
+        "#041026",
+        "#051a44",
+        "#1f0398",
+        "#5000c3",
+        "#7521ee",
+        "#0099c3",
+        "#00c38f",
+        "#3ee3b7"
+      ],
+      "page": "https://basepaint.xyz/canvas/934",
+      "image_url": "https://basepaint.net/v3/0934.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "cc5e21961153394063b5c108ee056cedcbd055ddf1bf7453e99afccae3511404",
+      "local_image": "art/934.png"
+    },
+    {
+      "day": 939,
+      "title": "Tiny Village",
+      "subject": "Cities & Travel",
+      "archive_date": "2026-03-05",
+      "artists": 77,
+      "placements": 134317,
+      "minted": 83,
+      "palette_hex": [
+        "#b0cad9",
+        "#99b5b3",
+        "#94a09e",
+        "#807f7f",
+        "#6b5f61",
+        "#664a4d",
+        "#513e30",
+        "#4c2a1b"
+      ],
+      "page": "https://basepaint.xyz/canvas/939",
+      "image_url": "https://basepaint.net/v3/0939.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "0a6566c1d51a8bb6082a7eef14fea6f7cab64c4683b1db2a2d56e5e9485ef6cb",
+      "local_image": "art/939.png"
+    },
+    {
+      "day": 941,
+      "title": "Gas Station at Midnight",
+      "subject": "Cities & Travel",
+      "archive_date": "2026-03-07",
+      "artists": 70,
+      "placements": 129866,
+      "minted": 90,
+      "palette_hex": [
+        "#2c2c96",
+        "#7733e7",
+        "#e78686",
+        "#f7bef7"
+      ],
+      "page": "https://basepaint.xyz/canvas/941",
+      "image_url": "https://basepaint.net/v3/0941.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "4d34741bfc3ac3a7784f49a1f07e9341094e92c3a0fc3889e9271b9120a6dd9a",
+      "local_image": "art/941.png"
+    },
+    {
+      "day": 957,
+      "title": "Los Luchadores de Basepaint",
+      "subject": "Everyday Life",
+      "archive_date": "2026-03-23",
+      "artists": 66,
+      "placements": 110396,
+      "minted": 86,
+      "palette_hex": [
+        "#54925c",
+        "#8ca363",
+        "#c2ad81",
+        "#b3786f",
+        "#9a5367",
+        "#4a4146",
+        "#63727e",
+        "#a39284",
+        "#b1bbb5",
+        "#65ac98",
+        "#4d8992",
+        "#3d527e",
+        "#735c9c",
+        "#ab6da3"
+      ],
+      "page": "https://basepaint.xyz/canvas/957",
+      "image_url": "https://basepaint.net/v3/0957.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "70ecfd84f2de3ffbf5e771f874a13ffe8a08398df676fb4e8601283c14dc1154",
+      "local_image": "art/957.png"
+    },
+    {
+      "day": 963,
+      "title": "City Pop Sunset",
+      "subject": "Cities & Travel",
+      "archive_date": "2026-03-29",
+      "artists": 63,
+      "placements": 109446,
+      "minted": 99,
+      "palette_hex": [
+        "#351522",
+        "#943054",
+        "#db7bae",
+        "#f5a1a1"
+      ],
+      "page": "https://basepaint.xyz/canvas/963",
+      "image_url": "https://basepaint.net/v3/0963.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "1f9c3e411d9a275c74881217d1f28ad28870dbee0236aaa3a6d32acf37d797fe",
+      "local_image": "art/963.png"
+    },
+    {
+      "day": 975,
+      "title": "Leaf Blower Destroyer",
+      "subject": "Everyday Life",
+      "archive_date": "2026-04-10",
+      "artists": 73,
+      "placements": 131823,
+      "minted": 75,
+      "palette_hex": [
+        "#73464c",
+        "#ab5675",
+        "#ee6a7c",
+        "#ffa7a5",
+        "#ffe07e",
+        "#ffe7d6",
+        "#72dcbb",
+        "#34acba"
+      ],
+      "page": "https://basepaint.xyz/canvas/975",
+      "image_url": "https://basepaint.net/v3/0975.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "f44277e416a6cf6d9a525dfd997dccd9aac60bd601d21b0c28cdc01e8765bd1b",
+      "local_image": "art/975.png"
+    },
+    {
+      "day": 987,
+      "title": "The Gossip Bench",
+      "subject": "Everyday Life",
+      "archive_date": "2026-04-22",
+      "artists": 77,
+      "placements": 154112,
+      "minted": 86,
+      "palette_hex": [
+        "#4d413c",
+        "#4f4f4f",
+        "#5a5743",
+        "#596a56",
+        "#687346",
+        "#91864d",
+        "#bfa651",
+        "#ce9669",
+        "#e4be4f",
+        "#f8d88c"
+      ],
+      "page": "https://basepaint.xyz/canvas/987",
+      "image_url": "https://basepaint.net/v3/0987.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "4cf8b33d9320eabedaed16b7c940cc8f6ec9f2d78ec4e0450b2da135bd903145",
+      "local_image": "art/987.png"
+    },
+    {
+      "day": 998,
+      "title": "Neon Noir",
+      "subject": "Cities & Travel",
+      "archive_date": "2026-05-03",
+      "artists": 77,
+      "placements": 121655,
+      "minted": 97,
+      "palette_hex": [
+        "#000000",
+        "#55ff55",
+        "#ff5555",
+        "#ffff55"
+      ],
+      "page": "https://basepaint.xyz/canvas/998",
+      "image_url": "https://basepaint.net/v3/0998.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "0b7ec70cf55111123b4cc760cdc36298c8390560b03d425f378196893cbfafaa",
+      "local_image": "art/998.png"
+    },
+    {
+      "day": 1017,
+      "title": "The Grand Sand Castle",
+      "subject": "Everyday Life",
+      "archive_date": "2026-05-22",
+      "artists": 79,
+      "placements": 148696,
+      "minted": 88,
+      "palette_hex": [
+        "#ffe4c2",
+        "#dca456",
+        "#a9604c",
+        "#422936"
+      ],
+      "page": "https://basepaint.xyz/canvas/1017",
+      "image_url": "https://basepaint.net/v3/1017.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "5d50c4a0ab709b0283e1734812ab20e43b4a3bb2fd981226e3ebc4c4c92ed7e9",
+      "local_image": "art/1017.png"
+    },
+    {
+      "day": 1035,
+      "title": "Military Base",
+      "subject": "Everyday Life",
+      "archive_date": "2026-06-09",
+      "artists": 76,
+      "placements": 132534,
+      "minted": 76,
+      "palette_hex": [
+        "#2c2916",
+        "#424131",
+        "#575642",
+        "#928e89",
+        "#4e4f4a",
+        "#3d3c39",
+        "#353231",
+        "#1d1d1d"
+      ],
+      "page": "https://basepaint.xyz/canvas/1035",
+      "image_url": "https://basepaint.net/v3/1035.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "b243d524f379ccd72a8ab0056ece5e424ffe036f3fc101202ebba3acfbefa329",
+      "local_image": "art/1035.png"
+    },
+    {
+      "day": 1039,
+      "title": "World Cup of Memes",
+      "subject": "Everyday Life",
+      "archive_date": "2026-06-13",
+      "artists": 71,
+      "placements": 130295,
+      "minted": 73,
+      "palette_hex": [
+        "#564756",
+        "#507dba",
+        "#5acca0",
+        "#e5f7d2"
+      ],
+      "page": "https://basepaint.xyz/canvas/1039",
+      "image_url": "https://basepaint.net/v3/1039.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "6553eb3738fca01a7fc36ed03ec70cfee81a27273d1e7c019b491d2ce3e81ed7",
+      "local_image": "art/1039.png"
+    },
+    {
+      "day": 1040,
+      "title": "Midnight Movie Sleepover",
+      "subject": "Everyday Life",
+      "archive_date": "2026-06-14",
+      "artists": 79,
+      "placements": 148947,
+      "minted": 74,
+      "palette_hex": [
+        "#f6e1ff",
+        "#f6bafb",
+        "#e26cd7",
+        "#9729fc",
+        "#6420a8",
+        "#11002a"
+      ],
+      "page": "https://basepaint.xyz/canvas/1040",
+      "image_url": "https://basepaint.net/v3/1040.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "088e08ea1fb823a2789485b363a28d93310fa30298d5e116006c94a691385639",
+      "local_image": "art/1040.png"
+    },
+    {
+      "day": 1043,
+      "title": "Vamos Argentina",
+      "subject": "Everyday Life",
+      "archive_date": "2026-06-17",
+      "artists": 74,
+      "placements": 132078,
+      "minted": 83,
+      "palette_hex": [
+        "#75c8f0",
+        "#2b89c7",
+        "#f5f5f0",
+        "#2f3041",
+        "#f4a82b",
+        "#e97a2b",
+        "#c8963a",
+        "#3db54a",
+        "#257a30"
+      ],
+      "page": "https://basepaint.xyz/canvas/1043",
+      "image_url": "https://basepaint.net/v3/1043.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "98cb0952549850732e1186bdedad8a746a5ac416a3213df10cef95973321f24d",
+      "local_image": "art/1043.png"
+    },
+    {
+      "day": 1046,
+      "title": "Totally Radical",
+      "subject": "Everyday Life",
+      "archive_date": "2026-06-20",
+      "artists": 67,
+      "placements": 119370,
+      "minted": 85,
+      "palette_hex": [
+        "#55ffff",
+        "#ff55ff",
+        "#000000",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/1046",
+      "image_url": "https://basepaint.net/v3/1046.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "1036b6ca2e4522dc7c90c351041be5c3591070d33aaff2773f6d479e73e12aff",
+      "local_image": "art/1046.png"
+    },
+    {
+      "day": 1063,
+      "title": "Painted Ladies",
+      "subject": "Cities & Travel",
+      "archive_date": "2026-07-07",
+      "artists": 71,
+      "placements": 136689,
+      "minted": 75,
+      "palette_hex": [
+        "#574368",
+        "#8488d3",
+        "#cfd3c1",
+        "#f8c868",
+        "#8ddb34",
+        "#69cfef",
+        "#d1b3ff",
+        "#ff8e65"
+      ],
+      "page": "https://basepaint.xyz/canvas/1063",
+      "image_url": "https://basepaint.net/v3/1063.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "f0f25170db2f7ad8ac8a9f44959b500398d0b841cfcf15a3067f526e650673dc",
+      "local_image": "art/1063.png"
+    },
+    {
+      "day": 1067,
+      "title": "Day/Night",
+      "subject": "Cities & Travel",
+      "archive_date": "2026-07-11",
+      "artists": 71,
+      "placements": 138545,
+      "minted": 72,
+      "palette_hex": [
+        "#0f0f1b",
+        "#565a75",
+        "#c6b7be",
+        "#fafbf6"
+      ],
+      "page": "https://basepaint.xyz/canvas/1067",
+      "image_url": "https://basepaint.net/v3/1067.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "596b364ed5e62dbc4235ee889af2e52deb16748449b714a6b55a0fc872dc9c14",
+      "local_image": "art/1067.png"
+    },
+    {
+      "day": 1077,
+      "title": "España Campeona del Mundo 2026",
+      "subject": "Everyday Life",
+      "archive_date": "2026-07-21",
+      "artists": 71,
+      "placements": 124546,
+      "minted": 86,
+      "palette_hex": [
+        "#2e222f",
+        "#45293f",
+        "#7a3045",
+        "#993d41",
+        "#cd683d",
+        "#fbb954",
+        "#f2ec8b",
+        "#b0a987",
+        "#997f73",
+        "#665964",
+        "#443846",
+        "#576069",
+        "#788a87",
+        "#a9b2a2"
+      ],
+      "page": "https://basepaint.xyz/canvas/1077",
+      "image_url": "https://basepaint.net/v3/1077.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "24a05ad51fe3d87828c984b91ca37b60c826756347f9b7fa6112918c04e65686",
+      "local_image": "art/1077.png"
+    },
+    {
+      "day": 1103,
+      "title": "Nighttime Windows",
+      "subject": "Cities & Travel",
+      "archive_date": "2026-08-16",
+      "artists": 70,
+      "placements": 121842,
+      "minted": 60,
+      "palette_hex": [
+        "#111323",
+        "#374566",
+        "#50785d",
+        "#8497b3",
+        "#e8dcd8",
+        "#cfb463",
+        "#b35447",
+        "#692e4b"
+      ],
+      "page": "https://basepaint.xyz/canvas/1103",
+      "image_url": "https://basepaint.net/v3/1103.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "b86b1cad327160786f1f86285883e29b09fe08f75dcc19a376daba7677cf0725",
+      "local_image": "art/1103.png"
+    },
+    {
+      "day": 1119,
+      "title": "Venezia",
+      "subject": "Cities & Travel",
+      "archive_date": "2026-09-01",
+      "artists": 69,
+      "placements": 147999,
+      "minted": 60,
+      "palette_hex": [
+        "#1c1121",
+        "#edece9",
+        "#a13b3b",
+        "#f37f9a",
+        "#ee961a",
+        "#2d5365",
+        "#40a933",
+        "#25a6c5"
+      ],
+      "page": "https://basepaint.xyz/canvas/1119",
+      "image_url": "https://basepaint.net/v3/1119.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "771e278e146a785c0bb9e689bdde049d42a5a1c61b887dd8c7f846b96a0dd6ea",
+      "local_image": "art/1119.png"
+    },
+    {
+      "day": 1121,
+      "title": "Seconds",
+      "subject": "Everyday Life",
+      "archive_date": "2026-09-03",
+      "artists": 71,
+      "placements": 150713,
+      "minted": 62,
+      "palette_hex": [
+        "#72e7a0",
+        "#66cfbd",
+        "#8d9f92",
+        "#795176",
+        "#2d2867",
+        "#040c27"
+      ],
+      "page": "https://basepaint.xyz/canvas/1121",
+      "image_url": "https://basepaint.net/v3/1121.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "31689a064a7138bdcb44729bf81d9087fe4b768fe2d38eb339ca7fc5931baab0",
+      "local_image": "art/1121.png"
+    },
+    {
+      "day": 1145,
+      "title": "Gradients",
+      "subject": "Cities & Travel",
+      "archive_date": "2026-09-27",
+      "artists": 71,
+      "placements": 142210,
+      "minted": 68,
+      "palette_hex": [
+        "#20284e",
+        "#2c4a78",
+        "#3875a1",
+        "#8bcadd",
+        "#ffffff",
+        "#d6e1e9",
+        "#a7bcc9",
+        "#738d9d"
+      ],
+      "page": "https://basepaint.xyz/canvas/1145",
+      "image_url": "https://basepaint.net/v3/1145.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "33fc98b8cdfc582d7aaf789890289bb3cfcff4b00f79ef8ad5f1d6f1d3c3bc90",
+      "local_image": "art/1145.png"
+    },
+    {
+      "day": 1151,
+      "title": "what's in my bag",
+      "subject": "Everyday Life",
+      "archive_date": "2026-10-03",
+      "artists": 71,
+      "placements": 144992,
+      "minted": 56,
+      "palette_hex": [
+        "#e2e4df",
+        "#c5cfc4",
+        "#a8b5ae",
+        "#92929c",
+        "#ffeced",
+        "#fbd4d2",
+        "#f1b4b4",
+        "#cca3a3",
+        "#f1eab6",
+        "#e4dba0",
+        "#cac18a",
+        "#aba47b"
+      ],
+      "page": "https://basepaint.xyz/canvas/1151",
+      "image_url": "https://basepaint.net/v3/1151.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "78f35106b0b424bbb4e5b740fcb4d566f22a320a4307cebffa5c768eec72dc12",
+      "local_image": "art/1151.png"
+    },
+    {
+      "day": 1157,
+      "title": "Welcome to the Hood",
+      "subject": "Cities & Travel",
+      "archive_date": "2026-10-09",
+      "artists": 75,
+      "placements": 154556,
+      "minted": 67,
+      "palette_hex": [
+        "#ccff00",
+        "#000000"
+      ],
+      "page": "https://basepaint.xyz/canvas/1157",
+      "image_url": "https://basepaint.net/v3/1157.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "36cecec4e8752cde5762f84cd92c79f5b989409db26f250d90db4e9de13c598f",
+      "local_image": "art/1157.png"
+    },
+    {
+      "day": 1182,
+      "title": "Basketball",
+      "subject": "Everyday Life",
+      "archive_date": "2026-11-03",
+      "artists": 63,
+      "placements": 135429,
+      "minted": 34,
+      "palette_hex": [
+        "#f0ecea",
+        "#f8bc9a",
+        "#ed6e8c",
+        "#77598a",
+        "#832571",
+        "#471752"
+      ],
+      "page": "https://basepaint.xyz/canvas/1182",
+      "image_url": "https://basepaint.net/v3/1182.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "a1d76c064b9083502e6ac4574234f48ffb5ae183195ecd44286988db17c734b5",
+      "local_image": "art/1182.png"
+    },
+    {
+      "day": 1183,
+      "title": "Relax",
+      "subject": "Everyday Life",
+      "archive_date": "2026-11-04",
+      "artists": 69,
+      "placements": 157770,
+      "minted": 59,
+      "palette_hex": [
+        "#fdfdfd",
+        "#ffe7ac",
+        "#ffc0d1",
+        "#60ddf0",
+        "#f99b9b",
+        "#5891f5"
+      ],
+      "page": "https://basepaint.xyz/canvas/1183",
+      "image_url": "https://basepaint.net/v3/1183.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "b44cbd6bb4efee2883b1289b999b01acc7de0fe22015396f3f316c9dc219c938",
+      "local_image": "art/1183.png"
+    },
+    {
+      "day": 1185,
+      "title": "Ghillie Suit(s?)",
+      "subject": "Everyday Life",
+      "archive_date": "2026-11-06",
+      "artists": 57,
+      "placements": 149617,
+      "minted": 55,
+      "palette_hex": [
+        "#202020",
+        "#303a32",
+        "#40533d",
+        "#604b39",
+        "#5e6745",
+        "#997250",
+        "#777e56",
+        "#8c835f",
+        "#b9a37d",
+        "#aeba89",
+        "#d6c6a2",
+        "#e3eec0"
+      ],
+      "page": "https://basepaint.xyz/canvas/1185",
+      "image_url": "https://basepaint.net/v3/1185.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "53d6de5bab76e91f0b83536f7c77d694216b454bc85f92b6b9381086fe60a6ec",
+      "local_image": "art/1185.png"
+    },
+    {
+      "day": 1196,
+      "title": "Vending Machines",
+      "subject": "Cities & Travel",
+      "archive_date": "2026-11-17",
+      "artists": 67,
+      "placements": 118015,
+      "minted": 38,
+      "palette_hex": [
+        "#3a2b3b",
+        "#2d4a54",
+        "#4c5f9d",
+        "#0c7475",
+        "#4e8058",
+        "#bc4a9b",
+        "#d47c46",
+        "#a68bc8",
+        "#869bd0",
+        "#9cad64",
+        "#eb8d9c",
+        "#ecc867",
+        "#ffd8ba"
+      ],
+      "page": "https://basepaint.xyz/canvas/1196",
+      "image_url": "https://basepaint.net/v3/1196.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "81e0b0baef5558dae1714ad59598c648eb69d157936a186bf593355fbb27baf8",
+      "local_image": "art/1196.png"
+    },
+    {
+      "day": 1206,
+      "title": "Messy Room, Empty Mind",
+      "subject": "Everyday Life",
+      "archive_date": "2026-11-27",
+      "artists": 64,
+      "placements": 126287,
+      "minted": 35,
+      "palette_hex": [
+        "#cebcaa",
+        "#a94e2b",
+        "#2a354c"
+      ],
+      "page": "https://basepaint.xyz/canvas/1206",
+      "image_url": "https://basepaint.net/v3/1206.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "e769671d4f74b0823c1a2d5dc668f0619027a7540781dcb60456c16e16723a36",
+      "local_image": "art/1206.png"
+    }
+  ]
+}
