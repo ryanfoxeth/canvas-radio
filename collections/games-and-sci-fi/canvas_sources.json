@@ -1,0 +1,4071 @@
+{
+  "art_credit": "BasePaint and the contributing artists of each canvas",
+  "art_license": "CC0-1.0",
+  "license_source": "https://basepaint.xyz/about",
+  "metadata_verified_at": "2026-11-27T22:21:28+00:00",
+  "canvases": [
+    {
+      "day": 4,
+      "title": "SimCity",
+      "subject": "Games",
+      "archive_date": "2023-08-13",
+      "artists": 178,
+      "placements": 45224,
+      "minted": 329,
+      "palette_hex": [
+        "#45E2E7",
+        "#2F5CD4",
+        "#FE7842",
+        "#261049"
+      ],
+      "page": "https://basepaint.xyz/canvas/4",
+      "image_url": "https://basepaint.xyz/api/art/image?day=4&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "b7e9d67b497e4e9ecdfd15d64204a36fd4e17dab702dff5c5b655361c8eb67ee",
+      "local_image": "art/4.png"
+    },
+    {
+      "day": 5,
+      "title": "Outer Space",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2023-08-14",
+      "artists": 225,
+      "placements": 49013,
+      "minted": 280,
+      "palette_hex": [
+        "#070B16",
+        "#FDEA73",
+        "#B13F1B",
+        "#20B6D6"
+      ],
+      "page": "https://basepaint.xyz/canvas/5",
+      "image_url": "https://basepaint.xyz/api/art/image?day=5&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "2bd3cde30ee083841d275b3db41d0b7d84893ab619578d5d873a20436477dbf7",
+      "local_image": "art/5.png"
+    },
+    {
+      "day": 6,
+      "title": "Super Mario",
+      "subject": "Games",
+      "archive_date": "2023-08-15",
+      "artists": 210,
+      "placements": 45495,
+      "minted": 343,
+      "palette_hex": [
+        "#BBAED4",
+        "#00A145",
+        "#EC6557",
+        "#F8AE58",
+        "#FEFEFE"
+      ],
+      "page": "https://basepaint.xyz/canvas/6",
+      "image_url": "https://basepaint.xyz/api/art/image?day=6&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "c5370e2361699af0b4a251e6339a1580a7895b15be82f08d54d4e01377fa2ce1",
+      "local_image": "art/6.png"
+    },
+    {
+      "day": 10,
+      "title": "DUNE",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2023-08-19",
+      "artists": 369,
+      "placements": 65140,
+      "minted": 597,
+      "palette_hex": [
+        "#211E20",
+        "#F1985D",
+        "#65605D",
+        "#F8D39A"
+      ],
+      "page": "https://basepaint.xyz/canvas/10",
+      "image_url": "https://basepaint.xyz/api/art/image?day=10&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "4c140236b435b03a50cd2dae65ba98e0a7b643f97b65169b6e315cd31c6eb9d2",
+      "local_image": "art/10.png"
+    },
+    {
+      "day": 13,
+      "title": "Diablo",
+      "subject": "Games",
+      "archive_date": "2023-08-22",
+      "artists": 523,
+      "placements": 90853,
+      "minted": 1538,
+      "palette_hex": [
+        "#742727",
+        "#110A18",
+        "#B42E2A",
+        "#5A4167"
+      ],
+      "page": "https://basepaint.xyz/canvas/13",
+      "image_url": "https://basepaint.xyz/api/art/image?day=13&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "e868b4a089cf2e071d087ccf85e4ee0e8b73f1c6cb900d0686a43077abe06a2f",
+      "local_image": "art/13.png"
+    },
+    {
+      "day": 21,
+      "title": "CyberPunk",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2023-08-30",
+      "artists": 478,
+      "placements": 84105,
+      "minted": 1842,
+      "palette_hex": [
+        "#00338D",
+        "#0470CD",
+        "#6EF4F3",
+        "#FF51CE"
+      ],
+      "page": "https://basepaint.xyz/canvas/21",
+      "image_url": "https://basepaint.xyz/api/art/image?day=21&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "4e3420d0ac8d8be15088d346e7a5384b5f2e8dad2a27994261b2229727ff50a8",
+      "local_image": "art/21.png"
+    },
+    {
+      "day": 25,
+      "title": "Pokemon: Red v Blue",
+      "subject": "Games",
+      "archive_date": "2023-09-03",
+      "artists": 540,
+      "placements": 89467,
+      "minted": 2076,
+      "palette_hex": [
+        "#FDFDFD",
+        "#2B0707",
+        "#FF0000",
+        "#FF8000",
+        "#FFB300",
+        "#070F2B",
+        "#0D3175",
+        "#255ECF",
+        "#75A3FE"
+      ],
+      "page": "https://basepaint.xyz/canvas/25",
+      "image_url": "https://basepaint.xyz/api/art/image?day=25&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "cc4687c0f18e31ad3d58a4824177e60541fde254a7997a2d71975a23215d18a4",
+      "local_image": "art/25.png"
+    },
+    {
+      "day": 28,
+      "title": "Animal Crossing",
+      "subject": "Games",
+      "archive_date": "2023-09-06",
+      "artists": 633,
+      "placements": 98836,
+      "minted": 1165,
+      "palette_hex": [
+        "#20d1fd",
+        "#01c561",
+        "#f2d903",
+        "#fe8244"
+      ],
+      "page": "https://basepaint.xyz/canvas/28",
+      "image_url": "https://basepaint.xyz/api/art/image?day=28&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "cc18b3c9f7221f4a8eb264076aaa26b8ec88e07fd2c3527fe676a2627c21bef3",
+      "local_image": "art/28.png"
+    },
+    {
+      "day": 32,
+      "title": "Maze",
+      "subject": "Games",
+      "archive_date": "2023-09-10",
+      "artists": 629,
+      "placements": 91230,
+      "minted": 951,
+      "palette_hex": [
+        "#2a2136",
+        "#4a6074",
+        "#5faa96",
+        "#b2ed97"
+      ],
+      "page": "https://basepaint.xyz/canvas/32",
+      "image_url": "https://basepaint.xyz/api/art/image?day=32&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "6e71de65be608090e52f7534883ca93dad1f1de2841da327ec52c98b2ba341fd",
+      "local_image": "art/32.png"
+    },
+    {
+      "day": 40,
+      "title": "Runescape",
+      "subject": "Games",
+      "archive_date": "2023-09-18",
+      "artists": 582,
+      "placements": 88038,
+      "minted": 685,
+      "palette_hex": [
+        "#ebd5c2",
+        "#dbb164",
+        "#8da84d",
+        "#ce774d",
+        "#4b7f67",
+        "#503e37"
+      ],
+      "page": "https://basepaint.xyz/canvas/40",
+      "image_url": "https://basepaint.xyz/api/art/image?day=40&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "4985a26a21d22cccde4ed91d362fe3885a3a1cd2978cbbfffa8b445f9a583c9e",
+      "local_image": "art/40.png"
+    },
+    {
+      "day": 42,
+      "title": "Hitchhiker's Guide to the Galaxy",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2023-09-20",
+      "artists": 608,
+      "placements": 98674,
+      "minted": 618,
+      "palette_hex": [
+        "#2c4954",
+        "#126c6e",
+        "#449e78",
+        "#6bede4",
+        "#eaf0ab"
+      ],
+      "page": "https://basepaint.xyz/canvas/42",
+      "image_url": "https://basepaint.xyz/api/art/image?day=42&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "6d2124d9e357af4ad5940271a4321a07c0acb1c640c6ac3ef3dff4a8cdb25877",
+      "local_image": "art/42.png"
+    },
+    {
+      "day": 51,
+      "title": "Final Fantasy",
+      "subject": "Games",
+      "archive_date": "2023-09-29",
+      "artists": 569,
+      "placements": 95202,
+      "minted": 696,
+      "palette_hex": [
+        "#30364b",
+        "#485c84",
+        "#8294d9",
+        "#dac9f5"
+      ],
+      "page": "https://basepaint.xyz/canvas/51",
+      "image_url": "https://basepaint.xyz/api/art/image?day=51&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "8fc70b9c8305c4a7bff5fe20b3c7518043e890279af38dbb9900e269d12b002a",
+      "local_image": "art/51.png"
+    },
+    {
+      "day": 55,
+      "title": "Star Wars",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2023-10-03",
+      "artists": 593,
+      "placements": 109384,
+      "minted": 707,
+      "palette_hex": [
+        "#555566",
+        "#8f9191",
+        "#e6bbc7",
+        "#f2eded",
+        "#c4ecdd"
+      ],
+      "page": "https://basepaint.xyz/canvas/55",
+      "image_url": "https://basepaint.xyz/api/art/image?day=55&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "bf5c130d7658c733f419248763a8dfb1d132eb5142f3c316b3bb5deed5fb2932",
+      "local_image": "art/55.png"
+    },
+    {
+      "day": 67,
+      "title": "Astronomy",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2023-10-15",
+      "artists": 776,
+      "placements": 117273,
+      "minted": 446,
+      "palette_hex": [
+        "#e0d5b4",
+        "#9a878f",
+        "#453349",
+        "#22101a"
+      ],
+      "page": "https://basepaint.xyz/canvas/67",
+      "image_url": "https://basepaint.xyz/api/art/image?day=67&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "cca42536eeb1194d4f51843d99906e8ba087bb7b9df814cd10449643813d7ff9",
+      "local_image": "art/67.png"
+    },
+    {
+      "day": 68,
+      "title": "Atari",
+      "subject": "Games",
+      "archive_date": "2023-10-16",
+      "artists": 784,
+      "placements": 115242,
+      "minted": 465,
+      "palette_hex": [
+        "#ffffff",
+        "#000000",
+        "#64dafb",
+        "#d22df6",
+        "#fdf251"
+      ],
+      "page": "https://basepaint.xyz/canvas/68",
+      "image_url": "https://basepaint.xyz/api/art/image?day=68&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "c777059f7353c127bbb2abca855840354c1adbe138360f8bf1e5c13717a66fe1",
+      "local_image": "art/68.png"
+    },
+    {
+      "day": 74,
+      "title": "Platformer",
+      "subject": "Games",
+      "archive_date": "2023-10-22",
+      "artists": 805,
+      "placements": 115810,
+      "minted": 368,
+      "palette_hex": [
+        "#232c28",
+        "#7da38a"
+      ],
+      "page": "https://basepaint.xyz/canvas/74",
+      "image_url": "https://basepaint.xyz/api/art/image?day=74&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "bfdb3376135f9dc0f7bcfaece947497be002647e387e1a1ca1bf77c357235ea3",
+      "local_image": "art/74.png"
+    },
+    {
+      "day": 75,
+      "title": "Martian Base",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2023-10-23",
+      "artists": 870,
+      "placements": 121070,
+      "minted": 366,
+      "palette_hex": [
+        "#87a6ff",
+        "#1b2f67",
+        "#f6a51c",
+        "#452b00"
+      ],
+      "page": "https://basepaint.xyz/canvas/75",
+      "image_url": "https://basepaint.xyz/api/art/image?day=75&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "1a0df1a49ce041fd5aeedfeba2b68fc2b53966dcf0f11c3c6559933fc714b891",
+      "local_image": "art/75.png"
+    },
+    {
+      "day": 76,
+      "title": "Chess",
+      "subject": "Games",
+      "archive_date": "2023-10-24",
+      "artists": 817,
+      "placements": 119357,
+      "minted": 369,
+      "palette_hex": [
+        "#f3f3f4",
+        "#d8c6b2",
+        "#34312d",
+        "#14110f"
+      ],
+      "page": "https://basepaint.xyz/canvas/76",
+      "image_url": "https://basepaint.xyz/api/art/image?day=76&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "d0cd125dfd3977bc9ef65682249b1455539d5efc488c3310eaa4b4c7ab2ef444",
+      "local_image": "art/76.png"
+    },
+    {
+      "day": 78,
+      "title": "Blitkin Lab Report",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2023-10-26",
+      "artists": 801,
+      "placements": 124323,
+      "minted": 717,
+      "palette_hex": [
+        "#2d3a86",
+        "#275f96",
+        "#18c1e7",
+        "#fb915b",
+        "#e75e18",
+        "#c8083f"
+      ],
+      "page": "https://basepaint.xyz/canvas/78",
+      "image_url": "https://basepaint.xyz/api/art/image?day=78&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "078d74a3f160c2eba8e9406d81e5920af4fcebd15204f34a2dc8146c6b976e5e",
+      "local_image": "art/78.png"
+    },
+    {
+      "day": 82,
+      "title": "Supercollider",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2023-10-30",
+      "artists": 784,
+      "placements": 114856,
+      "minted": 361,
+      "palette_hex": [
+        "#e0b6a5",
+        "#743345",
+        "#e15f5f",
+        "#a7fff9",
+        "#b2f59c"
+      ],
+      "page": "https://basepaint.xyz/canvas/82",
+      "image_url": "https://basepaint.xyz/api/art/image?day=82&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "aee4e8fa76023eea26e5c0f45a86d5adde2457fd5a88ac43a2763f0faa23eba6",
+      "local_image": "art/82.png"
+    },
+    {
+      "day": 87,
+      "title": "Casino",
+      "subject": "Games",
+      "archive_date": "2023-11-04",
+      "artists": 728,
+      "placements": 99860,
+      "minted": 287,
+      "palette_hex": [
+        "#fcd367",
+        "#41d79f",
+        "#2e89b2",
+        "#113b4c",
+        "#e74672"
+      ],
+      "page": "https://basepaint.xyz/canvas/87",
+      "image_url": "https://basepaint.xyz/api/art/image?day=87&scale=1&v=3&format=png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "78693f1ba8bff55f9370d2070684d454ee8c2fcd15e8acddcba59fba4fb9fbbf",
+      "local_image": "art/87.png"
+    },
+    {
+      "day": 106,
+      "title": "Artificial Intelligence",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2023-11-23",
+      "artists": 566,
+      "placements": 86107,
+      "minted": 270,
+      "palette_hex": [
+        "#ddfff7",
+        "#ffd2fc",
+        "#e980fc",
+        "#b96ac9"
+      ],
+      "page": "https://basepaint.xyz/canvas/106",
+      "image_url": "https://basepaint.net/v3/0106.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "d371ebbed1cc969fd956c04e970ac2956b8a1074fbf21f6887f98c3d11ebad0c",
+      "local_image": "art/106.png"
+    },
+    {
+      "day": 108,
+      "title": "Cosmic Romance",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2023-11-25",
+      "artists": 565,
+      "placements": 87647,
+      "minted": 170,
+      "palette_hex": [
+        "#820933",
+        "#d84797",
+        "#d2fdff",
+        "#3abeff",
+        "#26ffe6"
+      ],
+      "page": "https://basepaint.xyz/canvas/108",
+      "image_url": "https://basepaint.net/v3/0108.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "8d8779bae72576000fc2ef982b18ae67bcaba846066ff66bcf181eb6fe4b1410",
+      "local_image": "art/108.png"
+    },
+    {
+      "day": 111,
+      "title": "Arcade",
+      "subject": "Games",
+      "archive_date": "2023-11-28",
+      "artists": 546,
+      "placements": 82460,
+      "minted": 165,
+      "palette_hex": [
+        "#051f39",
+        "#4a2480",
+        "#c53a9d",
+        "#ff8e80"
+      ],
+      "page": "https://basepaint.xyz/canvas/111",
+      "image_url": "https://basepaint.net/v3/0111.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "73e8a699885c3709f9779715dddd3e5b0b17649a5ce3e8ac7e3d2ef85b7c45ee",
+      "local_image": "art/111.png"
+    },
+    {
+      "day": 126,
+      "title": "Cyber Twilight",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2023-12-13",
+      "artists": 617,
+      "placements": 102035,
+      "minted": 1273,
+      "palette_hex": [
+        "#060B1E",
+        "#ec64c0",
+        "#52b48c",
+        "#6ce9bc",
+        "#bdf6df"
+      ],
+      "page": "https://basepaint.xyz/canvas/126",
+      "image_url": "https://basepaint.net/v3/0126.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "17e8e54b8058357a6e2138c592733ece951f4f85cf600dee5898dedcba80e221",
+      "local_image": "art/126.png"
+    },
+    {
+      "day": 130,
+      "title": "Aliens",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2023-12-17",
+      "artists": 617,
+      "placements": 92840,
+      "minted": 405,
+      "palette_hex": [
+        "#4d5359",
+        "#508484",
+        "#79c99e"
+      ],
+      "page": "https://basepaint.xyz/canvas/130",
+      "image_url": "https://basepaint.net/v3/0130.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "12d9f224e4be83d155d75f1fd4e97b48f3ce8188d105a482e9ce001f71b801bd",
+      "local_image": "art/130.png"
+    },
+    {
+      "day": 164,
+      "title": "Moon landing",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2024-01-20",
+      "artists": 452,
+      "placements": 100515,
+      "minted": 264,
+      "palette_hex": [
+        "#253536",
+        "#3d4039",
+        "#88827c",
+        "#daceae"
+      ],
+      "page": "https://basepaint.xyz/canvas/164",
+      "image_url": "https://basepaint.net/v3/0164.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "b4d128dce70f9ceb851905e1e030c403f369da9cc18897eb61386aeacc474150",
+      "local_image": "art/164.png"
+    },
+    {
+      "day": 171,
+      "title": "Pinball",
+      "subject": "Games",
+      "archive_date": "2024-01-27",
+      "artists": 436,
+      "placements": 96158,
+      "minted": 303,
+      "palette_hex": [
+        "#f96048",
+        "#eddf98",
+        "#5cbea0",
+        "#3d5564",
+        "#2b3140"
+      ],
+      "page": "https://basepaint.xyz/canvas/171",
+      "image_url": "https://basepaint.net/v3/0171.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "f89da1b00283c8d329e8840d464e89b4d94b96e4ae11d1ac70455098fbd46d01",
+      "local_image": "art/171.png"
+    },
+    {
+      "day": 188,
+      "title": "Racetrack",
+      "subject": "Games",
+      "archive_date": "2024-02-13",
+      "artists": 453,
+      "placements": 99174,
+      "minted": 311,
+      "palette_hex": [
+        "#583b55",
+        "#6ca5a3",
+        "#e7d9b3",
+        "#e78f49"
+      ],
+      "page": "https://basepaint.xyz/canvas/188",
+      "image_url": "https://basepaint.net/v3/0188.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "4aaa47d86a66860811fb8126ed43c576df7558408b7933ffd7ea70b7985b2111",
+      "local_image": "art/188.png"
+    },
+    {
+      "day": 190,
+      "title": "Vegetable Battle",
+      "subject": "Games",
+      "archive_date": "2024-02-15",
+      "artists": 478,
+      "placements": 105373,
+      "minted": 239,
+      "palette_hex": [
+        "#979a76",
+        "#ea7f5c",
+        "#c14542",
+        "#793553"
+      ],
+      "page": "https://basepaint.xyz/canvas/190",
+      "image_url": "https://basepaint.net/v3/0190.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "c20253f129d4225ae6024a0f1912ba23cfaa02606c739611d6a4b8582508f90c",
+      "local_image": "art/190.png"
+    },
+    {
+      "day": 207,
+      "title": "WARNING: HIGHLY EXPLOSIVE",
+      "subject": "Games",
+      "archive_date": "2024-03-03",
+      "artists": 599,
+      "placements": 112056,
+      "minted": 641,
+      "palette_hex": [
+        "#171928",
+        "#4e1c2f",
+        "#bd342a",
+        "#ed6326",
+        "#f4822b"
+      ],
+      "page": "https://basepaint.xyz/canvas/207",
+      "image_url": "https://basepaint.net/v3/0207.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "f9cdc8ed056fa36ee95622a472a6a8ce1b451125a880868d70047b3aa156848d",
+      "local_image": "art/207.png"
+    },
+    {
+      "day": 209,
+      "title": "Planet Earth",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2024-03-05",
+      "artists": 532,
+      "placements": 114037,
+      "minted": 743,
+      "palette_hex": [
+        "#0f1f26",
+        "#438792",
+        "#b0cb8e",
+        "#f3eed5"
+      ],
+      "page": "https://basepaint.xyz/canvas/209",
+      "image_url": "https://basepaint.net/v3/0209.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "de68ac1060f8bde1874bc32cc0b92184e85f8d905883e5bdfc08ef52ba0ec736",
+      "local_image": "art/209.png"
+    },
+    {
+      "day": 223,
+      "title": "Constellations",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2024-03-19",
+      "artists": 593,
+      "placements": 116340,
+      "minted": 776,
+      "palette_hex": [
+        "#151e2f",
+        "#0e4b95",
+        "#2b7f90",
+        "#CCFFFF",
+        "#84c6eb"
+      ],
+      "page": "https://basepaint.xyz/canvas/223",
+      "image_url": "https://basepaint.net/v3/0223.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "f4329d6203abeb3eeb62eee7d196ef5caf0dd7319e15958063e2b93b03d12c27",
+      "local_image": "art/223.png"
+    },
+    {
+      "day": 244,
+      "title": "Solar Eclipse 2024",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2024-04-09",
+      "artists": 463,
+      "placements": 107052,
+      "minted": 617,
+      "palette_hex": [
+        "#2a2c38",
+        "#11141b",
+        "#494e57",
+        "#ffdda1",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/244",
+      "image_url": "https://basepaint.net/v3/0244.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "4576ce7d88359c9510b608d65d999b3407e912aece9dc746fb9420fe753dcd79",
+      "local_image": "art/244.png"
+    },
+    {
+      "day": 266,
+      "title": "Cyber Jungle",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2024-05-01",
+      "artists": 476,
+      "placements": 104773,
+      "minted": 399,
+      "palette_hex": [
+        "#292a2b",
+        "#423761",
+        "#568a84",
+        "#6db46e",
+        "#fef8e9"
+      ],
+      "page": "https://basepaint.xyz/canvas/266",
+      "image_url": "https://basepaint.net/v3/0266.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "07b036ecdb41b90681e4601e4ba6ed1a86644c748dff8f38a1a79aacb946b710",
+      "local_image": "art/266.png"
+    },
+    {
+      "day": 278,
+      "title": "Futuristic Fashion Show",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2024-05-13",
+      "artists": 468,
+      "placements": 105856,
+      "minted": 346,
+      "palette_hex": [
+        "#292b30",
+        "#613854",
+        "#ab6c84",
+        "#ffc4d1",
+        "#ffe8e1"
+      ],
+      "page": "https://basepaint.xyz/canvas/278",
+      "image_url": "https://basepaint.net/v3/0278.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "af6b2c741fdc6dcc5139b37c1fc5b846016d89662b5d5b93c30e9d664422b958",
+      "local_image": "art/278.png"
+    },
+    {
+      "day": 279,
+      "title": "Laser Tag",
+      "subject": "Games",
+      "archive_date": "2024-05-14",
+      "artists": 449,
+      "placements": 103832,
+      "minted": 399,
+      "palette_hex": [
+        "#000000",
+        "#5f4886",
+        "#8767bd",
+        "#70b9fb",
+        "#fe0094"
+      ],
+      "page": "https://basepaint.xyz/canvas/279",
+      "image_url": "https://basepaint.net/v3/0279.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "55f69a20c0e0354c3cb40a0e9383ae5fa8956789c5e3d85026c31b39df1d464e",
+      "local_image": "art/279.png"
+    },
+    {
+      "day": 281,
+      "title": "Robot Factory",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2024-05-16",
+      "artists": 423,
+      "placements": 102518,
+      "minted": 415,
+      "palette_hex": [
+        "#211e20",
+        "#555568",
+        "#a0a08b",
+        "#e9efec"
+      ],
+      "page": "https://basepaint.xyz/canvas/281",
+      "image_url": "https://basepaint.net/v3/0281.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "3b15dd3a5219dd51418fe897f3c6067a3d365bbd0d1c51a169443beb7ba576ab",
+      "local_image": "art/281.png"
+    },
+    {
+      "day": 285,
+      "title": "Post-Apocalyptic Death Race",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2024-05-20",
+      "artists": 426,
+      "placements": 102390,
+      "minted": 325,
+      "palette_hex": [
+        "#ba5258",
+        "#9e4e58",
+        "#744758",
+        "#563d4e",
+        "#493443",
+        "#261c22"
+      ],
+      "page": "https://basepaint.xyz/canvas/285",
+      "image_url": "https://basepaint.net/v3/0285.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "1607f142e2f26dee8484099f366b2f7a17d001204635475039ec3704d7fe6cb2",
+      "local_image": "art/285.png"
+    },
+    {
+      "day": 289,
+      "title": "Solar Storm",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2024-05-24",
+      "artists": 423,
+      "placements": 106859,
+      "minted": 303,
+      "palette_hex": [
+        "#66092a",
+        "#7d2f1c",
+        "#d9621a",
+        "#e18025"
+      ],
+      "page": "https://basepaint.xyz/canvas/289",
+      "image_url": "https://basepaint.net/v3/0289.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "dc769f9c21072a006bbdf7d4dda256ee907b16c409186be69c79b0e2b3ae3766",
+      "local_image": "art/289.png"
+    },
+    {
+      "day": 293,
+      "title": "Sci-Fi",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2024-05-28",
+      "artists": 409,
+      "placements": 103595,
+      "minted": 351,
+      "palette_hex": [
+        "#05213c",
+        "#115d6e",
+        "#57894c",
+        "#b3be46",
+        "#fdf352"
+      ],
+      "page": "https://basepaint.xyz/canvas/293",
+      "image_url": "https://basepaint.net/v3/0293.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "0e1200d083801405d5aae3adc880b41544aa3148c9313e1dfb62925bd6348ffa",
+      "local_image": "art/293.png"
+    },
+    {
+      "day": 302,
+      "title": "Speedtracer Raceway",
+      "subject": "Games",
+      "archive_date": "2024-06-06",
+      "artists": 418,
+      "placements": 102200,
+      "minted": 332,
+      "palette_hex": [
+        "#0e0621",
+        "#59506c",
+        "#e6bc2a",
+        "#6e4800",
+        "#d8f6fe",
+        "#f1ffb6",
+        "#cbf51c",
+        "#038431"
+      ],
+      "page": "https://basepaint.xyz/canvas/302",
+      "image_url": "https://basepaint.net/v3/0302.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "d19cab8c2bc6f65aa27e814ed7865cbcc88f8d2ced77edee091f0785c8c09487",
+      "local_image": "art/302.png"
+    },
+    {
+      "day": 304,
+      "title": "Cryogenic Chamber",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2024-06-08",
+      "artists": 395,
+      "placements": 94366,
+      "minted": 318,
+      "palette_hex": [
+        "#07273e",
+        "#355fb7",
+        "#7999e1",
+        "#deddd7",
+        "#f0f4e7"
+      ],
+      "page": "https://basepaint.xyz/canvas/304",
+      "image_url": "https://basepaint.net/v3/0304.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "0682d0dc65cbda1334d616c16f57b94fddc38dacbce8de3a08d2f4ad1f24805b",
+      "local_image": "art/304.png"
+    },
+    {
+      "day": 321,
+      "title": "CHOOSE YOUR FIGHTER",
+      "subject": "Games",
+      "archive_date": "2024-06-25",
+      "artists": 379,
+      "placements": 102419,
+      "minted": 241,
+      "palette_hex": [
+        "#f28069",
+        "#e3d9ba",
+        "#75b392",
+        "#46503f",
+        "#3c191a"
+      ],
+      "page": "https://basepaint.xyz/canvas/321",
+      "image_url": "https://basepaint.net/v3/0321.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "241b7bbc8c00238717e5609ca36a78003a96e89a0179029d2586aa9ab13bf1fc",
+      "local_image": "art/321.png"
+    },
+    {
+      "day": 346,
+      "title": "Inside Jupiter's Great Red Spot",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2024-07-20",
+      "artists": 277,
+      "placements": 83030,
+      "minted": 211,
+      "palette_hex": [
+        "#fffdf0",
+        "#ffe17d",
+        "#ffae4a",
+        "#f76a23",
+        "#a33729"
+      ],
+      "page": "https://basepaint.xyz/canvas/346",
+      "image_url": "https://basepaint.net/v3/0346.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "6e4769f1097d98b2f191cd0e7ce4bb40cd5b1fd1a425227eabef638a5e1a1143",
+      "local_image": "art/346.png"
+    },
+    {
+      "day": 357,
+      "title": "Asteroid Day",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2024-07-31",
+      "artists": 307,
+      "placements": 87649,
+      "minted": 196,
+      "palette_hex": [
+        "#c0c188",
+        "#a09878",
+        "#526143",
+        "#272910",
+        "#823f3a",
+        "#432015",
+        "#1c1009"
+      ],
+      "page": "https://basepaint.xyz/canvas/357",
+      "image_url": "https://basepaint.net/v3/0357.png",
+      "dimensions": [
+        144,
+        144
+      ],
+      "source_sha256": "b89e00e7b4f3e3194679f6537dd71572e5a8680c6b5287b4cd322d0b4698aa48",
+      "local_image": "art/357.png"
+    },
+    {
+      "day": 370,
+      "title": "BasePaint Overworld Map",
+      "subject": "Games",
+      "archive_date": "2024-08-13",
+      "artists": 326,
+      "placements": 121472,
+      "minted": 226,
+      "palette_hex": [
+        "#203c56",
+        "#d08159",
+        "#ffaa5e",
+        "#ffd4a3",
+        "#ffecd6"
+      ],
+      "page": "https://basepaint.xyz/canvas/370",
+      "image_url": "https://basepaint.net/v3/0370.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "5363f98d8a1cc0605532d853db45b99c3ad28b070623ca2dd77381caa69927fb",
+      "local_image": "art/370.png"
+    },
+    {
+      "day": 376,
+      "title": "Control Panel",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2024-08-19",
+      "artists": 241,
+      "placements": 124081,
+      "minted": 286,
+      "palette_hex": [
+        "#63eb47",
+        "#e0f76e",
+        "#298fa3",
+        "#283576",
+        "#331f47",
+        "#e6b045",
+        "#d92640"
+      ],
+      "page": "https://basepaint.xyz/canvas/376",
+      "image_url": "https://basepaint.net/v3/0376.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "c955cb6ca3e3360e6d5c738354c208ff4853f7b7e8bcd2375069f419c69495bb",
+      "local_image": "art/376.png"
+    },
+    {
+      "day": 378,
+      "title": "Astronauts' Moon Walk",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2024-08-21",
+      "artists": 241,
+      "placements": 129487,
+      "minted": 261,
+      "palette_hex": [
+        "#e1d8d4",
+        "#878c9d",
+        "#45568d",
+        "#12121b"
+      ],
+      "page": "https://basepaint.xyz/canvas/378",
+      "image_url": "https://basepaint.net/v3/0378.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "a0e9c1d0e9871f41fa4da24f20e73e67514f7e976df4b79e75e65d90f01ce2a2",
+      "local_image": "art/378.png"
+    },
+    {
+      "day": 380,
+      "title": "Platformer HD",
+      "subject": "Games",
+      "archive_date": "2024-08-23",
+      "artists": 230,
+      "placements": 121176,
+      "minted": 322,
+      "palette_hex": [
+        "#9ba14a",
+        "#5b7943",
+        "#39594a",
+        "#233830"
+      ],
+      "page": "https://basepaint.xyz/canvas/380",
+      "image_url": "https://basepaint.net/v3/0380.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "2432d974b63483841e10ecdf9697dc59379bd42f4ceba01e81c406fe8c216b76",
+      "local_image": "art/380.png"
+    },
+    {
+      "day": 392,
+      "title": "Dystopia Mecha",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2024-09-04",
+      "artists": 235,
+      "placements": 118890,
+      "minted": 228,
+      "palette_hex": [
+        "#0d2b45",
+        "#203c56",
+        "#544e68",
+        "#8d697a",
+        "#a0848c",
+        "#030a10"
+      ],
+      "page": "https://basepaint.xyz/canvas/392",
+      "image_url": "https://basepaint.net/v3/0392.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "e2bb064657ecfcefae45f057abaf5f9dd1187ca6776a1e16943ef34fa21dfb8d",
+      "local_image": "art/392.png"
+    },
+    {
+      "day": 405,
+      "title": "Brain surgery",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2024-09-17",
+      "artists": 215,
+      "placements": 113635,
+      "minted": 251,
+      "palette_hex": [
+        "#151244",
+        "#60117f",
+        "#922a95",
+        "#be7dbc",
+        "#350828"
+      ],
+      "page": "https://basepaint.xyz/canvas/405",
+      "image_url": "https://basepaint.net/v3/0405.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "dc77fd7a88f8ad1e37613ff96a54da9244c4c277dbd0ad486ca07f130a9ab26a",
+      "local_image": "art/405.png"
+    },
+    {
+      "day": 412,
+      "title": "The Wasteland",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2024-09-24",
+      "artists": 227,
+      "placements": 135469,
+      "minted": 222,
+      "palette_hex": [
+        "#eff9d6",
+        "#ba5044",
+        "#7a1c4b",
+        "#1b0326"
+      ],
+      "page": "https://basepaint.xyz/canvas/412",
+      "image_url": "https://basepaint.net/v3/0412.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "0f1bc22cc0e82fefc8168924fc5b881d34dafb785f25d327fe648433b46879df",
+      "local_image": "art/412.png"
+    },
+    {
+      "day": 413,
+      "title": "Space Race",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2024-09-25",
+      "artists": 263,
+      "placements": 142809,
+      "minted": 245,
+      "palette_hex": [
+        "#ffffff",
+        "#f42e1f",
+        "#2f256b",
+        "#060608"
+      ],
+      "page": "https://basepaint.xyz/canvas/413",
+      "image_url": "https://basepaint.net/v3/0413.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "731812bf3510ff1626429fa42de3da1c8db19bda6aa39abfbd5a4134df14855d",
+      "local_image": "art/413.png"
+    },
+    {
+      "day": 414,
+      "title": "Blueprints",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2024-09-26",
+      "artists": 241,
+      "placements": 129075,
+      "minted": 232,
+      "palette_hex": [
+        "#08001f",
+        "#444d84",
+        "#b2d5d1"
+      ],
+      "page": "https://basepaint.xyz/canvas/414",
+      "image_url": "https://basepaint.net/v3/0414.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "ac5156fac562242627b3e0a0a1dfc8051001b05e90f5f4adbcb918f5cd4ed781",
+      "local_image": "art/414.png"
+    },
+    {
+      "day": 415,
+      "title": "PAINTCRAFT",
+      "subject": "Games",
+      "archive_date": "2024-09-27",
+      "artists": 244,
+      "placements": 128295,
+      "minted": 232,
+      "palette_hex": [
+        "#d6be9c",
+        "#bc706b",
+        "#724f5f",
+        "#9cd6bb",
+        "#6bb7bc",
+        "#4f5d72",
+        "#393336"
+      ],
+      "page": "https://basepaint.xyz/canvas/415",
+      "image_url": "https://basepaint.net/v3/0415.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "cbb4295421cb406670b343556f9e90c5d9111c58b92b6cc32341aa1e69786c53",
+      "local_image": "art/415.png"
+    },
+    {
+      "day": 416,
+      "title": "Roswell: Area 51",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2024-09-28",
+      "artists": 236,
+      "placements": 129192,
+      "minted": 242,
+      "palette_hex": [
+        "#d7d895",
+        "#76bc6b",
+        "#476b60",
+        "#072e30",
+        "#0D2022",
+        "#816bbc",
+        "#47476b"
+      ],
+      "page": "https://basepaint.xyz/canvas/416",
+      "image_url": "https://basepaint.net/v3/0416.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "d020db8a6909a48a5fd7c57bc2bd6f9b96687d1a65ddd55388626f88df694eec",
+      "local_image": "art/416.png"
+    },
+    {
+      "day": 427,
+      "title": "Toxic Dump ☢️",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2024-10-09",
+      "artists": 223,
+      "placements": 125441,
+      "minted": 228,
+      "palette_hex": [
+        "#332c50",
+        "#46878f",
+        "#94e344",
+        "#e2f3e4"
+      ],
+      "page": "https://basepaint.xyz/canvas/427",
+      "image_url": "https://basepaint.net/v3/0427.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "326f30279cda79a40f08d0ac25b3cc01d09568cb83f27e5020c420060c551d90",
+      "local_image": "art/427.png"
+    },
+    {
+      "day": 430,
+      "title": "Retro Futurism",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2024-10-12",
+      "artists": 212,
+      "placements": 113995,
+      "minted": 233,
+      "palette_hex": [
+        "#073467",
+        "#ea6d6d",
+        "#ffbc36"
+      ],
+      "page": "https://basepaint.xyz/canvas/430",
+      "image_url": "https://basepaint.net/v3/0430.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "913d6648b1e32255ca2d4ee3287a01b9cb9e9bd8037767949b1934216fa199fe",
+      "local_image": "art/430.png"
+    },
+    {
+      "day": 441,
+      "title": "Bionic chicken battle",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2024-10-23",
+      "artists": 240,
+      "placements": 120079,
+      "minted": 215,
+      "palette_hex": [
+        "#e4600f",
+        "#ff7e2e",
+        "#ffc172",
+        "#e5a621",
+        "#ffd757",
+        "#4f5c62",
+        "#7b898f",
+        "#aab9bf"
+      ],
+      "page": "https://basepaint.xyz/canvas/441",
+      "image_url": "https://basepaint.net/v3/0441.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "f59a5c81b67f47589a8a8a4c42316dbf8c9c22a062befbd011ed0ee7f9984e7c",
+      "local_image": "art/441.png"
+    },
+    {
+      "day": 444,
+      "title": "Mini Golf!",
+      "subject": "Games",
+      "archive_date": "2024-10-26",
+      "artists": 202,
+      "placements": 113427,
+      "minted": 215,
+      "palette_hex": [
+        "#1e9b93",
+        "#006c65",
+        "#6be16c",
+        "#faa86b",
+        "#fe0a4e",
+        "#c30027",
+        "#8a0000"
+      ],
+      "page": "https://basepaint.xyz/canvas/444",
+      "image_url": "https://basepaint.net/v3/0444.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "c91d92cfba6bc5a64804dcf530ad3f5fa0db38804656596b41ee26f6dfb019b2",
+      "local_image": "art/444.png"
+    },
+    {
+      "day": 446,
+      "title": "Hawking's Time Traveller Party",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2024-10-28",
+      "artists": 220,
+      "placements": 119913,
+      "minted": 213,
+      "palette_hex": [
+        "#87c7c3",
+        "#579693",
+        "#f4b588",
+        "#f48a6b",
+        "#ef5a48"
+      ],
+      "page": "https://basepaint.xyz/canvas/446",
+      "image_url": "https://basepaint.net/v3/0446.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "39f7a43d924fba0da56e740b807cefe30fc6f11ed9e0f457e1f90d069fc78a11",
+      "local_image": "art/446.png"
+    },
+    {
+      "day": 464,
+      "title": "Zero Gravity Taco Party",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2024-11-15",
+      "artists": 180,
+      "placements": 125508,
+      "minted": 201,
+      "palette_hex": [
+        "#282d3c",
+        "#5b5d70",
+        "#74838c",
+        "#ffc4b8",
+        "#f69197"
+      ],
+      "page": "https://basepaint.xyz/canvas/464",
+      "image_url": "https://basepaint.net/v3/0464.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "63b16840df635187e7b57856b80666a3b58d85a2794c791a139bda22cf4b41ca",
+      "local_image": "art/464.png"
+    },
+    {
+      "day": 466,
+      "title": "Circuit Board",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2024-11-17",
+      "artists": 179,
+      "placements": 133204,
+      "minted": 203,
+      "palette_hex": [
+        "#1b5158",
+        "#4c707a",
+        "#8e9d6c",
+        "#d0b96c",
+        "#f4f4e1",
+        "#687f5e"
+      ],
+      "page": "https://basepaint.xyz/canvas/466",
+      "image_url": "https://basepaint.net/v3/0466.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "83b972adafe4c9bd6874acbf5871f8055fcaa9d067ceb9128432f2d5468a6e16",
+      "local_image": "art/466.png"
+    },
+    {
+      "day": 471,
+      "title": "BasePaint Arcade",
+      "subject": "Games",
+      "archive_date": "2024-11-22",
+      "artists": 173,
+      "placements": 128944,
+      "minted": 190,
+      "palette_hex": [
+        "#000000",
+        "#222224",
+        "#241f94",
+        "#8731ae",
+        "#68c1ca",
+        "#ccd250",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/471",
+      "image_url": "https://basepaint.net/v3/0471.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "10e58cdd70e057a77ca7b93ab03fe602ad4d57153d834c6c56a82d86a91a8555",
+      "local_image": "art/471.png"
+    },
+    {
+      "day": 498,
+      "title": "Drones Over New Jersey",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2024-12-19",
+      "artists": 157,
+      "placements": 135510,
+      "minted": 168,
+      "palette_hex": [
+        "#131b50",
+        "#42427d",
+        "#706dad",
+        "#a09bdf",
+        "#6ed678",
+        "#a2ffa8",
+        "#d6ffda"
+      ],
+      "page": "https://basepaint.xyz/canvas/498",
+      "image_url": "https://basepaint.net/v3/0498.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "826714e9712c7da0d9f71368fbeb91254c8fdfa2eebfc23c626167995052c161",
+      "local_image": "art/498.png"
+    },
+    {
+      "day": 508,
+      "title": "BasePaint: The Board Game",
+      "subject": "Games",
+      "archive_date": "2024-12-29",
+      "artists": 172,
+      "placements": 125847,
+      "minted": 154,
+      "palette_hex": [
+        "#595448",
+        "#302b21",
+        "#729781",
+        "#7dc7a8",
+        "#aefada",
+        "#e1ffff",
+        "#e9e1a6",
+        "#ed964c",
+        "#b6681e",
+        "#813c00"
+      ],
+      "page": "https://basepaint.xyz/canvas/508",
+      "image_url": "https://basepaint.net/v3/0508.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "8bbce3819637a6a7fdcb1066f925e1d9b3d998c84e3edd65e06bdf7c13ba343c",
+      "local_image": "art/508.png"
+    },
+    {
+      "day": 533,
+      "title": "NPCs",
+      "subject": "Games",
+      "archive_date": "2025-01-23",
+      "artists": 149,
+      "placements": 145931,
+      "minted": 131,
+      "palette_hex": [
+        "#25272a",
+        "#4d4f52",
+        "#797b7e",
+        "#a8aaad",
+        "#dc8538",
+        "#ffb566",
+        "#ffe796",
+        "#ffffc7"
+      ],
+      "page": "https://basepaint.xyz/canvas/533",
+      "image_url": "https://basepaint.net/v3/0533.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "040d09339be28ddf591a29707889d19ba6cd910151e9eb30a3763dd0c6c2116c",
+      "local_image": "art/533.png"
+    },
+    {
+      "day": 539,
+      "title": "DeepSeek",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2025-01-29",
+      "artists": 149,
+      "placements": 136944,
+      "minted": 187,
+      "palette_hex": [
+        "#132397",
+        "#1f36cb",
+        "#2b59ff",
+        "#407aff",
+        "#77b2ff",
+        "#96d0ff",
+        "#c0efff",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/539",
+      "image_url": "https://basepaint.net/v3/0539.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "1914f1b845a3cc612c0fd33ac89ead1ecb3a8cd64c8a21d338cb736ea5295299",
+      "local_image": "art/539.png"
+    },
+    {
+      "day": 541,
+      "title": "Alien Autopsy",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2025-01-31",
+      "artists": 144,
+      "placements": 126254,
+      "minted": 132,
+      "palette_hex": [
+        "#435d87",
+        "#5786a5",
+        "#6fafc1",
+        "#96e5e9",
+        "#bbf0f2",
+        "#edfef1"
+      ],
+      "page": "https://basepaint.xyz/canvas/541",
+      "image_url": "https://basepaint.net/v3/0541.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "30d95c37592ec09ae4eace680f0ac74a8f8061d0962c7c597541e0552bfea2d2",
+      "local_image": "art/541.png"
+    },
+    {
+      "day": 543,
+      "title": "Pinball",
+      "subject": "Games",
+      "archive_date": "2025-02-02",
+      "artists": 143,
+      "placements": 131574,
+      "minted": 133,
+      "palette_hex": [
+        "#301e2e",
+        "#5b6357",
+        "#9e9e3b",
+        "#dec37c",
+        "#fff6ac",
+        "#ffffde"
+      ],
+      "page": "https://basepaint.xyz/canvas/543",
+      "image_url": "https://basepaint.net/v3/0543.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "4bdb5b3b2085036697edfb61a40a48e7adf6d2a1fecf67e6b5b236b3a3efc4b1",
+      "local_image": "art/543.png"
+    },
+    {
+      "day": 556,
+      "title": "Gold Mining",
+      "subject": "Games",
+      "archive_date": "2025-02-15",
+      "artists": 138,
+      "placements": 127073,
+      "minted": 115,
+      "palette_hex": [
+        "#eceab4",
+        "#d8bc67",
+        "#806844",
+        "#453b31",
+        "#252325"
+      ],
+      "page": "https://basepaint.xyz/canvas/556",
+      "image_url": "https://basepaint.net/v3/0556.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "5a39a1dd645f5c9ba5834052a216757c26e2bb6af4ae1529dbdc8e1f97a58110",
+      "local_image": "art/556.png"
+    },
+    {
+      "day": 557,
+      "title": "Holograms",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2025-02-16",
+      "artists": 143,
+      "placements": 115208,
+      "minted": 124,
+      "palette_hex": [
+        "#1a334d",
+        "#cbffff",
+        "#29a181",
+        "#007155",
+        "#ec5813",
+        "#ff8a45",
+        "#81374a",
+        "#b36475",
+        "#63d3b0"
+      ],
+      "page": "https://basepaint.xyz/canvas/557",
+      "image_url": "https://basepaint.net/v3/0557.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "68aec73c43934667a1f3c6d89f6ac549b4de3ec100824627b93467f4d86c5798",
+      "local_image": "art/557.png"
+    },
+    {
+      "day": 565,
+      "title": "Evolution",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2025-02-24",
+      "artists": 116,
+      "placements": 106646,
+      "minted": 109,
+      "palette_hex": [
+        "#201533",
+        "#ffffff",
+        "#fcf660",
+        "#b2d942",
+        "#52c33f",
+        "#166e7a",
+        "#254d70",
+        "#252446"
+      ],
+      "page": "https://basepaint.xyz/canvas/565",
+      "image_url": "https://basepaint.net/v3/0565.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "ed3cad668f284342c2fbee88a099ca7c706c10a14cc202ed310e05dd9a5e3fb0",
+      "local_image": "art/565.png"
+    },
+    {
+      "day": 577,
+      "title": "Chess match",
+      "subject": "Games",
+      "archive_date": "2025-03-08",
+      "artists": 117,
+      "placements": 119642,
+      "minted": 146,
+      "palette_hex": [
+        "#2b3634",
+        "#474848",
+        "#6e5f52",
+        "#a2856c",
+        "#a0a294",
+        "#dcb9a0",
+        "#f3dbc6",
+        "#fffefe"
+      ],
+      "page": "https://basepaint.xyz/canvas/577",
+      "image_url": "https://basepaint.net/v3/0577.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "ad420b7e0acd72967379ae5b467a033163b0ead8c3e1b1ba842f609b34e69d00",
+      "local_image": "art/577.png"
+    },
+    {
+      "day": 580,
+      "title": "Not Enough Mana",
+      "subject": "Games",
+      "archive_date": "2025-03-11",
+      "artists": 112,
+      "placements": 128295,
+      "minted": 121,
+      "palette_hex": [
+        "#253657",
+        "#6f4367",
+        "#e76d8a",
+        "#f5a1a1",
+        "#f8e9e5",
+        "#a69aca"
+      ],
+      "page": "https://basepaint.xyz/canvas/580",
+      "image_url": "https://basepaint.net/v3/0580.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "1381162bffbdcc9e9c1ecebc3f16480accc41ac80875808e9fc29c4068664ef7",
+      "local_image": "art/580.png"
+    },
+    {
+      "day": 584,
+      "title": "Blood Moon Total Lunar Eclipse",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2025-03-15",
+      "artists": 115,
+      "placements": 132385,
+      "minted": 171,
+      "palette_hex": [
+        "#000000",
+        "#530902",
+        "#862905",
+        "#b5541c",
+        "#e7915e",
+        "#fcd7bf"
+      ],
+      "page": "https://basepaint.xyz/canvas/584",
+      "image_url": "https://basepaint.net/v3/0584.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "14ad8e395da006a35f38afb8af69046ed774d5fb6ef551109021501c78dd9193",
+      "local_image": "art/584.png"
+    },
+    {
+      "day": 588,
+      "title": "The Completor",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2025-03-19",
+      "artists": 118,
+      "placements": 128430,
+      "minted": 248,
+      "palette_hex": [
+        "#000000",
+        "#0239bb",
+        "#2163ff",
+        "#309aff",
+        "#00cae9",
+        "#00ffa0",
+        "#c1ffe8",
+        "#ffffff",
+        "#005032"
+      ],
+      "page": "https://basepaint.xyz/canvas/588",
+      "image_url": "https://basepaint.net/v3/0588.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "ea70c0920b5d6bf02ddac287475ac5a88c866e7d0c227904379377af9dcdc886",
+      "local_image": "art/588.png"
+    },
+    {
+      "day": 589,
+      "title": "The Penguin Empire Strikes Back",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2025-03-20",
+      "artists": 119,
+      "placements": 150693,
+      "minted": 202,
+      "palette_hex": [
+        "#484c57",
+        "#877182",
+        "#9e9c9e",
+        "#eb8d95",
+        "#f5beae",
+        "#ffeaba",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/589",
+      "image_url": "https://basepaint.net/v3/0589.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "dcb35912a650d8845e7d3c5b6e17d3f96ec2274807bfa6aaf949fa0d26c50e7b",
+      "local_image": "art/589.png"
+    },
+    {
+      "day": 599,
+      "title": "Platformer: Underwater Level",
+      "subject": "Games",
+      "archive_date": "2025-03-30",
+      "artists": 106,
+      "placements": 128403,
+      "minted": 150,
+      "palette_hex": [
+        "#0a7e8b",
+        "#093a54",
+        "#2f2041",
+        "#c8024f",
+        "#ff585f",
+        "#fce4a8",
+        "#bed7e9"
+      ],
+      "page": "https://basepaint.xyz/canvas/599",
+      "image_url": "https://basepaint.net/v3/0599.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "123de8ebfec6edcf86f89d5cc29dfd1fc1caec6e05c274e6c81fb0a4c21076f6",
+      "local_image": "art/599.png"
+    },
+    {
+      "day": 602,
+      "title": "Free for All",
+      "subject": "Games",
+      "archive_date": "2025-04-02",
+      "artists": 101,
+      "placements": 129041,
+      "minted": 166,
+      "palette_hex": [
+        "#372f3a",
+        "#464459",
+        "#545e72",
+        "#5d7680",
+        "#6a9395",
+        "#8eb29a",
+        "#b3c6b4",
+        "#d3d8d9"
+      ],
+      "page": "https://basepaint.xyz/canvas/602",
+      "image_url": "https://basepaint.net/v3/0602.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "f23080b2aeaf59f547cff1c9bfc87ae44e175b70d5daddef9775c1535509d7cf",
+      "local_image": "art/602.png"
+    },
+    {
+      "day": 617,
+      "title": "Playing Cards",
+      "subject": "Games",
+      "archive_date": "2025-04-17",
+      "artists": 103,
+      "placements": 127466,
+      "minted": 163,
+      "palette_hex": [
+        "#ffffff",
+        "#aaaaaa",
+        "#555555",
+        "#000000",
+        "#ff9900",
+        "#cf6300",
+        "#d0260f",
+        "#b0349b",
+        "#7554c3",
+        "#3f7af5",
+        "#0ea5ff"
+      ],
+      "page": "https://basepaint.xyz/canvas/617",
+      "image_url": "https://basepaint.net/v3/0617.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "edbdcf5b1b9b2912ce924fcb8ccc11a4cac178f57a037f6f215297a15d06a366",
+      "local_image": "art/617.png"
+    },
+    {
+      "day": 628,
+      "title": "Fruit and Berry HD Platformer",
+      "subject": "Games",
+      "archive_date": "2025-04-28",
+      "artists": 105,
+      "placements": 124742,
+      "minted": 145,
+      "palette_hex": [
+        "#f7ffae",
+        "#ffb3cb",
+        "#c6a6e2",
+        "#74569b",
+        "#96fbc7"
+      ],
+      "page": "https://basepaint.xyz/canvas/628",
+      "image_url": "https://basepaint.net/v3/0628.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "3aa3a9791e5abd21f7c03997dae8a04653938a2334e296845b324b193a819637",
+      "local_image": "art/628.png"
+    },
+    {
+      "day": 640,
+      "title": "Cyberpunk City",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2025-05-10",
+      "artists": 96,
+      "placements": 135826,
+      "minted": 156,
+      "palette_hex": [
+        "#74d7e9",
+        "#4792eb",
+        "#2c2fa3",
+        "#2b0b76",
+        "#b343d1",
+        "#7d37d4"
+      ],
+      "page": "https://basepaint.xyz/canvas/640",
+      "image_url": "https://basepaint.net/v3/0640.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "a3e1dbef9b8ee3a65a45c7f49b118509dfe5d1e01aca998f36e38276b803ba1b",
+      "local_image": "art/640.png"
+    },
+    {
+      "day": 641,
+      "title": "1-Bit Character Sprite Sheet",
+      "subject": "Games",
+      "archive_date": "2025-05-11",
+      "artists": 98,
+      "placements": 124820,
+      "minted": 140,
+      "palette_hex": [
+        "#000000",
+        "#bada55"
+      ],
+      "page": "https://basepaint.xyz/canvas/641",
+      "image_url": "https://basepaint.net/v3/0641.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "4d2897cccf0a9b8b7c33139d7aeff4a420974c2ad7759b1a5273cdcf56b82186",
+      "local_image": "art/641.png"
+    },
+    {
+      "day": 653,
+      "title": "The Circulatory System",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2025-05-23",
+      "artists": 103,
+      "placements": 125941,
+      "minted": 136,
+      "palette_hex": [
+        "#221228",
+        "#652654",
+        "#9e3455",
+        "#e56349",
+        "#35377c",
+        "#3d65a1",
+        "#60a4b5",
+        "#86dec3"
+      ],
+      "page": "https://basepaint.xyz/canvas/653",
+      "image_url": "https://basepaint.net/v3/0653.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "42ec281e1fce1b4f3d25020e533ed16a2f9af9863bf08ea9c40c37aaa3f4086b",
+      "local_image": "art/653.png"
+    },
+    {
+      "day": 657,
+      "title": "Hidden Waters",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2025-05-27",
+      "artists": 107,
+      "placements": 133085,
+      "minted": 133,
+      "palette_hex": [
+        "#f5a8ca",
+        "#e7c8e7",
+        "#eaf3fc",
+        "#83d2bb",
+        "#162eb4",
+        "#112886",
+        "#0a1624"
+      ],
+      "page": "https://basepaint.xyz/canvas/657",
+      "image_url": "https://basepaint.net/v3/0657.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "0e580d4b1fcdfdcc464370f003caeee5f3fb125714ab4868940099b930d1cdf7",
+      "local_image": "art/657.png"
+    },
+    {
+      "day": 660,
+      "title": "Andromeda´s Daydream",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2025-05-30",
+      "artists": 100,
+      "placements": 143918,
+      "minted": 126,
+      "palette_hex": [
+        "#323348",
+        "#3f4873",
+        "#4c5797",
+        "#616fae",
+        "#757ab2",
+        "#9288bd",
+        "#a097c4",
+        "#d9b7d8",
+        "#fdc5c6",
+        "#fee7d5",
+        "#fdfdff"
+      ],
+      "page": "https://basepaint.xyz/canvas/660",
+      "image_url": "https://basepaint.net/v3/0660.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "b6bf8d15f06a5e3c7f8e1c6eee9b13d38a9c2a57b42c5ed31996d7ca328bcbbe",
+      "local_image": "art/660.png"
+    },
+    {
+      "day": 665,
+      "title": "Ancient Interface",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2025-06-04",
+      "artists": 109,
+      "placements": 146563,
+      "minted": 930,
+      "palette_hex": [
+        "#000000",
+        "#6d2424",
+        "#b62424",
+        "#db6d24",
+        "#ff9224",
+        "#ffdb92",
+        "#ffffb6",
+        "#6d4949",
+        "#926d6d",
+        "#b69292",
+        "#dbb6b6"
+      ],
+      "page": "https://basepaint.xyz/canvas/665",
+      "image_url": "https://basepaint.net/v3/0665.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "7593b5afa883831116218b7a3b7910b095533a10271d1571c686a1bac9899b84",
+      "local_image": "art/665.png"
+    },
+    {
+      "day": 669,
+      "title": "Our Wicked Sweet Star Cruiser",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2025-06-08",
+      "artists": 95,
+      "placements": 128546,
+      "minted": 159,
+      "palette_hex": [
+        "#47346a",
+        "#667b9d",
+        "#97bfb5",
+        "#eeedda",
+        "#ccb5a7",
+        "#b57e8f",
+        "#914c89",
+        "#514784"
+      ],
+      "page": "https://basepaint.xyz/canvas/669",
+      "image_url": "https://basepaint.net/v3/0669.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "2d2aa8b56a21496cb88e12d451050718f3d5326f59f2e45e54ad1b1321459589",
+      "local_image": "art/669.png"
+    },
+    {
+      "day": 673,
+      "title": "2D Tilesets",
+      "subject": "Games",
+      "archive_date": "2025-06-12",
+      "artists": 114,
+      "placements": 161567,
+      "minted": 148,
+      "palette_hex": [
+        "#000000",
+        "#58122b",
+        "#af4040",
+        "#faa174",
+        "#ffc783",
+        "#359097",
+        "#22337d",
+        "#88aec0",
+        "#c4fff0",
+        "#f7f7f7"
+      ],
+      "page": "https://basepaint.xyz/canvas/673",
+      "image_url": "https://basepaint.net/v3/0673.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "5eff578209f2f4ca06bb82854d3a48f87edf8e4b85a0ce265dded858c28871a1",
+      "local_image": "art/673.png"
+    },
+    {
+      "day": 675,
+      "title": "Puzzle Cube",
+      "subject": "Games",
+      "archive_date": "2025-06-14",
+      "artists": 109,
+      "placements": 145909,
+      "minted": 153,
+      "palette_hex": [
+        "#fffdce",
+        "#ffcd6b",
+        "#78da22",
+        "#17854e",
+        "#e66649",
+        "#8349a6",
+        "#38153b",
+        "#a6ced2",
+        "#4796cf",
+        "#204075"
+      ],
+      "page": "https://basepaint.xyz/canvas/675",
+      "image_url": "https://basepaint.net/v3/0675.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "f8efd86661fb7ff05c8790ab0a3565c0d1b1588b1d2955bd6986124cf5236fe6",
+      "local_image": "art/675.png"
+    },
+    {
+      "day": 677,
+      "title": "Based Zelda",
+      "subject": "Games",
+      "archive_date": "2025-06-16",
+      "artists": 110,
+      "placements": 145122,
+      "minted": 179,
+      "palette_hex": [
+        "#000000",
+        "#0000dc",
+        "#989cfc",
+        "#fcfcfc",
+        "#fc8c0c",
+        "#fce018",
+        "#c0d074",
+        "#048400"
+      ],
+      "page": "https://basepaint.xyz/canvas/677",
+      "image_url": "https://basepaint.net/v3/0677.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "18e31a1c9eea8c7102981a3c308fe7dddccc7ba590d815060bc78ce601609145",
+      "local_image": "art/677.png"
+    },
+    {
+      "day": 680,
+      "title": "Ultimate Based Wacky Racers",
+      "subject": "Games",
+      "archive_date": "2025-06-19",
+      "artists": 88,
+      "placements": 127642,
+      "minted": 174,
+      "palette_hex": [
+        "#101010",
+        "#545454",
+        "#888888",
+        "#c0c0c0",
+        "#ffffff",
+        "#ffff40",
+        "#e0a040",
+        "#9c7448",
+        "#e04040",
+        "#4040e0",
+        "#a0a0ff",
+        "#ffa0a0",
+        "#40e040"
+      ],
+      "page": "https://basepaint.xyz/canvas/680",
+      "image_url": "https://basepaint.net/v3/0680.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "108ec756ee1cc9794ad01024cad251a9d2ff020a5b1409d9f98d27eea0786d22",
+      "local_image": "art/680.png"
+    },
+    {
+      "day": 688,
+      "title": "Nebula Baseverse",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2025-06-27",
+      "artists": 107,
+      "placements": 148665,
+      "minted": 137,
+      "palette_hex": [
+        "#0d001a",
+        "#2e0a30",
+        "#4f1446",
+        "#6f1d5c",
+        "#6e5181",
+        "#6d85a5",
+        "#6cb9c9",
+        "#6ceded"
+      ],
+      "page": "https://basepaint.xyz/canvas/688",
+      "image_url": "https://basepaint.net/v3/0688.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "885154357b7ffb36e65d66c89fd38d49595ebb5cfc50a570535095ea4c23f480",
+      "local_image": "art/688.png"
+    },
+    {
+      "day": 701,
+      "title": "glitchy sprites",
+      "subject": "Games",
+      "archive_date": "2025-07-10",
+      "artists": 105,
+      "placements": 161719,
+      "minted": 129,
+      "palette_hex": [
+        "#f2eb7c",
+        "#89d63c",
+        "#08785e",
+        "#de5b91",
+        "#8b2996",
+        "#289094",
+        "#103b4f",
+        "#2b0341"
+      ],
+      "page": "https://basepaint.xyz/canvas/701",
+      "image_url": "https://basepaint.net/v3/0701.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "dd6360010b8da6ecc27b8d1a86f4728d72c409a674b279a4cd7e8518d113515e",
+      "local_image": "art/701.png"
+    },
+    {
+      "day": 703,
+      "title": "GAME OVER",
+      "subject": "Games",
+      "archive_date": "2025-07-12",
+      "artists": 86,
+      "placements": 128616,
+      "minted": 168,
+      "palette_hex": [
+        "#000000",
+        "#860000",
+        "#be0000",
+        "#e9aaaa",
+        "#ffd8d8",
+        "#ffffff",
+        "#85ff00",
+        "#00bd1c",
+        "#310091"
+      ],
+      "page": "https://basepaint.xyz/canvas/703",
+      "image_url": "https://basepaint.net/v3/0703.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "8ae5235ed4fee5296c1ed9fee5f7eab7bf710a05025f992e52a1156f1c2ed899",
+      "local_image": "art/703.png"
+    },
+    {
+      "day": 707,
+      "title": "Pipes? Pipes? Pipes?",
+      "subject": "Games",
+      "archive_date": "2025-07-16",
+      "artists": 111,
+      "placements": 149696,
+      "minted": 122,
+      "palette_hex": [
+        "#2c2a4d",
+        "#2b4f6a",
+        "#3e8791",
+        "#91e63c",
+        "#e2f3e4"
+      ],
+      "page": "https://basepaint.xyz/canvas/707",
+      "image_url": "https://basepaint.net/v3/0707.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "b8faacae1d3321216ae869c01923e64477a8683f4388bf71526a89374283d71e",
+      "local_image": "art/707.png"
+    },
+    {
+      "day": 712,
+      "title": "Adventure on the Hazardous Planet",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2025-07-21",
+      "artists": 105,
+      "placements": 126206,
+      "minted": 128,
+      "palette_hex": [
+        "#57b1bc",
+        "#cfc897",
+        "#b4b2c3",
+        "#9371d8",
+        "#9599a8",
+        "#aa8d44",
+        "#9d5644",
+        "#7d6a56",
+        "#375e76",
+        "#333b8a",
+        "#21132c"
+      ],
+      "page": "https://basepaint.xyz/canvas/712",
+      "image_url": "https://basepaint.net/v3/0712.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "724fe88460d26d7365aea01210f55438854653aa0738c6296028d687368f1bff",
+      "local_image": "art/712.png"
+    },
+    {
+      "day": 738,
+      "title": "The Final Boss",
+      "subject": "Games",
+      "archive_date": "2025-08-16",
+      "artists": 105,
+      "placements": 144449,
+      "minted": 115,
+      "palette_hex": [
+        "#2a1b2d",
+        "#3f1b22",
+        "#682236",
+        "#c1373a",
+        "#e55c2c",
+        "#ff8b24",
+        "#febd57",
+        "#e9e18f"
+      ],
+      "page": "https://basepaint.xyz/canvas/738",
+      "image_url": "https://basepaint.net/v3/0738.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "ed5cbbfef39f0da0d922a992cb2105f041af003873b285a46c8e79dba6ce97ea",
+      "local_image": "art/738.png"
+    },
+    {
+      "day": 744,
+      "title": "Mech Shop",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2025-08-22",
+      "artists": 110,
+      "placements": 139488,
+      "minted": 111,
+      "palette_hex": [
+        "#070c14",
+        "#2b263b",
+        "#393d26",
+        "#4e4361",
+        "#5f552d",
+        "#575ea0",
+        "#8e6255",
+        "#bc8862",
+        "#907ac5",
+        "#9a9fc9",
+        "#67bcef",
+        "#e9a4a4",
+        "#8fd1e5",
+        "#aee5d8",
+        "#eee8b3",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/744",
+      "image_url": "https://basepaint.net/v3/0744.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "2a0c9080eaf23fd86b7e8bf8c44264f61eab0d559010910604dd7dc20b7a08c6",
+      "local_image": "art/744.png"
+    },
+    {
+      "day": 756,
+      "title": "Soldiers",
+      "subject": "Games",
+      "archive_date": "2025-09-03",
+      "artists": 115,
+      "placements": 156743,
+      "minted": 108,
+      "palette_hex": [
+        "#14233a",
+        "#303843",
+        "#3d3333",
+        "#593e47",
+        "#7a5859",
+        "#a57855",
+        "#eb9661",
+        "#de9f47",
+        "#f2b888",
+        "#fdd179",
+        "#fee1b8",
+        "#a6b04f",
+        "#819447",
+        "#44702d",
+        "#2f4d2f"
+      ],
+      "page": "https://basepaint.xyz/canvas/756",
+      "image_url": "https://basepaint.net/v3/0756.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "31f2873684e5f09747d777aa1db1052d8fa0594f49fba5dc754b2c204eef94bb",
+      "local_image": "art/756.png"
+    },
+    {
+      "day": 758,
+      "title": "Interdimensional Control Room",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2025-09-05",
+      "artists": 115,
+      "placements": 140856,
+      "minted": 108,
+      "palette_hex": [
+        "#222553",
+        "#334464",
+        "#4f76c3",
+        "#739def",
+        "#b0cbda",
+        "#fdedd2",
+        "#ffcd7c",
+        "#d39e6e",
+        "#aa8764",
+        "#574a6f",
+        "#626864"
+      ],
+      "page": "https://basepaint.xyz/canvas/758",
+      "image_url": "https://basepaint.net/v3/0758.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "201fcd957055a81d4ab7edada3a513f631920c6fe95a418965e5daff5d65a6fc",
+      "local_image": "art/758.png"
+    },
+    {
+      "day": 780,
+      "title": "Sci-Fi Magazine Cover",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2025-09-27",
+      "artists": 100,
+      "placements": 133175,
+      "minted": 113,
+      "palette_hex": [
+        "#606478",
+        "#141011",
+        "#b3c28c",
+        "#f3e2ae",
+        "#a7885b",
+        "#784053"
+      ],
+      "page": "https://basepaint.xyz/canvas/780",
+      "image_url": "https://basepaint.net/v3/0780.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "0649fdf77a8d335ead444a325f4acfbd00edeb4dc065fbfa9be560d6d6b94b18",
+      "local_image": "art/780.png"
+    },
+    {
+      "day": 784,
+      "title": "Iso Maze BP",
+      "subject": "Games",
+      "archive_date": "2025-10-01",
+      "artists": 116,
+      "placements": 138342,
+      "minted": 109,
+      "palette_hex": [
+        "#140608",
+        "#4c171d",
+        "#b9095c",
+        "#e34646",
+        "#e36aa4",
+        "#e2b098"
+      ],
+      "page": "https://basepaint.xyz/canvas/784",
+      "image_url": "https://basepaint.net/v3/0784.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "5b9b69227cd71044f068d02563cf869db467f970cd611a03e757bcc544c6c50e",
+      "local_image": "art/784.png"
+    },
+    {
+      "day": 786,
+      "title": "Steampunk platformer game screen",
+      "subject": "Games",
+      "archive_date": "2025-10-03",
+      "artists": 122,
+      "placements": 149063,
+      "minted": 111,
+      "palette_hex": [
+        "#ccd3bb",
+        "#a9af89",
+        "#899376",
+        "#607357",
+        "#484233",
+        "#46454e",
+        "#583126",
+        "#431a0f",
+        "#2b1212",
+        "#2f2617",
+        "#141414"
+      ],
+      "page": "https://basepaint.xyz/canvas/786",
+      "image_url": "https://basepaint.net/v3/0786.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "8aadc86d657ae21fc923453869b2c4cc779f65701dc0830a8a399efb6183cedf",
+      "local_image": "art/786.png"
+    },
+    {
+      "day": 793,
+      "title": "Mars",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2025-10-10",
+      "artists": 111,
+      "placements": 145737,
+      "minted": 117,
+      "palette_hex": [
+        "#816924",
+        "#795621",
+        "#a77e2b",
+        "#f7cd8b",
+        "#eba959",
+        "#e88d4d",
+        "#cb7a45",
+        "#b35030",
+        "#a24130",
+        "#833f20",
+        "#6b1a14",
+        "#472119",
+        "#1e090b"
+      ],
+      "page": "https://basepaint.xyz/canvas/793",
+      "image_url": "https://basepaint.net/v3/0793.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "682253762fe9e475871e109010a1ad6a5ba1c2e686ffadae98bd3358cc8d02f1",
+      "local_image": "art/793.png"
+    },
+    {
+      "day": 794,
+      "title": "MEK.TXT",
+      "subject": "Games",
+      "archive_date": "2025-10-11",
+      "artists": 113,
+      "placements": 137166,
+      "minted": 125,
+      "palette_hex": [
+        "#000000",
+        "#865A40",
+        "#D0A26E",
+        "#7BCAE0",
+        "#5E6DD9",
+        "#444F9D",
+        "#519270",
+        "#41765B",
+        "#E5E6E6",
+        "#C6BBC6"
+      ],
+      "page": "https://basepaint.xyz/canvas/794",
+      "image_url": "https://basepaint.net/v3/0794.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "7cac31bf9797536a963b0b57e4e5d109548d09dd60b33ccacb0b516bb1fb97fe",
+      "local_image": "art/794.png"
+    },
+    {
+      "day": 796,
+      "title": "Technomystic Dreams",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2025-10-13",
+      "artists": 107,
+      "placements": 144877,
+      "minted": 113,
+      "palette_hex": [
+        "#000000",
+        "#626262",
+        "#898989",
+        "#adadad",
+        "#ffffff",
+        "#9f4e44",
+        "#cb7e75",
+        "#6d5412",
+        "#a1683c",
+        "#c9d487",
+        "#9ae29b",
+        "#5cab5e",
+        "#6abfc6",
+        "#887ecb",
+        "#50459b",
+        "#a057a3"
+      ],
+      "page": "https://basepaint.xyz/canvas/796",
+      "image_url": "https://basepaint.net/v3/0796.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "955729fb6befad491d428c02623ccbc5da9fd8873afba79674986f478009c5e9",
+      "local_image": "art/796.png"
+    },
+    {
+      "day": 801,
+      "title": "Wild West JRPG",
+      "subject": "Games",
+      "archive_date": "2025-10-18",
+      "artists": 104,
+      "placements": 147707,
+      "minted": 110,
+      "palette_hex": [
+        "#e3cfb4",
+        "#d9ac8b",
+        "#b1a58d",
+        "#624c3c",
+        "#2b2821",
+        "#243d5c",
+        "#3e6958",
+        "#5d7275",
+        "#5c8b93",
+        "#e0c872",
+        "#d4804d",
+        "#b03a48"
+      ],
+      "page": "https://basepaint.xyz/canvas/801",
+      "image_url": "https://basepaint.net/v3/0801.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "14e0ff0193196e7172b60ece6a16818c43b5875f811de236dae0ac161a390ff1",
+      "local_image": "art/801.png"
+    },
+    {
+      "day": 826,
+      "title": "Alien Pokebowl",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2025-11-12",
+      "artists": 106,
+      "placements": 157942,
+      "minted": 104,
+      "palette_hex": [
+        "#292829",
+        "#a65a66",
+        "#748530",
+        "#677b80",
+        "#c4a44d",
+        "#bdb099",
+        "#d6c0ae"
+      ],
+      "page": "https://basepaint.xyz/canvas/826",
+      "image_url": "https://basepaint.net/v3/0826.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "8317fccedd533f04bbe3c3862e6955d65e4d39466d9622253f81fe094554d23e",
+      "local_image": "art/826.png"
+    },
+    {
+      "day": 832,
+      "title": "Fake Supervillains",
+      "subject": "Games",
+      "archive_date": "2025-11-18",
+      "artists": 99,
+      "placements": 130691,
+      "minted": 101,
+      "palette_hex": [
+        "#2f053d",
+        "#631756",
+        "#782a53",
+        "#726255",
+        "#798c61",
+        "#8abc72",
+        "#b9daa3",
+        "#eceed3"
+      ],
+      "page": "https://basepaint.xyz/canvas/832",
+      "image_url": "https://basepaint.net/v3/0832.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "cba5f0013c22d08808c547756f939ae4e815dba057c0728c64a23fe5d7853193",
+      "local_image": "art/832.png"
+    },
+    {
+      "day": 846,
+      "title": "Intimate Systems",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2025-12-02",
+      "artists": 105,
+      "placements": 169199,
+      "minted": 131,
+      "palette_hex": [
+        "#000000",
+        "#111111",
+        "#2f2f2f",
+        "#ffffff",
+        "#7e8ffa",
+        "#e5382f",
+        "#91f8b1"
+      ],
+      "page": "https://basepaint.xyz/canvas/846",
+      "image_url": "https://basepaint.net/v3/0846.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "c08f9a7390836f510f5d4ed20619b0dc4fd7a5864949f3f36242ced5328ee914",
+      "local_image": "art/846.png"
+    },
+    {
+      "day": 849,
+      "title": "Project Genesis",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2025-12-05",
+      "artists": 102,
+      "placements": 150075,
+      "minted": 120,
+      "palette_hex": [
+        "#2f32ab",
+        "#291f3a",
+        "#fe00cb",
+        "#5355d1",
+        "#0399f8",
+        "#56bdfe",
+        "#99e7fd"
+      ],
+      "page": "https://basepaint.xyz/canvas/849",
+      "image_url": "https://basepaint.net/v3/0849.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "146db44c4508b910fde408d040e879c253c31e4e969ca08c57219bf823fb7719",
+      "local_image": "art/849.png"
+    },
+    {
+      "day": 856,
+      "title": "Floating Market in Space",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2025-12-12",
+      "artists": 95,
+      "placements": 125465,
+      "minted": 98,
+      "palette_hex": [
+        "#2b0341",
+        "#103b4f",
+        "#289094",
+        "#8b2996",
+        "#de5b91",
+        "#08785e",
+        "#89d63c",
+        "#f2eb7c"
+      ],
+      "page": "https://basepaint.xyz/canvas/856",
+      "image_url": "https://basepaint.net/v3/0856.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "ce3d9a78098bef0402a33140794cffd4e4952d87197071686b8925321af59683",
+      "local_image": "art/856.png"
+    },
+    {
+      "day": 861,
+      "title": "The awakening of the Wyvern",
+      "subject": "Games",
+      "archive_date": "2025-12-17",
+      "artists": 98,
+      "placements": 135945,
+      "minted": 97,
+      "palette_hex": [
+        "#1e1a2a",
+        "#313b55",
+        "#38647b",
+        "#4fa6ae",
+        "#6bd0b5",
+        "#aceed1",
+        "#f4fff7"
+      ],
+      "page": "https://basepaint.xyz/canvas/861",
+      "image_url": "https://basepaint.net/v3/0861.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "fcb2e3472402f39465237f0f12bdf8f30b65e3934c560ad214b648f8f0fab181",
+      "local_image": "art/861.png"
+    },
+    {
+      "day": 875,
+      "title": "BaseMan Stage Select",
+      "subject": "Games",
+      "archive_date": "2025-12-31",
+      "artists": 100,
+      "placements": 137471,
+      "minted": 99,
+      "palette_hex": [
+        "#000000",
+        "#1f246a",
+        "#8a1181",
+        "#d14444",
+        "#2ca53e",
+        "#68cbcb",
+        "#e3c72d",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/875",
+      "image_url": "https://basepaint.net/v3/0875.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "5067fa7c20539598f297ae59fb10aaa97e897c9dc4be84fa0ef0ec951da9b844",
+      "local_image": "art/875.png"
+    },
+    {
+      "day": 887,
+      "title": "Trip to Jupiter",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2026-01-12",
+      "artists": 83,
+      "placements": 131122,
+      "minted": 103,
+      "palette_hex": [
+        "#eba566",
+        "#e67b33",
+        "#da3c14",
+        "#cc1b07",
+        "#96160b",
+        "#550f0a",
+        "#39211c",
+        "#38101a",
+        "#28120e",
+        "#240907",
+        "#150b09",
+        "#030205"
+      ],
+      "page": "https://basepaint.xyz/canvas/887",
+      "image_url": "https://basepaint.net/v3/0887.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "c5fef4f7eee9a0c84c892f66917edf2b8eecb153e9ec72f8a6e43cb6da4b20e2",
+      "local_image": "art/887.png"
+    },
+    {
+      "day": 918,
+      "title": "City - Microchip",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2026-02-12",
+      "artists": 81,
+      "placements": 140587,
+      "minted": 90,
+      "palette_hex": [
+        "#333030",
+        "#423d4d",
+        "#4d5966",
+        "#667f59",
+        "#88985b",
+        "#b3b37e",
+        "#d8ceae",
+        "#f0f0e4"
+      ],
+      "page": "https://basepaint.xyz/canvas/918",
+      "image_url": "https://basepaint.net/v3/0918.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "a9901303d9f281a9d15a6828a22b89753b26377012a919306772f76e8ad335a1",
+      "local_image": "art/918.png"
+    },
+    {
+      "day": 930,
+      "title": "Tabletop RPG",
+      "subject": "Games",
+      "archive_date": "2026-02-24",
+      "artists": 86,
+      "placements": 133396,
+      "minted": 104,
+      "palette_hex": [
+        "#011007",
+        "#331d13",
+        "#3c353f",
+        "#72381b",
+        "#594839",
+        "#754848",
+        "#50756d",
+        "#516778",
+        "#9b3d39",
+        "#b16a18",
+        "#8f6440",
+        "#7e9055",
+        "#c4961e",
+        "#baa58d",
+        "#e4c486",
+        "#f6f3e8"
+      ],
+      "page": "https://basepaint.xyz/canvas/930",
+      "image_url": "https://basepaint.net/v3/0930.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "354d236023f9abb82ddc274d07c51e614fb848238815a254c5797e4c35db9161",
+      "local_image": "art/930.png"
+    },
+    {
+      "day": 932,
+      "title": "Blackhole",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2026-02-26",
+      "artists": 86,
+      "placements": 149695,
+      "minted": 107,
+      "palette_hex": [
+        "#120f28",
+        "#2e1e5c",
+        "#6d4299",
+        "#8623ae",
+        "#de39e9",
+        "#f792e4",
+        "#ffd2de",
+        "#f7faea"
+      ],
+      "page": "https://basepaint.xyz/canvas/932",
+      "image_url": "https://basepaint.net/v3/0932.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "e631196dfb44f77934b23c59ff9a06776c41a823ed6b1b8d5c3acad47448756a",
+      "local_image": "art/932.png"
+    },
+    {
+      "day": 938,
+      "title": "Double Wide Pixels",
+      "subject": "Games",
+      "archive_date": "2026-03-04",
+      "artists": 71,
+      "placements": 123605,
+      "minted": 92,
+      "palette_hex": [
+        "#000000",
+        "#2121ff",
+        "#f03c79",
+        "#ff50ff",
+        "#7fff00",
+        "#7fffff",
+        "#ffff3f",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/938",
+      "image_url": "https://basepaint.net/v3/0938.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "19ad69d40c99c2d2e3c1e9bb9e0674e46c2b02cb073801b7a6bdbd52cede57d7",
+      "local_image": "art/938.png"
+    },
+    {
+      "day": 947,
+      "title": "Mini Planets",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2026-03-13",
+      "artists": 74,
+      "placements": 121222,
+      "minted": 85,
+      "palette_hex": [
+        "#050816",
+        "#10192e",
+        "#1f3b73",
+        "#6d95ca",
+        "#c3d5eb",
+        "#d6aa4f",
+        "#c9783e",
+        "#746b61",
+        "#8a8177",
+        "#bb6a52",
+        "#844136",
+        "#486846",
+        "#89ad84"
+      ],
+      "page": "https://basepaint.xyz/canvas/947",
+      "image_url": "https://basepaint.net/v3/0947.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "0884cad5cfaabd005cbb15581b07ca1aef98a17c18baddc28f67db1faf0f8716",
+      "local_image": "art/947.png"
+    },
+    {
+      "day": 949,
+      "title": "Toxic Zone",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2026-03-15",
+      "artists": 65,
+      "placements": 129420,
+      "minted": 79,
+      "palette_hex": [
+        "#085562",
+        "#9af089",
+        "#38d88e",
+        "#00be91",
+        "#009a98",
+        "#f2ff66",
+        "#001d2a"
+      ],
+      "page": "https://basepaint.xyz/canvas/949",
+      "image_url": "https://basepaint.net/v3/0949.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "1a031cd5730b926a82da9da6b6b072b63c1d0ac4b511fb9f073667fb175a7e66",
+      "local_image": "art/949.png"
+    },
+    {
+      "day": 954,
+      "title": "Solarpunk",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2026-03-20",
+      "artists": 62,
+      "placements": 126311,
+      "minted": 84,
+      "palette_hex": [
+        "#19152d",
+        "#342a4c",
+        "#424272",
+        "#5c7677",
+        "#7a9968",
+        "#9abc51",
+        "#b4cc49",
+        "#e9ffbf"
+      ],
+      "page": "https://basepaint.xyz/canvas/954",
+      "image_url": "https://basepaint.net/v3/0954.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "c698da68ab7a9fc3d9d554cbfd7c994524897daa38cb78953ee74c78409db6be",
+      "local_image": "art/954.png"
+    },
+    {
+      "day": 958,
+      "title": "Cosmic Medusa",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2026-03-24",
+      "artists": 72,
+      "placements": 141778,
+      "minted": 82,
+      "palette_hex": [
+        "#332b48",
+        "#3c4059",
+        "#4c587e",
+        "#8977c9",
+        "#bc8dff",
+        "#fc9bd3",
+        "#dabaff",
+        "#d4faff"
+      ],
+      "page": "https://basepaint.xyz/canvas/958",
+      "image_url": "https://basepaint.net/v3/0958.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "9a823fb0a5c09a4447c41492360a03a929ecedc6b8d7055daf18afba0bcdcac6",
+      "local_image": "art/958.png"
+    },
+    {
+      "day": 968,
+      "title": "Microscopic Universe",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2026-04-03",
+      "artists": 72,
+      "placements": 135221,
+      "minted": 85,
+      "palette_hex": [
+        "#15191a",
+        "#8a4c58",
+        "#d96275",
+        "#e6b8c1",
+        "#456b73",
+        "#4b97a6",
+        "#a5bdc2",
+        "#fff5f7"
+      ],
+      "page": "https://basepaint.xyz/canvas/968",
+      "image_url": "https://basepaint.net/v3/0968.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "8a0858799fcdf28099d1f025aba6f32465bdfabc2d1ed3d47a9aba9ea8f9dcc3",
+      "local_image": "art/968.png"
+    },
+    {
+      "day": 973,
+      "title": "Parking Space",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2026-04-08",
+      "artists": 70,
+      "placements": 133406,
+      "minted": 75,
+      "palette_hex": [
+        "#5c6182",
+        "#4fa4a5",
+        "#d47564",
+        "#e8c498",
+        "#aad395",
+        "#ecece0",
+        "#3b324a"
+      ],
+      "page": "https://basepaint.xyz/canvas/973",
+      "image_url": "https://basepaint.net/v3/0973.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "f7e04a93c7f360be4bb0600261fefd8eb8579c58a4ae18619fb139c04680cbf4",
+      "local_image": "art/973.png"
+    },
+    {
+      "day": 976,
+      "title": "Artemis II",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2026-04-11",
+      "artists": 72,
+      "placements": 147367,
+      "minted": 97,
+      "palette_hex": [
+        "#180c21",
+        "#859999",
+        "#3a4a54",
+        "#49ab3f",
+        "#fff4b0",
+        "#ce6b40",
+        "#6f324e",
+        "#e75e5e"
+      ],
+      "page": "https://basepaint.xyz/canvas/976",
+      "image_url": "https://basepaint.net/v3/0976.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "59bbf9120ae230f5652aa4f793408c4378e92eba0a9339dc3e15e867f1f8bdb9",
+      "local_image": "art/976.png"
+    },
+    {
+      "day": 983,
+      "title": "Kawaii Mecha",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2026-04-18",
+      "artists": 74,
+      "placements": 135002,
+      "minted": 90,
+      "palette_hex": [
+        "#06354b",
+        "#5b737d",
+        "#e89093",
+        "#fcf0d7"
+      ],
+      "page": "https://basepaint.xyz/canvas/983",
+      "image_url": "https://basepaint.net/v3/0983.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "f03ca17c99675c6d7bcf012d3565f52b28af5eafa8069c79f0bdf4f74db74b77",
+      "local_image": "art/983.png"
+    },
+    {
+      "day": 984,
+      "title": "Dragon Raid",
+      "subject": "Games",
+      "archive_date": "2026-04-19",
+      "artists": 74,
+      "placements": 123566,
+      "minted": 94,
+      "palette_hex": [
+        "#000000",
+        "#2d303e",
+        "#4f575b",
+        "#828880",
+        "#b9b9a8",
+        "#ab8e5e",
+        "#855e43",
+        "#4b2b29",
+        "#75629b",
+        "#454969",
+        "#586b4e",
+        "#958a4a",
+        "#d2a74d",
+        "#d17c3d",
+        "#b04731",
+        "#8a2f2d"
+      ],
+      "page": "https://basepaint.xyz/canvas/984",
+      "image_url": "https://basepaint.net/v3/0984.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "295e893d65cdc677273e885ea9883ff9cf3ef3b5e9b809d6f34639ef8bef4a1a",
+      "local_image": "art/984.png"
+    },
+    {
+      "day": 986,
+      "title": "Super Based Bros Ultimate",
+      "subject": "Games",
+      "archive_date": "2026-04-21",
+      "artists": 80,
+      "placements": 133689,
+      "minted": 86,
+      "palette_hex": [
+        "#ffefff",
+        "#f7b58c",
+        "#84739c",
+        "#181010"
+      ],
+      "page": "https://basepaint.xyz/canvas/986",
+      "image_url": "https://basepaint.net/v3/0986.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "edb8903ab009d0723c8bdb29d9ebb4e0b46c387081f2714a68e433fde28cffb4",
+      "local_image": "art/986.png"
+    },
+    {
+      "day": 995,
+      "title": "MegaTGE",
+      "subject": "Games",
+      "archive_date": "2026-04-30",
+      "artists": 69,
+      "placements": 128734,
+      "minted": 93,
+      "palette_hex": [
+        "#0b0b0b",
+        "#2a2a2a",
+        "#4a4a4a",
+        "#6a6a6a",
+        "#8a8a8a",
+        "#a8a39a",
+        "#cfc7b8",
+        "#f2ede3"
+      ],
+      "page": "https://basepaint.xyz/canvas/995",
+      "image_url": "https://basepaint.net/v3/0995.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "9649be4507e0a2ad1849572d4438a70b80b0d304c102b5ea7af6fc3d6fa3dd6d",
+      "local_image": "art/995.png"
+    },
+    {
+      "day": 1004,
+      "title": "SimGentrification",
+      "subject": "Games",
+      "archive_date": "2026-05-09",
+      "artists": 76,
+      "placements": 121344,
+      "minted": 81,
+      "palette_hex": [
+        "#45e2e7",
+        "#2f5cd4",
+        "#fe7842",
+        "#261049"
+      ],
+      "page": "https://basepaint.xyz/canvas/1004",
+      "image_url": "https://basepaint.net/v3/1004.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "79a6ff8174d1e350c2c198309d8b96edd2f2c42b61b0ae4fb611be0fdb0c9cd3",
+      "local_image": "art/1004.png"
+    },
+    {
+      "day": 1005,
+      "title": "Inner Space",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2026-05-10",
+      "artists": 77,
+      "placements": 146133,
+      "minted": 84,
+      "palette_hex": [
+        "#070b16",
+        "#fdea73",
+        "#b13f1b",
+        "#20b6d6"
+      ],
+      "page": "https://basepaint.xyz/canvas/1005",
+      "image_url": "https://basepaint.net/v3/1005.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "d574bb32db6eae620a4f5270ffa1f4da908d273cbe98b2909e38877f9511a783",
+      "local_image": "art/1005.png"
+    },
+    {
+      "day": 1006,
+      "title": "Stacking",
+      "subject": "Games",
+      "archive_date": "2026-05-11",
+      "artists": 80,
+      "placements": 132013,
+      "minted": 87,
+      "palette_hex": [
+        "#120004",
+        "#2f1433",
+        "#3b3441",
+        "#3e7d6f",
+        "#269e66",
+        "#c1c799",
+        "#94ffa6",
+        "#ffffa6",
+        "#132e89",
+        "#664ca1",
+        "#6f81c7",
+        "#00c5cc",
+        "#710b31",
+        "#a10d2d",
+        "#a63a3a",
+        "#b87b4d"
+      ],
+      "page": "https://basepaint.xyz/canvas/1006",
+      "image_url": "https://basepaint.net/v3/1006.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "23194053f6d4ae745e1f6619413687d6dc0e786c96272d8d317bfc8c8476915e",
+      "local_image": "art/1006.png"
+    },
+    {
+      "day": 1008,
+      "title": "Level Up",
+      "subject": "Games",
+      "archive_date": "2026-05-13",
+      "artists": 75,
+      "placements": 143372,
+      "minted": 77,
+      "palette_hex": [
+        "#748e7f",
+        "#4a3a64"
+      ],
+      "page": "https://basepaint.xyz/canvas/1008",
+      "image_url": "https://basepaint.net/v3/1008.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "84d1614935a88369ba5164535dd57936365fffd4f59b1b6870cb05bcb5b21db3",
+      "local_image": "art/1008.png"
+    },
+    {
+      "day": 1015,
+      "title": "Coronal Mass Ejection",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2026-05-20",
+      "artists": 75,
+      "placements": 137995,
+      "minted": 87,
+      "palette_hex": [
+        "#000000",
+        "#550000",
+        "#aa0000",
+        "#aa5500",
+        "#ff5500",
+        "#ffaa55",
+        "#ffffaa",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/1015",
+      "image_url": "https://basepaint.net/v3/1015.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "a595607b9be66d08a7025fa820abae5b96ae22af9ec4bff371f7881baaf676a9",
+      "local_image": "art/1015.png"
+    },
+    {
+      "day": 1022,
+      "title": "Clean Energy Town",
+      "subject": "Games",
+      "archive_date": "2026-05-27",
+      "artists": 73,
+      "placements": 137906,
+      "minted": 75,
+      "palette_hex": [
+        "#e0f8d0",
+        "#88c070",
+        "#346856",
+        "#081820"
+      ],
+      "page": "https://basepaint.xyz/canvas/1022",
+      "image_url": "https://basepaint.net/v3/1022.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "193d91aa8946a3eb49b1a8056b375c66be781deb0782282a797b3d03fa163b6b",
+      "local_image": "art/1022.png"
+    },
+    {
+      "day": 1026,
+      "title": "Cheese Asteroid",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2026-05-31",
+      "artists": 73,
+      "placements": 133569,
+      "minted": 76,
+      "palette_hex": [
+        "#313638",
+        "#574729",
+        "#975330",
+        "#c57938",
+        "#ffad3b",
+        "#ffe596"
+      ],
+      "page": "https://basepaint.xyz/canvas/1026",
+      "image_url": "https://basepaint.net/v3/1026.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "bceede0c77b9699e21999e30c8ba9526f776ec7b71cab80b084d03cd86104d15",
+      "local_image": "art/1026.png"
+    },
+    {
+      "day": 1027,
+      "title": "Bombaman",
+      "subject": "Games",
+      "archive_date": "2026-06-01",
+      "artists": 75,
+      "placements": 142505,
+      "minted": 77,
+      "palette_hex": [
+        "#000000",
+        "#0000aa",
+        "#00aa00",
+        "#00aaaa",
+        "#aa0000",
+        "#aa00aa",
+        "#aa5500",
+        "#aaaaaa",
+        "#555555",
+        "#5555ff",
+        "#55ff55",
+        "#55ffff",
+        "#ff5555",
+        "#ff55ff",
+        "#ffff55",
+        "#ffffff"
+      ],
+      "page": "https://basepaint.xyz/canvas/1027",
+      "image_url": "https://basepaint.net/v3/1027.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "91ea117d4e50b035792c27991b86c38620ef8db7eb7504ba22cc5aa09ff7c614",
+      "local_image": "art/1027.png"
+    },
+    {
+      "day": 1031,
+      "title": "Pirates vs. Fish-men",
+      "subject": "Games",
+      "archive_date": "2026-06-05",
+      "artists": 78,
+      "placements": 138708,
+      "minted": 75,
+      "palette_hex": [
+        "#140808",
+        "#3b322a",
+        "#695c35",
+        "#a08c5e",
+        "#2d142e",
+        "#2a2c4f",
+        "#49427d",
+        "#366161",
+        "#728060",
+        "#519c67",
+        "#96cc66",
+        "#f0f078",
+        "#692e38",
+        "#b84b30",
+        "#bf6c30",
+        "#d6a14b"
+      ],
+      "page": "https://basepaint.xyz/canvas/1031",
+      "image_url": "https://basepaint.net/v3/1031.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "fb86c6d528a06c944975b819a99545f14f564626931d5db8c006bba0382e282b",
+      "local_image": "art/1031.png"
+    },
+    {
+      "day": 1045,
+      "title": "RPG Futbol",
+      "subject": "Games",
+      "archive_date": "2026-06-19",
+      "artists": 76,
+      "placements": 138289,
+      "minted": 81,
+      "palette_hex": [
+        "#b8c2b9",
+        "#382b26"
+      ],
+      "page": "https://basepaint.xyz/canvas/1045",
+      "image_url": "https://basepaint.net/v3/1045.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "6b988d80bd3f4e577778e5d24033c556e61014ea391dcdd2fe631ca9102d55a8",
+      "local_image": "art/1045.png"
+    },
+    {
+      "day": 1047,
+      "title": "Dungeons HD",
+      "subject": "Games",
+      "archive_date": "2026-06-21",
+      "artists": 74,
+      "placements": 123747,
+      "minted": 75,
+      "palette_hex": [
+        "#060b11",
+        "#0c1023",
+        "#10182e",
+        "#182634",
+        "#5e1a20",
+        "#8d402f",
+        "#be794f",
+        "#e3b47a"
+      ],
+      "page": "https://basepaint.xyz/canvas/1047",
+      "image_url": "https://basepaint.net/v3/1047.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "394074a2752f44105787476b66b96d913148bcfc0542cbbf84722f8c893b6d09",
+      "local_image": "art/1047.png"
+    },
+    {
+      "day": 1061,
+      "title": "Mountain Climbing JRPG",
+      "subject": "Games",
+      "archive_date": "2026-07-05",
+      "artists": 73,
+      "placements": 144872,
+      "minted": 83,
+      "palette_hex": [
+        "#ffffff",
+        "#0ce6f2",
+        "#0098db",
+        "#1e579c",
+        "#203562",
+        "#252446",
+        "#201533"
+      ],
+      "page": "https://basepaint.xyz/canvas/1061",
+      "image_url": "https://basepaint.net/v3/1061.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "8c9a7e0c1c795910fcb0faf170d73e2ec6d82c1fb133dc3d95ec0727e382a39a",
+      "local_image": "art/1061.png"
+    },
+    {
+      "day": 1062,
+      "title": "Exoplanet Forest",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2026-07-06",
+      "artists": 73,
+      "placements": 145475,
+      "minted": 75,
+      "palette_hex": [
+        "#171015",
+        "#332628",
+        "#633b2c",
+        "#a67935",
+        "#a8a743",
+        "#a7b593",
+        "#476b42",
+        "#2a453d"
+      ],
+      "page": "https://basepaint.xyz/canvas/1062",
+      "image_url": "https://basepaint.net/v3/1062.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "409d2981e442535f3d1d64ce13d6354825a31cee24a0fb7781af0e103eebae61",
+      "local_image": "art/1062.png"
+    },
+    {
+      "day": 1083,
+      "title": "Guardian of the Chain",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2026-07-27",
+      "artists": 70,
+      "placements": 132131,
+      "minted": 72,
+      "palette_hex": [
+        "#000000",
+        "#808080",
+        "#5c909e",
+        "#978aba",
+        "#83b07e",
+        "#b9ba93"
+      ],
+      "page": "https://basepaint.xyz/canvas/1083",
+      "image_url": "https://basepaint.net/v3/1083.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "8abe052dd70aabef11e3045334ecaccffcc1c3bc1ca3fd4cde7bc73ef3420202",
+      "local_image": "art/1083.png"
+    },
+    {
+      "day": 1089,
+      "title": "Cattle Abduction",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2026-08-02",
+      "artists": 65,
+      "placements": 139783,
+      "minted": 67,
+      "palette_hex": [
+        "#0a0f0d",
+        "#39ff14"
+      ],
+      "page": "https://basepaint.xyz/canvas/1089",
+      "image_url": "https://basepaint.net/v3/1089.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "c6663cd9864c6735f1401167a26ecf7861a27c9553240c985052751887b9eda2",
+      "local_image": "art/1089.png"
+    },
+    {
+      "day": 1094,
+      "title": "Construction site",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2026-08-07",
+      "artists": 69,
+      "placements": 128610,
+      "minted": 66,
+      "palette_hex": [
+        "#a4a4a4",
+        "#4b4b4b",
+        "#8080ff"
+      ],
+      "page": "https://basepaint.xyz/canvas/1094",
+      "image_url": "https://basepaint.net/v3/1094.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "19217bd66bc26d923e9a7253133a33dea8588d6ebbd2b5fc56e3f5301913ccfb",
+      "local_image": "art/1094.png"
+    },
+    {
+      "day": 1101,
+      "title": "Retro Robots",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2026-08-14",
+      "artists": 63,
+      "placements": 126803,
+      "minted": 56,
+      "palette_hex": [
+        "#e01f3f",
+        "#fff8ed",
+        "#7b6960",
+        "#271d2c"
+      ],
+      "page": "https://basepaint.xyz/canvas/1101",
+      "image_url": "https://basepaint.net/v3/1101.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "66830e826354b429dd8c23180be7573dc7d5e68e1341d66ed71a3f06bdb06be7",
+      "local_image": "art/1101.png"
+    },
+    {
+      "day": 1104,
+      "title": "Wanderer of the Purple Wasteland",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2026-08-17",
+      "artists": 69,
+      "placements": 115620,
+      "minted": 60,
+      "palette_hex": [
+        "#000000",
+        "#ffffff",
+        "#623ea2",
+        "#2e1f49",
+        "#2eff6c",
+        "#1d775d",
+        "#e53aff",
+        "#9b20b7"
+      ],
+      "page": "https://basepaint.xyz/canvas/1104",
+      "image_url": "https://basepaint.net/v3/1104.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "0f2557aa52982561fbebb07dc57b808a3c125f0f86ea40ee99178b9030f2787b",
+      "local_image": "art/1104.png"
+    },
+    {
+      "day": 1120,
+      "title": "AI Anomalies",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2026-09-02",
+      "artists": 73,
+      "placements": 160793,
+      "minted": 60,
+      "palette_hex": [
+        "#d8d2c6",
+        "#c4c08d",
+        "#b4ac6e",
+        "#a19467",
+        "#727d67",
+        "#53505c",
+        "#493643",
+        "#1d1c24",
+        "#81695c",
+        "#b17e62",
+        "#924651",
+        "#b05975",
+        "#714173",
+        "#706ba5",
+        "#829eb2",
+        "#436b67"
+      ],
+      "page": "https://basepaint.xyz/canvas/1120",
+      "image_url": "https://basepaint.net/v3/1120.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "571782518d78f75c5eea3cbb4da4e845a0192415e89b36e7911c1cf59d0f3287",
+      "local_image": "art/1120.png"
+    },
+    {
+      "day": 1123,
+      "title": "Retro Sci-Fi",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2026-09-05",
+      "artists": 76,
+      "placements": 151113,
+      "minted": 64,
+      "palette_hex": [
+        "#fce4a8",
+        "#71969f",
+        "#d71a21",
+        "#01334e"
+      ],
+      "page": "https://basepaint.xyz/canvas/1123",
+      "image_url": "https://basepaint.net/v3/1123.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "63575cd2c029cdc95bf9d1ac051c0ddf05bb62be4041c30582da164ab9008d1b",
+      "local_image": "art/1123.png"
+    },
+    {
+      "day": 1125,
+      "title": "Castle of Cards",
+      "subject": "Games",
+      "archive_date": "2026-09-07",
+      "artists": 75,
+      "placements": 152868,
+      "minted": 56,
+      "palette_hex": [
+        "#181923",
+        "#292d41",
+        "#38405d",
+        "#4c546d",
+        "#6f687a",
+        "#8b7983",
+        "#a58d89",
+        "#b59e90"
+      ],
+      "page": "https://basepaint.xyz/canvas/1125",
+      "image_url": "https://basepaint.net/v3/1125.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "625418580ce69f03c4d21e02a3e17d813b36a9d93e9cd9196808849c1ccae042",
+      "local_image": "art/1125.png"
+    },
+    {
+      "day": 1136,
+      "title": "Retro Avatars",
+      "subject": "Games",
+      "archive_date": "2026-09-18",
+      "artists": 61,
+      "placements": 138000,
+      "minted": 60,
+      "palette_hex": [
+        "#d3c98a",
+        "#6f8d56",
+        "#17201a"
+      ],
+      "page": "https://basepaint.xyz/canvas/1136",
+      "image_url": "https://basepaint.net/v3/1136.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "ae8cfdcd8dbd133fc6b35f6fbdcc491761a0a387e9299d2960f48fac52838164",
+      "local_image": "art/1136.png"
+    },
+    {
+      "day": 1147,
+      "title": "Biotics Lab Creatures",
+      "subject": "Space & Sci-Fi",
+      "archive_date": "2026-09-29",
+      "artists": 83,
+      "placements": 153403,
+      "minted": 58,
+      "palette_hex": [
+        "#1d1018",
+        "#411d31",
+        "#631b34",
+        "#8f3044",
+        "#32535f",
+        "#176f76",
+        "#0b8a8f",
+        "#0eaf9b",
+        "#30e1b9",
+        "#79f2cf"
+      ],
+      "page": "https://basepaint.xyz/canvas/1147",
+      "image_url": "https://basepaint.net/v3/1147.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "9ac1bdd9d4edbd9fc724df6016e5eccdfaac3aba006ee91c4bac5b850d570038",
+      "local_image": "art/1147.png"
+    },
+    {
+      "day": 1200,
+      "title": "Grand Theft Art 6",
+      "subject": "Games",
+      "archive_date": "2026-11-21",
+      "artists": 68,
+      "placements": 142480,
+      "minted": 59,
+      "palette_hex": [
+        "#041740",
+        "#052a76",
+        "#0044e8",
+        "#3a79ff",
+        "#9f8508",
+        "#facd18",
+        "#ffffff",
+        "#000000"
+      ],
+      "page": "https://basepaint.xyz/canvas/1200",
+      "image_url": "https://basepaint.net/v3/1200.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "378a5adc0677f41d15b034733a4f800e8f83c615cb1ad634e66d3eae39d76262",
+      "local_image": "art/1200.png"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "by_day": {
+    "1089": {
+      "overview_filter": "area-stroke"
+    },
+    "1094": {
+      "overview_filter": "area-stroke",
+      "palette_rgb555": {
+        "#8080ff": [19, 16, 31]
+      }
+    }
+  }
+}
